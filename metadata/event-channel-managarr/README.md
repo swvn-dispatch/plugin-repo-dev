@@ -2,7 +2,7 @@
 
 # Event Channel Managarr
 
-**Version:** `1.26.3262214` | **Author:** PiratesIRC | **Last Updated:** Nov 22 2026, 22:23 UTC
+**Version:** `1.26.3321948` | **Author:** PiratesIRC | **Last Updated:** Nov 28 2026, 20:18 UTC
 
 Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG.
 
@@ -14,20 +14,21 @@ Automates channel visibility by hiding channels without events and showing those
 
 ### Latest Release
 
-- **Download:** [`event-channel-managarr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.3262214/event-channel-managarr-1.26.3262214.zip)
-- **Built:** Nov 26 2026, 14:04 UTC
-- **Source Commit:** [`538e2b2`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/538e2b2a1d4d6196306daa876c9ef3d868a518c5)
+- **Download:** [`event-channel-managarr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip)
+- **Built:** Dec 02 2026, 19:08 UTC
+- **Source Commit:** [`d7a97e0`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d7a97e044a7fd11d7203c69e2888358244282c32)
 
 **Checksums:**
 ```
-MD5:    8b76834d74eb6d58f98b1ee384f4f8bc
-SHA256: a329ff5a38ee5b7706ba98940c7f3b8475e4dcbafb9fe2801a2249beaf61c287
+MD5:    6936fcffadbe3171c2327cd789888501
+SHA256: 2a9b96a36284c79190be635bd3dec4053b9764a34186f8669d2dbdc90f175fb6
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.26.3321948` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip) | Dec 02 2026, 19:08 UTC | [`d7a97e0`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d7a97e044a7fd11d7203c69e2888358244282c32) | 6936fcffadbe3171c2327cd789888501 | 2a9b96a36284c79190be635bd3dec4053b9764a34186f8669d2dbdc90f175fb6 |
 | `1.26.3262214` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.3262214/event-channel-managarr-1.26.3262214.zip) | Nov 26 2026, 14:04 UTC | [`538e2b2`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/538e2b2a1d4d6196306daa876c9ef3d868a518c5) | 8b76834d74eb6d58f98b1ee384f4f8bc | a329ff5a38ee5b7706ba98940c7f3b8475e4dcbafb9fe2801a2249beaf61c287 |
 | `1.26.3111512` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.3111512/event-channel-managarr-1.26.3111512.zip) | Nov 12 2026, 17:17 UTC | [`d30b729`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d30b729cf1384a97d9ab49af175bd8dbf5cc6cd6) | 1b53a374f78b44e87282ef3f2a127918 | 266be7c51a3ca269866f8b47116141340b3dcdb4482404aa385c9b768a3078ec |
 | `1.26.2981641` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.2981641/event-channel-managarr-1.26.2981641.zip) | Oct 28 2026, 13:34 UTC | [`4d86769`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/4d867694d8e2ef82e0a5f3da4f0303738184df70) | 9c683c54b9455d047508472c364bf80a | 7716643164ded2cad2f2d523beb6cf4252f4ac27f6a190fd962665456575bbe2 |
@@ -164,9 +165,38 @@ it takes effect when the next action or scheduled scan finishes; the plugin then
 asks the server to delete this install's figures. Once the server confirms the
 delete, the plugin forgets its id, and ticking the setting again later starts a
 new one; if the delete could not reach the server, the plugin keeps the id and
-retries. The plugin keeps that id and the timing of its reports in
-/data/plugin_stats/event-channel-managarr/ (install_id, sent, backoff, disabled,
-delete_backoff, lock). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked leaves the old figures on the server, and the new id then sends the full total again, so the badge counts it twice.
+retries. The plugin keeps that id and the timing of its reports in the folder
+usage/event-channel-managarr/ of its data folder (install_id, sent, backoff, disabled,
+delete_backoff, lock); see [Where Event Channel Managarr keeps its files](#where-event-channel-managarr-keeps-its-files). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked leaves the old figures on the server, and the new id then sends the full total again, so the badge counts it twice.
+
+## Where Event Channel Managarr keeps its files
+
+The plugin keeps its private files in its data folder, `/data/plugins/_data/event-channel-managarr/`. Dispatcharr creates that folder and names it for the plugin's key, `event-channel-managarr`. On the first start after an upgrade the plugin copies the files it used to keep under `/data` into that folder. The copy never deletes, renames or edits an old file, and a file already in the data folder is left as it is. The copy is recorded in `migrated.json` in the data folder.
+
+Inside the data folder:
+
+- `settings.json`: a copy of the saved settings. Dispatcharr's database row is the source of truth; this file is a cache of it.
+- `results.json`: the output of the last scan.
+- `undated_first_seen.json`: the first-seen record that `[UndatedAge:N]` and `[UndatedEnded]` read.
+- `group_sources.json`: the record of the dummy EPG sources the plugin created for each group mapping. The plugin uses it to move a channel back off a source later. Keep it: if it is lost, channels stay where they are and nothing is moved back.
+- `ledger.jsonl`: the run ledger, one line per applied run that changed a channel. It is append only and rotates once to `ledger.jsonl.1` at 5 MB. `ledger.offsets.json` and `ledger.lock` are bookkeeping for the copy of the ledger.
+- `usage/event-channel-managarr/`: the anonymous usage counter's install id and send record.
+- `migrated.json`: when the copy ran, which files it copied and which it could not.
+
+Beside the data folder, in `/data/plugins/_data/`:
+
+- `event-channel-managarr.last_run.json`: the last run of each scheduled time. Every worker reads it, so it sits beside the folder rather than inside it.
+- `event-channel-managarr.scan.lock`: the lock that keeps two scans from running at once.
+
+Outside both:
+
+- `/data/exports/`: the CSV exports. Seven plugins share this folder, and the plugin deletes only its own exports from it.
+
+Dispatcharr's **Delete data** option on uninstall removes the data folder. It does not remove the two files beside it.
+
+During the release that moves the files, a worker still running the previous release keeps writing the old files under `/data`. The new release reads both copies of the last-run record and takes both locks, so a scheduled run or a scan that the old worker has started or claimed is not repeated. The old files are safe to delete only when `migrated.json` has an empty `failed` list and none of the old files has changed since the time recorded in it. An old file that still changes means a worker on the previous release is still running.
+
+The old `/data` files were `event_channel_managarr_settings.json`, `event_channel_managarr_results.json`, `event_channel_managarr_undated_first_seen.json`, `event_channel_managarr_group_sources.json`, `event_channel_managarr_ledger.jsonl` (and `.1`), `event_channel_managarr_last_run.json`, `event_channel_managarr_scan.lock` and the folder `/data/plugin_stats/event-channel-managarr/`. Nothing reads `event_channel_managarr_version_check.json` any more, since the update check was removed, so it is not moved.
 
 ## Disclaimer
 
@@ -182,7 +212,7 @@ it never reads a stream URL. **Its only outbound network request is the anonymou
 once called the GitHub releases API was removed in `1.26.2251616`, along with the code behind it.
 
 What it writes is confined to your own Dispatcharr database and its data directory: channel
-visibility in the profiles you select, bindings to a dummy EPG source it manages, and CSV exports, plus one small folder for the anonymous usage count, /data/plugin_stats/event-channel-managarr/ (see [Anonymous usage counts](#anonymous-usage-counts)).
+visibility in the profiles you select, bindings to a dummy EPG source it manages, and CSV exports, plus one small folder for the anonymous usage count (see [Anonymous usage counts](#anonymous-usage-counts) and [Where Event Channel Managarr keeps its files](#where-event-channel-managarr-keeps-its-files)).
 The main scan has a **Dry Run** that writes nothing and exports what it *would* do to CSV. Run that
 first. The other actions that change data (**Run Now**, **Remove EPG from Hidden Channels**, **Clear
 CSV Exports**, **Cleanup Orphaned Tasks**) each ask for confirmation before they act.

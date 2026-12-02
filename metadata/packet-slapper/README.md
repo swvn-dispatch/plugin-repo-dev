@@ -2,7 +2,7 @@
 
 # Packet Slapper
 
-**Version:** `2.2.1` | **Author:** write-erase | **Last Updated:** Nov 24 2026, 19:54 UTC
+**Version:** `2.4.0` | **Author:** write-erase | **Last Updated:** Dec 01 2026, 21:03 UTC
 
 Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics.
 
@@ -14,20 +14,21 @@ Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network c
 
 ### Latest Release
 
-- **Download:** [`packet-slapper-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-2.2.1/packet-slapper-2.2.1.zip)
-- **Built:** Nov 26 2026, 14:04 UTC
-- **Source Commit:** [`fd4e198`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/fd4e198ad4f2edeb8271cb9009d8fe8d842fc591)
+- **Download:** [`packet-slapper-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-2.4.0/packet-slapper-2.4.0.zip)
+- **Built:** Dec 02 2026, 19:08 UTC
+- **Source Commit:** [`3eedb1a`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/3eedb1ad54a487ab7dc8e422791354d5135800c0)
 
 **Checksums:**
 ```
-MD5:    61c9888888d9eece052228ce1d0fedf3
-SHA256: 61a792237ebdc5316b713a15b0fcf4880d69342c021d8ffe2aeba260d3643bb8
+MD5:    a060da45e81d2c8b6d219bcc7c23dfe6
+SHA256: cac7305e832a73dcb5bacf31021a6311a5a9a98e6f72fd1d0375ff0f234d47ae
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `2.4.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-2.4.0/packet-slapper-2.4.0.zip) | Dec 02 2026, 19:08 UTC | [`3eedb1a`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/3eedb1ad54a487ab7dc8e422791354d5135800c0) | a060da45e81d2c8b6d219bcc7c23dfe6 | cac7305e832a73dcb5bacf31021a6311a5a9a98e6f72fd1d0375ff0f234d47ae |
 | `2.2.1` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-2.2.1/packet-slapper-2.2.1.zip) | Nov 26 2026, 14:04 UTC | [`fd4e198`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/fd4e198ad4f2edeb8271cb9009d8fe8d842fc591) | 61c9888888d9eece052228ce1d0fedf3 | 61a792237ebdc5316b713a15b0fcf4880d69342c021d8ffe2aeba260d3643bb8 |
 | `2.0.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-2.0.0/packet-slapper-2.0.0.zip) | Nov 18 2026, 23:15 UTC | [`b119dd7`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/b119dd78f14d4c96893473adc8d7b9dbf4e616d2) | 4033e9d3e23e7c46fc3f81e4bcfb0e95 | 2879bae319423fffb596d9cbc9514d88455ac4461411e5206fdce05aebb7a5ad |
 | `1.3.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-1.3.0/packet-slapper-1.3.0.zip) | Nov 16 2026, 16:34 UTC | [`df29445`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/df29445f1f4d13be10c82d62d942a885c6421456) | 375776049f0fe8b893eaf581796b94cf | a026df44c50a39e5e0bb188e4834d09cdb06612729e40077886f8ad2fb2c88cb |

@@ -2,7 +2,7 @@
 
 # Channel Mapparr
 
-**Version:** `1.26.3262133` | **Author:** PiratesIRC | **Last Updated:** Nov 22 2026, 21:48 UTC
+**Version:** `1.26.3302105` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:26 UTC
 
 Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries.
 
@@ -14,20 +14,21 @@ Standardizes broadcast (OTA) and premium/cable channel names using network data 
 
 ### Latest Release
 
-- **Download:** [`channel-mapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3262133/channel-mapparr-1.26.3262133.zip)
-- **Built:** Nov 26 2026, 14:04 UTC
-- **Source Commit:** [`584250c`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/584250c13b59410fb2cb3a4069d3245dd2e6067d)
+- **Download:** [`channel-mapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip)
+- **Built:** Dec 02 2026, 19:08 UTC
+- **Source Commit:** [`9a6f5c1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef)
 
 **Checksums:**
 ```
-MD5:    4c123784ace78270bd56437311487aa2
-SHA256: 1d992968526936ca6ba44698f6b3ab53182c52395e928a0c84adc5bece164ddf
+MD5:    64bce7402a48155c9584d31a0ce1e4e4
+SHA256: af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.26.3302105` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip) | Dec 02 2026, 19:08 UTC | [`9a6f5c1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef) | 64bce7402a48155c9584d31a0ce1e4e4 | af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679 |
 | `1.26.3262133` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3262133/channel-mapparr-1.26.3262133.zip) | Nov 26 2026, 14:04 UTC | [`584250c`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/584250c13b59410fb2cb3a4069d3245dd2e6067d) | 4c123784ace78270bd56437311487aa2 | 1d992968526936ca6ba44698f6b3ab53182c52395e928a0c84adc5bece164ddf |
 | `1.26.2971911` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.2971911/channel-mapparr-1.26.2971911.zip) | Oct 28 2026, 13:34 UTC | [`b786c14`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/b786c1415f1c629c25bb5c2356ad9d7c2e7e8377) | 77211ee6ccd7ab69867fdea305bf4636 | 7e8c41a78efe6b87adb9243d6cda864c53adbdd2b934580ea0139b58c73456bc |
 
@@ -116,7 +117,28 @@ The server stores that id with the total and the date of the last report, and ke
 
 What counts as an active install: an install that sent at least one report in the last 30 UTC days. A badge changes after the server's hourly recount, which runs at the start of each UTC hour, and Shields may cache the badge for up to an hour more, so a new report can take up to about two hours to show.
 
-The setting is the last one in the settings form, in its own section. Unticking it takes effect when the next action finishes; the plugin then asks the server to delete this install's figures. Once the server confirms the delete, the plugin forgets its id, and ticking the setting again later starts a new one; if the delete could not reach the server, the plugin keeps the id and retries. The plugin keeps that id and the timing of its reports in /data/plugin_stats/channel-mapparr/ (install_id, sent, backoff, disabled, delete_backoff, lock). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete, leaves the old figures on the server, and the new id then sends the full total again, so the badge counts it twice.
+The setting is the last one in the settings form, in its own section. Unticking it takes effect when the next action finishes; the plugin then asks the server to delete this install's figures. Once the server confirms the delete, the plugin forgets its id, and ticking the setting again later starts a new one; if the delete could not reach the server, the plugin keeps the id and retries. The plugin keeps that id and the timing of its reports in the usage folder of its data folder (usage/channel-mapparr/ under /data/plugins/_data/, see Where Channel Mapparr keeps its files) (install_id, sent, backoff, disabled, delete_backoff, lock). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete, leaves the old figures on the server, and the new id then sends the full total again, so the badge counts it twice.
+
+## Where Channel Mapparr keeps its files
+
+The plugin keeps its private files in its data folder. Dispatcharr creates that folder under /data/plugins/_data/, named for the plugin's slug, or its key when it has no slug. The key comes from the plugin's folder name, and the folder can carry different names on different installs (`channel-mapparr`, `channel_maparr` and `channel_mapparr` have all been seen). The folder name follows Dispatcharr's own rule (its `stable_plugin_data_path` function); this repository does not verify that rule. When the directory Dispatcharr passes differs from the one the plugin resolved, the plugin names the resolved directory in a warning. On the first start after an upgrade the plugin copies the files it used to keep under /data into that folder. The copy never deletes, renames or edits an old file, and a file already in the data folder is left as it is. The copy is recorded in migrated.json in the data folder.
+
+Inside the data folder:
+
+- channel_mapparr_loaded_channels.json: the last channel list the plugin loaded.
+- channel_mapparr_progress.json: the progress of the running or last action, read by Show Status.
+- channel_mapparr_m3u_import_results.json: the results of the last M3U import.
+- channel_maparr_rename_counts.jsonl: the Channels Renamed tally, one line per run that renamed a channel. It is append only.
+- logo_backups/: the logos that Replace Logos (tv-logos) replaced, saved before each real run changes anything.
+- usage/channel-mapparr/: the usage reporter's install id and send record.
+
+Outside the data folder:
+
+- /data/plugins/_shared/newsflasharr/channel-mapparr/: the emailed reports that Newsflasharr attaches. Newsflasharr reads them from there.
+- /data/exports/: the CSV exports. Seven plugins share this folder, and the plugin deletes only its own exports from it.
+- /data/channel-mapparr/report_count.json: the count of reports built, which Newsflasharr's Show Status reads at that path, so it stays there.
+
+Delete data on uninstall removes the data folder, with the tally and the install id in it. It does not remove the shared reports folder or /data/exports. Once migrated.json shows no failed copy, the old /data files can be removed by hand, provided no old file has changed since the time recorded in migrated.json, because a process still running the previous version keeps writing them.
 
 ## Documentation
 

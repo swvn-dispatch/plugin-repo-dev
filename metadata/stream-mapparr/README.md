@@ -2,7 +2,7 @@
 
 # Stream-Mapparr
 
-**Version:** `1.26.3281300` | **Author:** PiratesIRC | **Last Updated:** Nov 24 2026, 13:10 UTC
+**Version:** `1.26.3331356` | **Author:** PiratesIRC | **Last Updated:** Nov 29 2026, 14:45 UTC
 
 Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup.
 
@@ -14,20 +14,21 @@ Automatically add matching streams to channels based on name similarity and qual
 
 ### Latest Release
 
-- **Download:** [`stream-mapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.3281300/stream-mapparr-1.26.3281300.zip)
-- **Built:** Nov 26 2026, 14:05 UTC
-- **Source Commit:** [`9b43e62`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9b43e6226e91fd0d125e22e9c8ca1885f94f38f2)
+- **Download:** [`stream-mapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.3331356/stream-mapparr-1.26.3331356.zip)
+- **Built:** Dec 02 2026, 19:08 UTC
+- **Source Commit:** [`d545b86`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d545b8618cf5cfe5d7ff48425de6663f87b9f4d7)
 
 **Checksums:**
 ```
-MD5:    68ffe22b04c5ea191f4a2e15205acfd2
-SHA256: bb4501b86e6be244c01b3d3445366069eec872715e4e0145ead4b8f7814a0d35
+MD5:    1a7fdbb49161592082ee7a598c36dd3e
+SHA256: 94111d6ad5d558f2f5035df128a6621080215c57e6635b8447b558beafad55a1
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.26.3331356` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.3331356/stream-mapparr-1.26.3331356.zip) | Dec 02 2026, 19:08 UTC | [`d545b86`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d545b8618cf5cfe5d7ff48425de6663f87b9f4d7) | 1a7fdbb49161592082ee7a598c36dd3e | 94111d6ad5d558f2f5035df128a6621080215c57e6635b8447b558beafad55a1 |
 | `1.26.3281300` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.3281300/stream-mapparr-1.26.3281300.zip) | Nov 26 2026, 14:05 UTC | [`9b43e62`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9b43e6226e91fd0d125e22e9c8ca1885f94f38f2) | 68ffe22b04c5ea191f4a2e15205acfd2 | bb4501b86e6be244c01b3d3445366069eec872715e4e0145ead4b8f7814a0d35 |
 | `1.26.3052124` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.3052124/stream-mapparr-1.26.3052124.zip) | Nov 12 2026, 17:17 UTC | [`2bfc663`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/2bfc66325972f34a8194440859fb3bcb28bbe634) | ac97f20d0188c39426f1ad346af738c4 | f1b01dd40b5e3726cd8e142ba1f617c799efbb26859d7aa1777e1981db8d7414 |
 | `1.26.2981400` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.2981400/stream-mapparr-1.26.2981400.zip) | Oct 28 2026, 13:35 UTC | [`878c8e0`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/878c8e0ff3413d753294702c23d245e6e106b83d) | 9a6bee09934b90dc16f00442121dea57 | 0f39d7c1fc820c6a16e34e59091f092a4d8032eed0fcb1ffe07aa4ae5834cd7e |
@@ -384,10 +385,13 @@ again, so the badge counts those matches twice.
 
 Dispatcharr 0.34 gives each plugin a private data directory. On that version Stream-Mapparr
 keeps its state there, in `/data/plugins/_data/<plugin id>/` (for this plugin,
-`/data/plugins/_data/stream-mapparr/`). It holds the saved settings cache, the processed
-results, the last run's results, the match tally behind the Streams Matched badge, the
-channel snapshots, the readouts written when `/config` cannot be written, and the usage
-counts folder. On Dispatcharr 0.33 nothing moves.
+`/data/plugins/_data/stream-mapparr/`). It holds the saved settings cache (`settings.json`),
+the processed results (`processed.json`), the last run's results (`last_results.json`), the
+live operation progress (`progress.json`), the pick list names (`pick_list_names.json`), the
+run timing (`run_timing.json`), the throughput cache (`throughput_cache.json`), the scheduled
+run stamp (`scheduled_run.json`), the match tally behind the Streams Matched badge
+(`match_counts.jsonl`), the channel snapshots, the readouts written when `/config` cannot be
+written, and the usage counts folder. On Dispatcharr 0.33 nothing moves.
 
 Four other places hold files:
 

@@ -2,7 +2,7 @@
 
 # EPG & Sports Editor
 
-**Version:** `0.6.05` | **Author:** jstevenscl | **Last Updated:** Nov 24 2026, 04:54 UTC
+**Version:** `0.6.06` | **Author:** jstevenscl | **Last Updated:** Nov 28 2026, 06:11 UTC
 
 Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically.
 
@@ -14,20 +14,21 @@ Transform and clean your EPG data using regex and find/replace rules. Creates vi
 
 ### Latest Release
 
-- **Download:** [`epg-and-sports-editor-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.05/epg-and-sports-editor-0.6.05.zip)
-- **Built:** Nov 26 2026, 14:04 UTC
-- **Source Commit:** [`11becc3`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/11becc369c620580c8b60326fdd75292ee58089e)
+- **Download:** [`epg-and-sports-editor-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.06/epg-and-sports-editor-0.6.06.zip)
+- **Built:** Dec 02 2026, 19:08 UTC
+- **Source Commit:** [`36e09c5`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/36e09c52142ae77cc87245d4a807b7d2604c0277)
 
 **Checksums:**
 ```
-MD5:    c4b9ca80b6f28b9f06cb54cce53faedb
-SHA256: 6aee78675f41a7d6216029c215ed87f6f72a780b047acd6b74a68d74d80957a2
+MD5:    7da305f09a639f24430dd13cb324ded4
+SHA256: 9aa144e15bf6404004ed1bbded7a75f32ee1e85b26d8bc065028768048aafc5e
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `0.6.06` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.06/epg-and-sports-editor-0.6.06.zip) | Dec 02 2026, 19:08 UTC | [`36e09c5`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/36e09c52142ae77cc87245d4a807b7d2604c0277) | 7da305f09a639f24430dd13cb324ded4 | 9aa144e15bf6404004ed1bbded7a75f32ee1e85b26d8bc065028768048aafc5e |
 | `0.6.05` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.05/epg-and-sports-editor-0.6.05.zip) | Nov 26 2026, 14:04 UTC | [`11becc3`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/11becc369c620580c8b60326fdd75292ee58089e) | c4b9ca80b6f28b9f06cb54cce53faedb | 6aee78675f41a7d6216029c215ed87f6f72a780b047acd6b74a68d74d80957a2 |
 | `0.6.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.0/epg-and-sports-editor-0.6.0.zip) | Nov 18 2026, 23:14 UTC | [`7072b06`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/7072b066ebb901d36fc88d068f8fd9c667d0fd98) | e7a927efac7c92c615e2eeec3b4cdd38 | bd58f26c8fa923a1b88929df78203e51ae2efb15440b1658a329ed1f442cec09 |
 | `0.5.23` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.5.23/epg-and-sports-editor-0.5.23.zip) | Nov 16 2026, 16:33 UTC | [`7041747`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/70417476525fe72bd0c60f71c2925170c13ec04c) | d49e3d29b71f98e20e1f7d8e95d95411 | 0a011b137a0ec6370fec7308c4e435df6cd4743edd797ba6f8b0f04e5d883364 |
