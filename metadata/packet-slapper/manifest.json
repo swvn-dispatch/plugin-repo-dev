@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:08:59Z",
+  "generated_at": "2026-12-03T13:53:16Z",
   "manifest": {
     "slug": "packet-slapper",
     "name": "Packet Slapper",
@@ -12,7 +12,7 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-01T21:03:02Z",
-    "download_count": 9,
+    "download_count": 10,
     "latest": {
       "version": "2.4.0",
       "commit_sha": "3eedb1ad54a487ab7dc8e422791354d5135800c0",
@@ -28,7 +28,7 @@
       "latest_url": "packet-slapper-2.4.0/packet-slapper-2.4.0.zip",
       "url": "packet-slapper-2.4.0/packet-slapper-2.4.0.zip",
       "size": 78,
-      "download_count": 0
+      "download_count": 1
     },
     "versions": [
       {
@@ -44,7 +44,7 @@
         "source_url": "https://github.com/write-erase/packet-slapper/releases/download/v2.4.0/packet-slapper.zip",
         "url": "packet-slapper-2.4.0/packet-slapper-2.4.0.zip",
         "size": 78,
-        "download_count": 0
+        "download_count": 1
       },
       {
         "version": "2.2.1",
