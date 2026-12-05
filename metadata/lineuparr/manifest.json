@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:53:16Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "lineuparr",
     "name": "Lineuparr",
@@ -10,7 +10,13 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-26T18:25:16-05:00",
-    "download_count": 6,
+    "download_count": 7,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.26.3302148",
       "commit_sha": "462c5c71fffe53b36b5f6260586eaea46d2d3ce6",
@@ -25,7 +31,7 @@
       "latest_url": "lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip",
       "url": "lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip",
       "size": 480,
-      "download_count": 2
+      "download_count": 3
     },
     "versions": [
       {
@@ -40,7 +46,7 @@
         "min_dispatcharr_version": "v0.34.0",
         "url": "lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip",
         "size": 480,
-        "download_count": 2
+        "download_count": 3
       },
       {
         "version": "1.26.3262133",

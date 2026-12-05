@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T05:14:00Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "youtubearr",
     "name": "YouTubearr",
@@ -11,6 +11,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-09-16T12:55:53Z",
     "download_count": 1,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.40.1",
       "commit_sha": "e14ea92d80763c52784047f843aa76069b45c7c1",

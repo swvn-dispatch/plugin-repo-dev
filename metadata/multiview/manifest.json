@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T05:30:20Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "multiview",
     "name": "Multiview",
@@ -14,6 +14,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-18T18:51:56Z",
     "download_count": 4,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "0.7.0",
       "commit_sha": "eab5162c0f4ef513dcc73b1cd6d5932504274722",

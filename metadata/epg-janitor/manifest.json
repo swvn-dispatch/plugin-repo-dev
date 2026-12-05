@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:53:16Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "epg-janitor",
     "name": "EPG Janitor",
@@ -16,7 +16,13 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-28T21:25:38Z",
-    "download_count": 4,
+    "download_count": 5,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.26.3322055",
       "commit_sha": "31dc56e4b7ca5ac14c65b068571ea23f6a466811",
@@ -31,7 +37,7 @@
       "latest_url": "epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip",
       "url": "epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip",
       "size": 514,
-      "download_count": 1
+      "download_count": 2
     },
     "versions": [
       {
@@ -46,7 +52,7 @@
         "source_url": "https://github.com/PiratesIRC/Dispatcharr-EPG-Janitor-Plugin/releases/download/1.26.3322055/EPG-Janitor.zip",
         "url": "epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip",
         "size": 514,
-        "download_count": 1
+        "download_count": 2
       },
       {
         "version": "1.26.3262133",

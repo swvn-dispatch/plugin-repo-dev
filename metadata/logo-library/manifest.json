@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T05:30:20Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "logo-library",
     "name": "Logo Library",
@@ -14,6 +14,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-17T01:31:49Z",
     "download_count": 4,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "0.2.0",
       "commit_sha": "27483a186b0fe69b33b582ec369dc3aca3bbaf8b",

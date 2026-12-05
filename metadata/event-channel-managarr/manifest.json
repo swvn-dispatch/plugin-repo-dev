@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:53:16Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "event-channel-managarr",
     "name": "Event Channel Managarr",
@@ -15,7 +15,13 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-28T20:18:38Z",
-    "download_count": 5,
+    "download_count": 6,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.26.3321948",
       "commit_sha": "d7a97e044a7fd11d7203c69e2888358244282c32",
@@ -31,7 +37,7 @@
       "latest_url": "event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip",
       "url": "event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip",
       "size": 292,
-      "download_count": 1
+      "download_count": 2
     },
     "versions": [
       {
@@ -47,7 +53,7 @@
         "source_url": "https://github.com/PiratesIRC/Dispatcharr-Event-Channel-Managarr-Plugin/releases/download/v1.26.3321948/Event-Channel-Managarr.zip",
         "url": "event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip",
         "size": 292,
-        "download_count": 1
+        "download_count": 2
       },
       {
         "version": "1.26.3262214",

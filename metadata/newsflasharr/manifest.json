@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T05:14:00Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "newsflasharr",
     "name": "Newsflasharr",
@@ -14,6 +14,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-10-10T21:19:00Z",
     "download_count": 1,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.26.2832058",
       "commit_sha": "13822829cdf4fed14bf51148eceb56804a0c57b8",

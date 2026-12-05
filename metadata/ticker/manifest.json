@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:59:54Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "ticker",
     "name": "Ticker",
@@ -13,6 +13,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-22T07:26:47Z",
     "download_count": 5,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "0.6.01",
       "commit_sha": "a34a834d297e319d33109032c5966013b5347601",

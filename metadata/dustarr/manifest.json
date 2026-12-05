@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:53:16Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "dustarr",
     "name": "Dustarr",
@@ -16,7 +16,13 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-26T18:25:48-05:00",
-    "download_count": 4,
+    "download_count": 5,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.26.3302105",
       "commit_sha": "bf84f6245a02b58af5d4c2f458a95c8cad147304",
@@ -32,7 +38,7 @@
       "latest_url": "dustarr-1.26.3302105/dustarr-1.26.3302105.zip",
       "url": "dustarr-1.26.3302105/dustarr-1.26.3302105.zip",
       "size": 151,
-      "download_count": 1
+      "download_count": 2
     },
     "versions": [
       {
@@ -48,7 +54,7 @@
         "source_url": "https://github.com/PiratesIRC/Dispatcharr-Dustarr-Plugin/releases/download/1.26.3302105/Dustarr-1.26.3302105.zip",
         "url": "dustarr-1.26.3302105/dustarr-1.26.3302105.zip",
         "size": 151,
-        "download_count": 1
+        "download_count": 2
       },
       {
         "version": "1.26.3251749",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:59:54Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "stream-probe",
     "name": "Stream Probe",
@@ -13,6 +13,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-21T12:40:21-05:00",
     "download_count": 2,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.2.2",
       "commit_sha": "24ddc0e14ab2f36b26a7577252a4488a7ff92adf",

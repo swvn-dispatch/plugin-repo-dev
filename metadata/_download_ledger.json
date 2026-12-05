@@ -1,0 +1,1297 @@
+{
+  "observed_at": "2026-12-05T15:16:29.050205+00:00",
+  "plugins": {
+    "aeriotv-presets": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 3
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 3
+        }
+      },
+      "releases": {
+        "443275096": {
+          "assets": {
+            "740361288": 1
+          },
+          "tag": "aeriotv-presets-0.0.7"
+        },
+        "447301879": {
+          "assets": {
+            "755583160": 2
+          },
+          "tag": "aeriotv-presets-0.0.8"
+        }
+      }
+    },
+    "audio-buffer-tuner": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 3
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 3
+        }
+      },
+      "releases": {
+        "426710517": {
+          "assets": {
+            "685103386": 1
+          },
+          "tag": "audio-buffer-tuner-0.3.5"
+        },
+        "450672241": {
+          "assets": {
+            "765369797": 2
+          },
+          "tag": "audio-buffer-tuner-0.4.2"
+        }
+      }
+    },
+    "automap-channelarr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 3
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 3
+        }
+      },
+      "releases": {
+        "426810590": {
+          "assets": {
+            "685335963": 2
+          },
+          "tag": "automap-channelarr-0.2.0"
+        },
+        "443275183": {
+          "assets": {
+            "740361544": 1
+          },
+          "tag": "automap-channelarr-0.4.2"
+        }
+      }
+    },
+    "channel-mapparr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 5
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 5
+        }
+      },
+      "releases": {
+        "426710595": {
+          "assets": {
+            "685103528": 1
+          },
+          "tag": "channel-mapparr-1.26.2971911"
+        },
+        "459494471": {
+          "assets": {
+            "796173491": 2
+          },
+          "tag": "channel-mapparr-1.26.3262133"
+        },
+        "466753045": {
+          "assets": {
+            "823648350": 2
+          },
+          "tag": "channel-mapparr-1.26.3302105"
+        }
+      }
+    },
+    "channel-name-cleaner": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426710654": {
+          "assets": {
+            "685103675": 1
+          },
+          "tag": "channel-name-cleaner-0.2.0"
+        }
+      }
+    },
+    "clapparr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426710736": {
+          "assets": {
+            "685103886": 1
+          },
+          "tag": "clapparr-1.3.0"
+        }
+      }
+    },
+    "could-not-dispatch": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 4
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 4
+        }
+      },
+      "releases": {
+        "426710807": {
+          "assets": {
+            "685104024": 1
+          },
+          "tag": "could-not-dispatch-0.6.0"
+        },
+        "443275281": {
+          "assets": {
+            "740361793": 1
+          },
+          "tag": "could-not-dispatch-0.7.5"
+        },
+        "450672326": {
+          "assets": {
+            "765369993": 2
+          },
+          "tag": "could-not-dispatch-0.8.0"
+        }
+      }
+    },
+    "decypharr-vod": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426710895": {
+          "assets": {
+            "685104201": 1
+          },
+          "tag": "decypharr-vod-1.0.7"
+        }
+      }
+    },
+    "dispatcharr-exporter": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 7
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 7
+        }
+      },
+      "releases": {
+        "426710982": {
+          "assets": {
+            "685104381": 2
+          },
+          "tag": "dispatcharr-exporter-3.1.0"
+        },
+        "443275378": {
+          "assets": {
+            "740362029": 1
+          },
+          "tag": "dispatcharr-exporter-3.2.0"
+        },
+        "447301985": {
+          "assets": {
+            "755583544": 2
+          },
+          "tag": "dispatcharr-exporter-3.3.0"
+        },
+        "450672373": {
+          "assets": {
+            "765370131": 2
+          },
+          "tag": "dispatcharr-exporter-3.4.0"
+        }
+      }
+    },
+    "dispatcharr-ranked-matchups": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 7
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 7
+        }
+      },
+      "releases": {
+        "426711066": {
+          "assets": {
+            "685104549": 1
+          },
+          "tag": "dispatcharr-ranked-matchups-1.36.0"
+        },
+        "443275469": {
+          "assets": {
+            "740362251": 1
+          },
+          "tag": "dispatcharr-ranked-matchups-1.36.2"
+        },
+        "459494592": {
+          "assets": {
+            "796173923": 2
+          },
+          "tag": "dispatcharr-ranked-matchups-1.39.0"
+        },
+        "466753141": {
+          "assets": {
+            "823648656": 3
+          },
+          "tag": "dispatcharr-ranked-matchups-2.0.2"
+        }
+      }
+    },
+    "dispatchwrapparr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426711140": {
+          "assets": {
+            "685104673": 1
+          },
+          "tag": "dispatchwrapparr-1.7.8"
+        }
+      }
+    },
+    "dustarr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 5
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 5
+        }
+      },
+      "releases": {
+        "426711217": {
+          "assets": {
+            "685104847": 1
+          },
+          "tag": "dustarr-1.26.2901903"
+        },
+        "459494710": {
+          "assets": {
+            "796174278": 2
+          },
+          "tag": "dustarr-1.26.3251749"
+        },
+        "466753223": {
+          "assets": {
+            "823648845": 2
+          },
+          "tag": "dustarr-1.26.3302105"
+        }
+      }
+    },
+    "embyfin-stream-cleanup": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426711284": {
+          "assets": {
+            "685104978": 1
+          },
+          "tag": "embyfin-stream-cleanup-1.3.0"
+        }
+      }
+    },
+    "epg-and-sports-editor": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 12
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 12
+        }
+      },
+      "releases": {
+        "426711360": {
+          "assets": {
+            "685105127": 1
+          },
+          "tag": "epg-and-sports-editor-0.5.13"
+        },
+        "426810770": {
+          "assets": {
+            "685336357": 2
+          },
+          "tag": "epg-and-sports-editor-0.5.14"
+        },
+        "443275565": {
+          "assets": {
+            "740362477": 1
+          },
+          "tag": "epg-and-sports-editor-0.5.21"
+        },
+        "447302100": {
+          "assets": {
+            "755583839": 2
+          },
+          "tag": "epg-and-sports-editor-0.5.23"
+        },
+        "450672436": {
+          "assets": {
+            "765370357": 2
+          },
+          "tag": "epg-and-sports-editor-0.6.0"
+        },
+        "459494813": {
+          "assets": {
+            "796174542": 2
+          },
+          "tag": "epg-and-sports-editor-0.6.05"
+        },
+        "466753309": {
+          "assets": {
+            "823649103": 2
+          },
+          "tag": "epg-and-sports-editor-0.6.06"
+        }
+      }
+    },
+    "epg-janitor": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 5
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 5
+        }
+      },
+      "releases": {
+        "426711422": {
+          "assets": {
+            "685105263": 1
+          },
+          "tag": "epg-janitor-1.26.2971931"
+        },
+        "459494899": {
+          "assets": {
+            "796174821": 2
+          },
+          "tag": "epg-janitor-1.26.3262133"
+        },
+        "466753395": {
+          "assets": {
+            "823649327": 2
+          },
+          "tag": "epg-janitor-1.26.3322055"
+        }
+      }
+    },
+    "event-channel-managarr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 6
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 6
+        }
+      },
+      "releases": {
+        "426711491": {
+          "assets": {
+            "685105414": 1
+          },
+          "tag": "event-channel-managarr-1.26.2981641"
+        },
+        "443275664": {
+          "assets": {
+            "740362718": 1
+          },
+          "tag": "event-channel-managarr-1.26.3111512"
+        },
+        "459494992": {
+          "assets": {
+            "796175055": 2
+          },
+          "tag": "event-channel-managarr-1.26.3262214"
+        },
+        "466753466": {
+          "assets": {
+            "823649663": 2
+          },
+          "tag": "event-channel-managarr-1.26.3321948"
+        }
+      }
+    },
+    "gluetun-rotate": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 4
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 4
+        }
+      },
+      "releases": {
+        "426711560": {
+          "assets": {
+            "685105529": 1
+          },
+          "tag": "gluetun-rotate-0.4.0"
+        },
+        "443275740": {
+          "assets": {
+            "740362888": 1
+          },
+          "tag": "gluetun-rotate-0.5.2"
+        },
+        "450672487": {
+          "assets": {
+            "765370499": 2
+          },
+          "tag": "gluetun-rotate-0.6.0"
+        }
+      }
+    },
+    "guide-watchdog": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 2
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 2
+        }
+      },
+      "releases": {
+        "459495105": {
+          "assets": {
+            "796175384": 2
+          },
+          "tag": "guide-watchdog-1.2.2"
+        }
+      }
+    },
+    "iptv-checker": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 6
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 6
+        }
+      },
+      "releases": {
+        "426711624": {
+          "assets": {
+            "685105674": 1
+          },
+          "tag": "iptv-checker-1.26.2901902"
+        },
+        "443275815": {
+          "assets": {
+            "740363116": 1
+          },
+          "tag": "iptv-checker-1.26.3121307"
+        },
+        "459495190": {
+          "assets": {
+            "796175687": 2
+          },
+          "tag": "iptv-checker-1.26.3262133"
+        },
+        "466753548": {
+          "assets": {
+            "823649911": 2
+          },
+          "tag": "iptv-checker-1.26.3302104"
+        }
+      }
+    },
+    "lineuparr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 7
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 7
+        }
+      },
+      "releases": {
+        "426711683": {
+          "assets": {
+            "685105778": 1
+          },
+          "tag": "lineuparr-1.26.2901915"
+        },
+        "443275885": {
+          "assets": {
+            "740363269": 1
+          },
+          "tag": "lineuparr-1.26.3052143"
+        },
+        "459495266": {
+          "assets": {
+            "796176067": 2
+          },
+          "tag": "lineuparr-1.26.3262133"
+        },
+        "466753620": {
+          "assets": {
+            "823650165": 3
+          },
+          "tag": "lineuparr-1.26.3302148"
+        }
+      }
+    },
+    "logo-library": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 4
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 4
+        }
+      },
+      "releases": {
+        "447302232": {
+          "assets": {
+            "755584249": 2
+          },
+          "tag": "logo-library-0.1.2"
+        },
+        "450672552": {
+          "assets": {
+            "765370656": 2
+          },
+          "tag": "logo-library-0.2.0"
+        }
+      }
+    },
+    "m3u-expiration-notifier": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426711760": {
+          "assets": {
+            "685105938": 1
+          },
+          "tag": "m3u-expiration-notifier-1.0.0"
+        }
+      }
+    },
+    "multiview": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 4
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 4
+        }
+      },
+      "releases": {
+        "426711837": {
+          "assets": {
+            "685106113": 1
+          },
+          "tag": "multiview-0.5.0"
+        },
+        "443275963": {
+          "assets": {
+            "740363516": 1
+          },
+          "tag": "multiview-0.6.0"
+        },
+        "450672635": {
+          "assets": {
+            "765370931": 2
+          },
+          "tag": "multiview-0.7.0"
+        }
+      }
+    },
+    "newsflasharr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426711927": {
+          "assets": {
+            "685106282": 1
+          },
+          "tag": "newsflasharr-1.26.2832058"
+        }
+      }
+    },
+    "packet-slapper": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 11
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 11
+        }
+      },
+      "releases": {
+        "426712020": {
+          "assets": {
+            "685106444": 1
+          },
+          "tag": "packet-slapper-1.0.4"
+        },
+        "426810903": {
+          "assets": {
+            "685336690": 2
+          },
+          "tag": "packet-slapper-1.1.0"
+        },
+        "447302332": {
+          "assets": {
+            "755584509": 2
+          },
+          "tag": "packet-slapper-1.3.0"
+        },
+        "450672693": {
+          "assets": {
+            "765371134": 2
+          },
+          "tag": "packet-slapper-2.0.0"
+        },
+        "459495369": {
+          "assets": {
+            "796176476": 2
+          },
+          "tag": "packet-slapper-2.2.1"
+        },
+        "466753804": {
+          "assets": {
+            "823650416": 2
+          },
+          "tag": "packet-slapper-2.4.0"
+        }
+      }
+    },
+    "pirate-weatharr-station": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426712106": {
+          "assets": {
+            "685106617": 1
+          },
+          "tag": "pirate-weatharr-station-1.6.0"
+        }
+      }
+    },
+    "profilarr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426712226": {
+          "assets": {
+            "685106829": 1
+          },
+          "tag": "profilarr-2.1.6"
+        }
+      }
+    },
+    "reservoarr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 2
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 2
+        }
+      },
+      "releases": {
+        "426712314": {
+          "assets": {
+            "685106961": 1
+          },
+          "tag": "reservoarr-6.5.0"
+        },
+        "443276079": {
+          "assets": {
+            "740363866": 1
+          },
+          "tag": "reservoarr-6.8.0"
+        }
+      }
+    },
+    "sample-manifest-v1": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426712382": {
+          "assets": {
+            "685107071": 1
+          },
+          "tag": "sample-manifest-v1-1.0.0"
+        }
+      }
+    },
+    "sample-manifest-v2": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426712457": {
+          "assets": {
+            "685107190": 1
+          },
+          "tag": "sample-manifest-v2-1.0.0"
+        }
+      }
+    },
+    "segmentarr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426712526": {
+          "assets": {
+            "685107310": 1
+          },
+          "tag": "segmentarr-1.5.7"
+        }
+      }
+    },
+    "stream-dripper": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426712614": {
+          "assets": {
+            "685107454": 1
+          },
+          "tag": "stream-dripper-2.0.0"
+        }
+      }
+    },
+    "stream-guard": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 2
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 2
+        }
+      },
+      "releases": {
+        "459495521": {
+          "assets": {
+            "796176912": 2
+          },
+          "tag": "stream-guard-1.2.3"
+        }
+      }
+    },
+    "stream-mapparr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 6
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 6
+        }
+      },
+      "releases": {
+        "426712684": {
+          "assets": {
+            "685107621": 1
+          },
+          "tag": "stream-mapparr-1.26.2981400"
+        },
+        "443276179": {
+          "assets": {
+            "740364175": 1
+          },
+          "tag": "stream-mapparr-1.26.3052124"
+        },
+        "459495616": {
+          "assets": {
+            "796177212": 2
+          },
+          "tag": "stream-mapparr-1.26.3281300"
+        },
+        "466753970": {
+          "assets": {
+            "823650738": 2
+          },
+          "tag": "stream-mapparr-1.26.3331356"
+        }
+      }
+    },
+    "stream-probe": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 2
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 2
+        }
+      },
+      "releases": {
+        "459495718": {
+          "assets": {
+            "796177526": 2
+          },
+          "tag": "stream-probe-1.2.2"
+        }
+      }
+    },
+    "stream-usage": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 2
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 2
+        }
+      },
+      "releases": {
+        "459495814": {
+          "assets": {
+            "796177869": 2
+          },
+          "tag": "stream-usage-0.2.2"
+        }
+      }
+    },
+    "tablo-tuner": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 4
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 4
+        }
+      },
+      "releases": {
+        "443276286": {
+          "assets": {
+            "740364545": 1
+          },
+          "tag": "tablo-tuner-0.1.0"
+        },
+        "466754040": {
+          "assets": {
+            "823650995": 3
+          },
+          "tag": "tablo-tuner-0.1.2"
+        }
+      }
+    },
+    "telegram-alerts": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426712766": {
+          "assets": {
+            "685107792": 1
+          },
+          "tag": "telegram-alerts-0.4.5"
+        }
+      }
+    },
+    "ticker": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 5
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 5
+        }
+      },
+      "releases": {
+        "426712852": {
+          "assets": {
+            "685107954": 1
+          },
+          "tag": "ticker-0.5.05"
+        },
+        "450672815": {
+          "assets": {
+            "765371423": 2
+          },
+          "tag": "ticker-0.6.0"
+        },
+        "459495917": {
+          "assets": {
+            "796178272": 2
+          },
+          "tag": "ticker-0.6.01"
+        }
+      }
+    },
+    "twitcharr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 6
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 6
+        }
+      },
+      "releases": {
+        "426712931": {
+          "assets": {
+            "685108107": 1
+          },
+          "tag": "twitcharr-1.3.2"
+        },
+        "443276367": {
+          "assets": {
+            "740364733": 1
+          },
+          "tag": "twitcharr-1.3.3"
+        },
+        "459496027": {
+          "assets": {
+            "796178636": 2
+          },
+          "tag": "twitcharr-1.3.6"
+        },
+        "466754138": {
+          "assets": {
+            "823651260": 2
+          },
+          "tag": "twitcharr-1.3.9"
+        }
+      }
+    },
+    "uk-sport-on-tv": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "443276449": {
+          "assets": {
+            "740364902": 1
+          },
+          "tag": "uk-sport-on-tv-0.3.0"
+        }
+      }
+    },
+    "underfed": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 4
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 4
+        }
+      },
+      "releases": {
+        "426713010": {
+          "assets": {
+            "685108243": 1
+          },
+          "tag": "underfed-0.9.0"
+        },
+        "443276537": {
+          "assets": {
+            "740365086": 1
+          },
+          "tag": "underfed-0.9.2"
+        },
+        "450672897": {
+          "assets": {
+            "765371594": 2
+          },
+          "tag": "underfed-0.10.0"
+        }
+      }
+    },
+    "viewarr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 2
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 2
+        }
+      },
+      "releases": {
+        "466754260": {
+          "assets": {
+            "823651605": 2
+          },
+          "tag": "viewarr-0.6.14"
+        }
+      }
+    },
+    "vod-manager": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 3
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 3
+        }
+      },
+      "releases": {
+        "426713092": {
+          "assets": {
+            "685108413": 1
+          },
+          "tag": "vod-manager-2.6.4"
+        },
+        "459496165": {
+          "assets": {
+            "796179060": 2
+          },
+          "tag": "vod-manager-2.6.5"
+        }
+      }
+    },
+    "vod-probe": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426713174": {
+          "assets": {
+            "685108594": 1
+          },
+          "tag": "vod-probe-1.3.4"
+        }
+      }
+    },
+    "vod2mlib": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426713282": {
+          "assets": {
+            "685108750": 1
+          },
+          "tag": "vod2mlib-1.18.1"
+        }
+      }
+    },
+    "waybill": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426713380": {
+          "assets": {
+            "685108907": 1
+          },
+          "tag": "waybill-1.3.0"
+        }
+      }
+    },
+    "youtubearr": {
+      "baseline": {
+        "observed_at": "2026-12-05T15:16:01.430140+00:00",
+        "total": 1
+      },
+      "daily": {
+        "2026-12-05": {
+          "observed_at": "2026-12-05T15:16:29.050205+00:00",
+          "total": 1
+        }
+      },
+      "releases": {
+        "426713466": {
+          "assets": {
+            "685109079": 1
+          },
+          "tag": "youtubearr-1.40.1"
+        }
+      }
+    }
+  },
+  "repository": "swvn-dispatch/plugin-repo-dev",
+  "schema_version": 1
+}

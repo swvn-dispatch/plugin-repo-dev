@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T05:30:20Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "underfed",
     "name": "Underfed",
@@ -13,6 +13,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-11-17T19:51:52Z",
     "download_count": 4,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "0.10.0",
       "commit_sha": "79d5fe6ebf7513d439210eba40de51767d9ed52d",

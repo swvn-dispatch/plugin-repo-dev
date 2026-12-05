@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T05:14:00Z",
+  "generated_at": "2026-12-05T15:16:02Z",
   "manifest": {
     "slug": "sample-manifest-v2",
     "name": "Manifest v2 Example",
@@ -13,6 +13,12 @@
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-10-26T10:14:10-04:00",
     "download_count": 1,
+    "download_stats": {
+      "7d": null,
+      "30d": null,
+      "90d": null,
+      "1y": null
+    },
     "latest": {
       "version": "1.0.0",
       "commit_sha": "bb72d0dde8e796f88a562813f3fb580fa878ce85",
