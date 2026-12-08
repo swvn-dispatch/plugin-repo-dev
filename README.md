@@ -23,12 +23,12 @@ This branch contains all published plugin releases.
 | [`Ranked Matchups (Top Games)`](#ranked-matchups-top-games-) | `2.0.2` | Jacob-Lasky | MIT | Never miss a good game. Scores every upcoming game across 39 leagues, tours and competitions (22 of them soccer, plus NFL, NBA, MLB, NHL, NCAA D1 football and basketball, UFC, boxing, tennis, golf and motorsport), then builds a Top Matchups group holding only the ones worth watching and shows why each game ranked where it did in its EPG description. Finished games can clear themselves out and be replaced from a bench of the next-best fixtures. |
 | [`Dispatchwrapparr`](#dispatchwrapparr) | `1.7.8` | jordandalley | MIT | An intelligent DRM/Clearkey capable stream profile for Dispatcharr |
 | [`Dustarr`](#dustarr) | `1.26.3302105` | PiratesIRC | MIT | Records which channels are actually watched and reports the ones that are not, so you can turn off the dead weight in your lineup. Read only: it never changes a channel and never contacts your provider. |
-| [`EPG & Sports Editor`](#epg-sports-editor) | `0.6.06` | jstevenscl | MIT | Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically. |
+| [`EPG & Sports Editor`](#epg-sports-editor) | `0.6.07` | jstevenscl | MIT | Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically. |
 | [`EPG Janitor`](#epg-janitor) | `1.26.3322055` | PiratesIRC | MIT | Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments. |
 | [`Event Channel Managarr`](#event-channel-managarr) | `1.26.3321948` | PiratesIRC | MIT | Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG. |
 | [`Gluetun Rotate`](#gluetun-rotate) | `0.6.0` | PilaScat | MIT | Moves Gluetun to another VPN server when the IPTV provider refuses the current exit address. |
 | [`Guide Watchdog`](#guide-watchdog) | `1.2.2` | funkasaur | MIT | Alerts by Telegram/email when an EPG source errors, stops refreshing or is about to run out of listings, or guide coverage drops; one alert when it starts, one when it clears. |
-| [`IPTV Checker`](#iptv-checker) | `1.26.3302104` | PiratesIRC | MIT | A Dispatcharr Plugin that goes through a playlist to check IPTV channels |
+| [`IPTV Checker`](#iptv-checker) | `1.26.3401200` | PiratesIRC | MIT | A Dispatcharr Plugin that goes through a playlist to check IPTV channels |
 | [`Lineuparr`](#lineuparr) | `1.26.3302148` | PiratesIRC | MIT | Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them. |
 | [`Logo Library`](#logo-library) | `0.2.0` | sethwv | MIT | Assign channel logos from a catalog (like the tv-logo/tv-logos repo) using manual mappings or group-based automatic matching. |
 | [`M3U Expiration Notifier`](#m3u-expiration-notifier) | `1.0.0` | barryanderson | MIT | Checks your M3U account expiration dates on a schedule and emails you before (and when) they expire. |
@@ -37,7 +37,7 @@ This branch contains all published plugin releases.
 | [`Packet Slapper`](#packet-slapper) | `2.4.0` | write-erase | MIT | Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics. |
 | [`PWS - Pirate Weatharr Station`](#pws-pirate-weatharr-station) | `1.6.0` | dexdeadly | MIT | TV-style weather channels powered by the Pirate Weather API & NOAA. Runs up to three stations, each with its own location and Dispatcharr channel. |
 | [`Profilarr`](#profilarr) | `2.1.6` | Tw1zT3d2four7 | MIT | Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directly with a custom user-agent and reconnect handling, and regenerates timestamps (+genpts+igndts+discardcorrupt); cvlc then buffers and delivers the already-clean stream, so downstream players don't freeze on a CDN-hiccup discontinuity. |
-| [`reservoarr`](#reservoarr) | `6.8.0` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
+| [`reservoarr`](#reservoarr) | `6.10.1` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
 | [`Segmentarr`](#segmentarr) | `1.5.7` | Tw1zT3d2four7 | MIT | HLS-segmenting stream profile for Dispatcharr: splits XC/URL provider streams into segments, repairs timestamp breaks, and delivers clean MPEG-TS through cvlc to a matching Output Profile. |
 | [`Stream Dripper`](#stream-dripper) | `2.0.0` | Megamannen | Artistic-2.0 | Automatically drops all active streams once per day at a configured time, with a manual drop-now button. |
 | [`Stream Guard`](#stream-guard) | `1.2.3` | funkasaur | MIT | Alerts when channels silently start playing a different stream (hash-key changes, provider renumbering) and can put the old streams back. |
@@ -284,7 +284,7 @@ Records which channels are actually watched and reports the ones that are not, s
 
 ### [EPG & Sports Editor](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/epg-and-sports-editor/README.md)
 
-**Version:** `0.6.06` | **Author:** jstevenscl | **Last Updated:** Nov 28 2026, 06:11 UTC
+**Version:** `0.6.07` | **Author:** jstevenscl | **Last Updated:** Dec 03 2026, 17:19 UTC
 
 Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically.
 
@@ -293,10 +293,10 @@ Transform and clean your EPG data using regex and find/replace rules. Creates vi
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.6.06`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.06/epg-and-sports-editor-0.6.06.zip)
-- [All Versions (7 available)](./metadata/epg-and-sports-editor)
+- [Latest Release (`0.6.07`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip)
+- [All Versions (8 available)](./metadata/epg-and-sports-editor)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/epg-and-sports-editor) | **Last Change:** [`36e09c5`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/36e09c52142ae77cc87245d4a807b7d2604c0277)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/epg-and-sports-editor) | **Last Change:** [`bf97a4d`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/bf97a4da31bfed0dee469ce8c77b64a9d02da7a9)
 
 ---
 
@@ -377,7 +377,7 @@ Alerts by Telegram/email when an EPG source errors, stops refreshing or is about
 
 ### [IPTV Checker](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/iptv-checker/README.md)
 
-**Version:** `1.26.3302104` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:26 UTC
+**Version:** `1.26.3401200` | **Author:** PiratesIRC | **Last Updated:** Dec 06 2026, 12:33 UTC
 
 A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
@@ -386,10 +386,10 @@ A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3302104`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3302104/iptv-checker-1.26.3302104.zip)
-- [All Versions (4 available)](./metadata/iptv-checker)
+- [Latest Release (`1.26.3401200`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip)
+- [All Versions (5 available)](./metadata/iptv-checker)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/iptv-checker) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/iptv-checker/README.md) | **Last Change:** [`8754fb3`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/8754fb34044158b4eb98e9f87739ab178b282e03)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/iptv-checker) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/iptv-checker/README.md) | **Last Change:** [`dc92307`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/dc9230749c6a699aaf1b78608aa81adfcac8fd08)
 
 ---
 
@@ -542,7 +542,7 @@ Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directl
 
 ### [reservoarr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/reservoarr/README.md)
 
-**Version:** `6.8.0` | **Author:** brko7 | **Last Updated:** Nov 08 2026, 02:28 UTC
+**Version:** `6.10.1` | **Author:** brko7 | **Last Updated:** Dec 08 2026, 08:13 UTC
 
 Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying
 
@@ -551,10 +551,10 @@ Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dyi
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.25.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`6.8.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.8.0/reservoarr-6.8.0.zip)
-- [All Versions (2 available)](./metadata/reservoarr)
+- [Latest Release (`6.10.1`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.10.1/reservoarr-6.10.1.zip)
+- [All Versions (3 available)](./metadata/reservoarr)
 
-**Maintainers:** brko7 | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/reservoarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`523fbc9`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/523fbc98ab92211c19c35f0f20b16f53ece9d6bc)
+**Maintainers:** brko7 | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/reservoarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`9962d07`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9962d0714593f79122dbf2ea00d8eda43409c3d4)
 
 ---
 
@@ -881,4 +881,4 @@ curl https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/ma
 
 ---
 
-*Last updated: Dec 08 2026, 01:03 UTC*
+*Last updated: Dec 08 2026, 13:57 UTC*

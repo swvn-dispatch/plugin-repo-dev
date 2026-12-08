@@ -2,7 +2,7 @@
 
 # IPTV Checker
 
-**Version:** `1.26.3302104` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:26 UTC
+**Version:** `1.26.3401200` | **Author:** PiratesIRC | **Last Updated:** Dec 06 2026, 12:33 UTC
 
 A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
@@ -14,20 +14,21 @@ A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
 ### Latest Release
 
-- **Download:** [`iptv-checker-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3302104/iptv-checker-1.26.3302104.zip)
-- **Built:** Dec 02 2026, 19:08 UTC
-- **Source Commit:** [`8754fb3`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/8754fb34044158b4eb98e9f87739ab178b282e03)
+- **Download:** [`iptv-checker-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip)
+- **Built:** Dec 08 2026, 13:55 UTC
+- **Source Commit:** [`dc92307`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/dc9230749c6a699aaf1b78608aa81adfcac8fd08)
 
 **Checksums:**
 ```
-MD5:    b7b100c80ee88a7f650f8e0dfe64cad6
-SHA256: 11bb87c067c66837b5383760b21df5005d66d4f06ecec608fc79fd2aabd1025f
+MD5:    dfb01cfe12d96d9e25dd013fe289d4e0
+SHA256: f1cec7e72b4ea782e1fe4bcd39f66504961eab17fa31d3db4dbea524dfdf6620
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.26.3401200` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip) | Dec 08 2026, 13:55 UTC | [`dc92307`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/dc9230749c6a699aaf1b78608aa81adfcac8fd08) | dfb01cfe12d96d9e25dd013fe289d4e0 | f1cec7e72b4ea782e1fe4bcd39f66504961eab17fa31d3db4dbea524dfdf6620 |
 | `1.26.3302104` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3302104/iptv-checker-1.26.3302104.zip) | Dec 02 2026, 19:08 UTC | [`8754fb3`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/8754fb34044158b4eb98e9f87739ab178b282e03) | b7b100c80ee88a7f650f8e0dfe64cad6 | 11bb87c067c66837b5383760b21df5005d66d4f06ecec608fc79fd2aabd1025f |
 | `1.26.3262133` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3262133/iptv-checker-1.26.3262133.zip) | Nov 26 2026, 14:04 UTC | [`94a0f44`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/94a0f446dd708f749444c8523d2afd1cee714333) | bb8982de6f848f6d5166ca9bac756eeb | 6f9074357bbeab17e9ca40c0324e9ac262a8c4f46a26db3f0eb62962c7628aa6 |
 | `1.26.3121307` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3121307/iptv-checker-1.26.3121307.zip) | Nov 12 2026, 17:17 UTC | [`d28367c`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d28367c11c81c1972e20db28f0aa9ec371f00945) | 4c78b0cb51428d968ca74dd84eaa3e9a | c0e1752e3cc31ad862bbd50be95c2af169f89cd93c1d6bd06fbd1b5b9f4e96ed |

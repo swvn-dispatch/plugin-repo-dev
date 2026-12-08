@@ -2,7 +2,7 @@
 
 # reservoarr
 
-**Version:** `6.8.0` | **Author:** brko7 | **Last Updated:** Nov 08 2026, 02:28 UTC
+**Version:** `6.10.1` | **Author:** brko7 | **Last Updated:** Dec 08 2026, 08:13 UTC
 
 Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying
 
@@ -14,20 +14,21 @@ Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dyi
 
 ### Latest Release
 
-- **Download:** [`reservoarr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.8.0/reservoarr-6.8.0.zip)
-- **Built:** Nov 12 2026, 17:17 UTC
-- **Source Commit:** [`523fbc9`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/523fbc98ab92211c19c35f0f20b16f53ece9d6bc)
+- **Download:** [`reservoarr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.10.1/reservoarr-6.10.1.zip)
+- **Built:** Dec 08 2026, 13:55 UTC
+- **Source Commit:** [`9962d07`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9962d0714593f79122dbf2ea00d8eda43409c3d4)
 
 **Checksums:**
 ```
-MD5:    df146465205796e0cbdf00556513a577
-SHA256: fd3cce52f6c3d0d9cd0f4d1071aadc8038260c17693a2640f377c79abd9965c0
+MD5:    66d47b1d400aec29f75cb436dd951a02
+SHA256: e2d379bc8ff7cd2e23dc408c72100f7df15b9fc132fbf203a77de81a472cc980
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `6.10.1` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.10.1/reservoarr-6.10.1.zip) | Dec 08 2026, 13:55 UTC | [`9962d07`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9962d0714593f79122dbf2ea00d8eda43409c3d4) | 66d47b1d400aec29f75cb436dd951a02 | e2d379bc8ff7cd2e23dc408c72100f7df15b9fc132fbf203a77de81a472cc980 |
 | `6.8.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.8.0/reservoarr-6.8.0.zip) | Nov 12 2026, 17:17 UTC | [`523fbc9`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/523fbc98ab92211c19c35f0f20b16f53ece9d6bc) | df146465205796e0cbdf00556513a577 | fd3cce52f6c3d0d9cd0f4d1071aadc8038260c17693a2640f377c79abd9965c0 |
 | `6.5.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.5.0/reservoarr-6.5.0.zip) | Oct 28 2026, 13:35 UTC | [`1e7ee8e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/1e7ee8e75194316b1879059216526e8c96b60070) | f20a6ed95d636f12de600a48bb1463f0 | 011b3b182975e50a25adbc1c572e245687b0da234d9c5e709f87ec168a8db597 |
 

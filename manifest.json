@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:03:16Z",
+  "generated_at": "2026-12-08T13:56:15Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -296,7 +296,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/epg-and-sports-editor/manifest.json",
         "author": "jstevenscl",
         "license": "MIT",
-        "last_updated": "2026-11-28T06:11:42Z",
+        "last_updated": "2026-12-03T17:19:31Z",
         "download_count": 12,
         "download_stats": {
           "7d": null,
@@ -304,11 +304,11 @@
           "90d": null,
           "1y": null
         },
-        "latest_version": "0.6.06",
-        "latest_changelog": "655",
-        "latest_md5": "7da305f09a639f24430dd13cb324ded4",
-        "latest_sha256": "9aa144e15bf6404004ed1bbded7a75f32ee1e85b26d8bc065028768048aafc5e",
-        "latest_url": "epg-and-sports-editor-0.6.06/epg-and-sports-editor-0.6.06.zip",
+        "latest_version": "0.6.07",
+        "latest_changelog": "667",
+        "latest_md5": "c44025ad18eb4c45b025aa8037595fcb",
+        "latest_sha256": "4f83226de008a762e9c2c457c4838f85e3eb4ce57df39c70a086908ababf56ac",
+        "latest_url": "epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip",
         "latest_size": 192,
         "min_dispatcharr_version": "0.34.0"
       },
@@ -410,7 +410,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/iptv-checker/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-11-26T18:26:33-05:00",
+        "last_updated": "2026-12-06T12:33:43Z",
         "download_count": 6,
         "download_stats": {
           "7d": null,
@@ -418,12 +418,12 @@
           "90d": null,
           "1y": null
         },
-        "latest_version": "1.26.3302104",
-        "latest_changelog": "653",
-        "latest_md5": "b7b100c80ee88a7f650f8e0dfe64cad6",
-        "latest_sha256": "11bb87c067c66837b5383760b21df5005d66d4f06ecec608fc79fd2aabd1025f",
-        "latest_url": "iptv-checker-1.26.3302104/iptv-checker-1.26.3302104.zip",
-        "latest_size": 438,
+        "latest_version": "1.26.3401200",
+        "latest_changelog": "671",
+        "latest_md5": "dfb01cfe12d96d9e25dd013fe289d4e0",
+        "latest_sha256": "f1cec7e72b4ea782e1fe4bcd39f66504961eab17fa31d3db4dbea524dfdf6620",
+        "latest_url": "iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip",
+        "latest_size": 440,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -614,7 +614,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/reservoarr/manifest.json",
         "author": "brko7",
         "license": "MIT",
-        "last_updated": "2026-11-08T02:28:52Z",
+        "last_updated": "2026-12-08T08:13:40Z",
         "download_count": 2,
         "download_stats": {
           "7d": null,
@@ -622,12 +622,12 @@
           "90d": null,
           "1y": null
         },
-        "latest_version": "6.8.0",
-        "latest_changelog": "530",
-        "latest_md5": "df146465205796e0cbdf00556513a577",
-        "latest_sha256": "fd3cce52f6c3d0d9cd0f4d1071aadc8038260c17693a2640f377c79abd9965c0",
-        "latest_url": "reservoarr-6.8.0/reservoarr-6.8.0.zip",
-        "latest_size": 53,
+        "latest_version": "6.10.1",
+        "latest_changelog": "675",
+        "latest_md5": "66d47b1d400aec29f75cb436dd951a02",
+        "latest_sha256": "e2d379bc8ff7cd2e23dc408c72100f7df15b9fc132fbf203a77de81a472cc980",
+        "latest_url": "reservoarr-6.10.1/reservoarr-6.10.1.zip",
+        "latest_size": 59,
         "min_dispatcharr_version": "v0.25.0"
       },
       {
