@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:56:15Z",
+  "generated_at": "2026-12-08T14:19:07Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -297,7 +297,7 @@
         "author": "jstevenscl",
         "license": "MIT",
         "last_updated": "2026-12-03T17:19:31Z",
-        "download_count": 12,
+        "download_count": 13,
         "download_stats": {
           "7d": null,
           "30d": null,
@@ -411,7 +411,7 @@
         "author": "PiratesIRC",
         "license": "MIT",
         "last_updated": "2026-12-06T12:33:43Z",
-        "download_count": 6,
+        "download_count": 7,
         "download_stats": {
           "7d": null,
           "30d": null,
@@ -615,7 +615,7 @@
         "author": "brko7",
         "license": "MIT",
         "last_updated": "2026-12-08T08:13:40Z",
-        "download_count": 2,
+        "download_count": 3,
         "download_stats": {
           "7d": null,
           "30d": null,

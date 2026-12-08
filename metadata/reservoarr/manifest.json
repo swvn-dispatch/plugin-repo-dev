@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:56:15Z",
+  "generated_at": "2026-12-08T14:19:07Z",
   "manifest": {
     "slug": "reservoarr",
     "name": "reservoarr",
@@ -15,7 +15,7 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-08T08:13:40Z",
-    "download_count": 2,
+    "download_count": 3,
     "download_stats": {
       "7d": null,
       "30d": null,
@@ -37,7 +37,7 @@
       "latest_url": "reservoarr-6.10.1/reservoarr-6.10.1.zip",
       "url": "reservoarr-6.10.1/reservoarr-6.10.1.zip",
       "size": 59,
-      "download_count": 0
+      "download_count": 1
     },
     "versions": [
       {
@@ -53,7 +53,7 @@
         "source_url": "https://github.com/brko7/reservoarr/releases/download/v6.10.1/reservoarr-6.10.1.zip",
         "url": "reservoarr-6.10.1/reservoarr-6.10.1.zip",
         "size": 59,
-        "download_count": 0
+        "download_count": 1
       },
       {
         "version": "6.8.0",
