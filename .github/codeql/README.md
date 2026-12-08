@@ -48,3 +48,44 @@ finding, informational rule, blocking rule, and simulated analysis failure.
 Check report counts, review decisions, and gate outcomes. The performance goal
 is under four minutes from workflow start to finish, with under three ideal.
 No formal before/after benchmark or billed-time optimization is required.
+
+## Custom query compilation cache
+
+The scan restores native compiled query plans after `init`, or compiles the
+trusted custom Python pack locally on a miss. Analysis still extracts the PR
+source, runs every selected query, and produces fresh SARIF. Bundled standard
+query caches remain enabled.
+
+`.github/actions/codeql-compilation-cache` shares this restore/build logic with
+`codeql-compile-cache.yml`. Only that publisher saves caches: Mondays at 04:23 UTC,
+on main pushes changing the runtime custom query pack, or by manual dispatch
+on main. Test-only changes are excluded from push triggers. PR workflows
+explicitly use read-only cache access.
+
+Keys include the installed CLI version, runner platform, trusted runtime query
+sources, pack metadata, dependency locks, and compiler flags. They do not vary
+per PR or plugin. There are no prefix fallback keys; partial matches rebuild
+locally. Native compiler invalidation remains active, and no source-adjacent
+`.qlx` files are added to the custom pack. Dependencies are installed with
+`codeql pack ci`, so lockfile drift cannot silently reuse a stale identity.
+
+Each saved entry is limited to **256 MiB**. Empty or oversized build output is
+not saved. GitHub's normal inactive-cache expiry and storage-limit eviction
+handle old revisions; there are no billing API checks, custom cleanup jobs,
+paid storage changes, or configuration flags to enable. Only compiled plans
+are cached, not CLI bundles, dependencies, databases, findings, or source.
+Keys contain no date or daily expiration. By default, GitHub expires entries
+after seven days without access; successful restores keep active entries warm.
+Storage pressure may evict them earlier, so a full week is not guaranteed.
+
+Cache restore or save outages do not bypass analysis. A restore failure builds
+locally, while a failed compilation or analysis still fails validation. Cold
+runs may take the previous full compilation time. The first warm-up after
+deployment can be started manually from Actions, using the main branch, or occurs
+on the next schedule or qualifying custom-query push.
+
+In staging, check one publisher run for a nonempty payload within the size
+limit, then a PR run for an exact hit and reused query plans. Also check a cold
+miss and confirm full analysis and unchanged findings/gate behavior. Actual
+CodeQL cache reuse and timing require runners and are not established by unit
+tests alone.
