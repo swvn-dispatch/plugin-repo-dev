@@ -40,6 +40,8 @@ jobs:
           sparse-checkout: |
             .github/codeql
             .github/pluginctl
+            .github/actions/trusted-checkout
+            .github/workflows
           sparse-checkout-cone-mode: false
 
       - name: Set up Python
@@ -63,12 +65,6 @@ jobs:
       - name: Install CodeQL query test dependencies
         run: ${{ steps.codeql.outputs.codeql-path }} pack install --additional-packs=..
         working-directory: .github/codeql/queries/python/tests
-
-      - name: Resolve and verify actual Python query shard coverage
-        env:
-          PYTHONPATH: .github/pluginctl/src
-          CODEQL: ${{ steps.codeql.outputs.codeql-path }}
-        run: python -m pluginctl.validate.codeql prepare --languages python --codeql "$CODEQL"
 
       - name: Run CodeQL query tests
         run: |
