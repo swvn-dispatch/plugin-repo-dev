@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "CodeQL Smoke Test",
+  "version": "1.0.0",
+  "description": "Unlisted, test-only fixture for parallel CodeQL scanning and informational rule policy.",
+  "author": "sethwv",
+  "license": "MIT",
+  "unlisted": true,
+  "capabilities": [],
+  "fields": [],
+  "actions": [
+    {
+      "id": "status",
+      "label": "Smoke Test Status",
+      "description": "Returns a static status without executing the analysis fixture."
+    }
+  ]
+}
