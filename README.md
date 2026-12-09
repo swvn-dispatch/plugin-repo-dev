@@ -21,6 +21,7 @@ This branch contains all published plugin releases.
 | [`Decypharr VOD`](#decypharr-vod) | `1.0.7` | Tw1zT3d2four7 | MIT | Native Dispatcharr VOD integration for Decypharr media, providing automatic scanning and organization of movies, series, seasons, and episodes. |
 | [`Dispatcharr Exporter`](#dispatcharr-exporter) | `3.4.0` | sethwv | MIT | Expose Dispatcharr metrics in Prometheus exporter-compatible format for monitoring |
 | [`Ranked Matchups (Top Games)`](#ranked-matchups-top-games-) | `2.0.2` | Jacob-Lasky | MIT | Never miss a good game. Scores every upcoming game across 39 leagues, tours and competitions (22 of them soccer, plus NFL, NBA, MLB, NHL, NCAA D1 football and basketball, UFC, boxing, tennis, golf and motorsport), then builds a Top Matchups group holding only the ones worth watching and shows why each game ranked where it did in its EPG description. Finished games can clear themselves out and be replaced from a bench of the next-best fixtures. |
+| [`Dispatcharr2OTel`](#dispatcharr2otel) | `0.1.0` | rknightion | MIT | Exports Dispatcharr metrics, logs and traces over OTLP/HTTP to any OpenTelemetry backend, with no extra dependencies. |
 | [`Dispatchwrapparr`](#dispatchwrapparr) | `1.7.8` | jordandalley | MIT | An intelligent DRM/Clearkey capable stream profile for Dispatcharr |
 | [`Dustarr`](#dustarr) | `1.26.3302105` | PiratesIRC | MIT | Records which channels are actually watched and reports the ones that are not, so you can turn off the dead weight in your lineup. Read only: it never changes a channel and never contacts your provider. |
 | [`EPG & Sports Editor`](#epg-sports-editor) | `0.6.07` | jstevenscl | MIT | Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically. |
@@ -37,7 +38,7 @@ This branch contains all published plugin releases.
 | [`Packet Slapper`](#packet-slapper) | `2.4.0` | write-erase | MIT | Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics. |
 | [`PWS - Pirate Weatharr Station`](#pws-pirate-weatharr-station) | `1.6.0` | dexdeadly | MIT | TV-style weather channels powered by the Pirate Weather API & NOAA. Runs up to three stations, each with its own location and Dispatcharr channel. |
 | [`Profilarr`](#profilarr) | `2.1.6` | Tw1zT3d2four7 | MIT | Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directly with a custom user-agent and reconnect handling, and regenerates timestamps (+genpts+igndts+discardcorrupt); cvlc then buffers and delivers the already-clean stream, so downstream players don't freeze on a CDN-hiccup discontinuity. |
-| [`reservoarr`](#reservoarr) | `6.11.0` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
+| [`reservoarr`](#reservoarr) | `6.12.1` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
 | [`Segmentarr`](#segmentarr) | `1.5.7` | Tw1zT3d2four7 | MIT | HLS-segmenting stream profile for Dispatcharr: splits XC/URL provider streams into segments, repairs timestamp breaks, and delivers clean MPEG-TS through cvlc to a matching Output Profile. |
 | [`Stream Dripper`](#stream-dripper) | `2.0.0` | Megamannen | Artistic-2.0 | Automatically drops all active streams once per day at a configured time, with a manual drop-now button. |
 | [`Stream Guard`](#stream-guard) | `1.2.3` | funkasaur | MIT | Alerts when channels silently start playing a different stream (hash-key changes, provider renumbering) and can put the old streams back. |
@@ -47,7 +48,7 @@ This branch contains all published plugin releases.
 | [`Tablo Tuner`](#tablo-tuner) | `0.1.2` | jkoehler11 | MIT | Connects a legacy Tablo through tablo-bridge: creates the M3U account, XMLTV source, channels and EPG mapping, and keeps them in sync. |
 | [`Telegram Alerts`](#telegram-alerts) | `0.4.5` | R3XCHRIS | MIT | Push Dispatcharr channel/stream/VOD events to a Telegram chat via a bot. Includes a manual test action, per-event toggles, and an optional cron-driven daily report (public IP + geo + speedtest + activity + source health). |
 | [`Ticker`](#ticker) | `0.6.01` | jstevenscl | MIT | Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS/JAS Weather Alerts |
-| [`Twitcharr`](#twitcharr) | `1.4.3` | eliasbruno124-dev | MIT | Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback. |
+| [`Twitcharr`](#twitcharr) | `1.4.4` | eliasbruno124-dev | MIT | Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback. |
 | [`UK Sport on TV`](#uk-sport-on-tv) | `0.3.0` | petebutty | MIT | Which channel shows each UK football match, weeks ahead: UK TV (Sky Sports, TNT Sports, Premier Sports, BBC, ITV…, from live-footballontv.com), and club channels (Celtic TV, Hearts TV…) for the home club's games UK TV doesn't show. Added to those channels' guides at each match's time (gaps only) and kept for players such as Viewarr. Polite, cached fetching. |
 | [`Underfed`](#underfed) | `0.10.0` | PilaScat | MIT | Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte. |
 | [`Viewarr`](#viewarr) | `0.6.14` | petebutty | MIT | The server half of Viewarr: does the sports and guide work once for the whole house, puts each channel's best stream first, acts on reports from the TVs, so every TV is quicker and keeps working with the TVs off. |
@@ -240,6 +241,25 @@ Never miss a good game. Scores every upcoming game across 39 leagues, tours and 
 - [All Versions (4 available)](./metadata/dispatcharr-ranked-matchups)
 
 **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/dispatcharr-ranked-matchups) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/dispatcharr-ranked-matchups/README.md) | **Last Change:** [`56f9fa5`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/56f9fa53c013cb8b121114aac980da83bbf92c69)
+
+---
+
+
+### [Dispatcharr2OTel](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/dispatcharr2otel/README.md)
+
+**Version:** `0.1.0` | **Author:** rknightion | **Last Updated:** Dec 09 2026, 18:31 UTC
+
+Exports Dispatcharr metrics, logs and traces over OTLP/HTTP to any OpenTelemetry backend, with no extra dependencies.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rknightion/dispatcharr2otel)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`0.1.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/dispatcharr2otel-0.1.0/dispatcharr2otel-0.1.0.zip)
+- [All Versions (1 available)](./metadata/dispatcharr2otel)
+
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/dispatcharr2otel) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/dispatcharr2otel/README.md) | **Last Change:** [`9959bdd`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9959bdd5b30387463525b30606846e9419541abd)
 
 ---
 
@@ -542,7 +562,7 @@ Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directl
 
 ### [reservoarr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/reservoarr/README.md)
 
-**Version:** `6.11.0` | **Author:** brko7 | **Last Updated:** Dec 08 2026, 16:06 UTC
+**Version:** `6.12.1` | **Author:** brko7 | **Last Updated:** Dec 09 2026, 16:43 UTC
 
 Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying
 
@@ -551,10 +571,10 @@ Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dyi
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.25.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`6.11.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.11.0/reservoarr-6.11.0.zip)
-- [All Versions (4 available)](./metadata/reservoarr)
+- [Latest Release (`6.12.1`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.12.1/reservoarr-6.12.1.zip)
+- [All Versions (5 available)](./metadata/reservoarr)
 
-**Maintainers:** brko7 | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/reservoarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`c264b75`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/c264b7594e6b2b08c82f640fe518321c0e3ecd94)
+**Maintainers:** brko7 | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/reservoarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`26aedcf`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/26aedcf6a142d3cbed14f946d2245bcf7b29c1cc)
 
 ---
 
@@ -728,17 +748,17 @@ Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports 
 
 ### [Twitcharr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/twitcharr/README.md)
 
-**Version:** `1.4.3` | **Author:** eliasbruno124-dev | **Last Updated:** Dec 09 2026, 13:09 UTC
+**Version:** `1.4.4` | **Author:** eliasbruno124-dev | **Last Updated:** Dec 09 2026, 18:31 UTC
 
 Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/eliasbruno124-dev/Twitcharr)
 
 **Downloads:**
-- [Latest Release (`1.4.3`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.4.3/twitcharr-1.4.3.zip)
-- [All Versions (5 available)](./metadata/twitcharr)
+- [Latest Release (`1.4.4`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.4.4/twitcharr-1.4.4.zip)
+- [All Versions (6 available)](./metadata/twitcharr)
 
-**Maintainers:** eliasbruno124-dev | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/twitcharr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/twitcharr/README.md) | **Last Change:** [`86f26d8`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/86f26d85760dfd64dd3c161ecfb86e2b0383d851)
+**Maintainers:** eliasbruno124-dev | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/twitcharr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/twitcharr/README.md) | **Last Change:** [`beeda22`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/beeda220d17773ed305efd686faba2356b612be4)
 
 ---
 
@@ -881,4 +901,4 @@ curl https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/ma
 
 ---
 
-*Last updated: Dec 09 2026, 13:32 UTC*
+*Last updated: Dec 09 2026, 18:44 UTC*

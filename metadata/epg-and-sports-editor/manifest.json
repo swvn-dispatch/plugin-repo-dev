@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:19:07Z",
+  "generated_at": "2026-12-09T18:44:07Z",
   "manifest": {
     "slug": "epg-and-sports-editor",
     "name": "EPG & Sports Editor",
@@ -12,7 +12,7 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-03T17:19:31Z",
-    "download_count": 13,
+    "download_count": 14,
     "download_stats": {
       "7d": null,
       "30d": null,
@@ -34,7 +34,7 @@
       "latest_url": "epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip",
       "url": "epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip",
       "size": 192,
-      "download_count": 1
+      "download_count": 2
     },
     "versions": [
       {
@@ -50,7 +50,7 @@
         "source_url": "https://github.com/jstevenscl/epg-and-sports-editor/releases/download/v0.6.07/epg-and-sports-editor-v0.6.07.zip",
         "url": "epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip",
         "size": 192,
-        "download_count": 1
+        "download_count": 2
       },
       {
         "version": "0.6.06",

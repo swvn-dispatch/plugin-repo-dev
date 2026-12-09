@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:32:02Z",
+  "generated_at": "2026-12-09T18:44:07Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -244,6 +244,29 @@
         "min_dispatcharr_version": "0.34.0"
       },
       {
+        "slug": "dispatcharr2otel",
+        "name": "Dispatcharr2OTel",
+        "description": "Exports Dispatcharr metrics, logs and traces over OTLP/HTTP to any OpenTelemetry backend, with no extra dependencies.",
+        "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/dispatcharr2otel/manifest.json",
+        "author": "rknightion",
+        "license": "MIT",
+        "last_updated": "2026-12-09T13:31:54-05:00",
+        "download_count": 0,
+        "download_stats": {
+          "7d": null,
+          "30d": null,
+          "90d": null,
+          "1y": null
+        },
+        "latest_version": "0.1.0",
+        "latest_changelog": "686",
+        "latest_md5": "c7fa778753461d965cce20ef906801ea",
+        "latest_sha256": "419c447f00dfb661a952f46f2e2d23ff534e211b377812563b92f2644841cc1f",
+        "latest_url": "dispatcharr2otel-0.1.0/dispatcharr2otel-0.1.0.zip",
+        "latest_size": 61,
+        "min_dispatcharr_version": "v0.34.0"
+      },
+      {
         "slug": "dispatchwrapparr",
         "name": "Dispatchwrapparr",
         "description": "An intelligent DRM/Clearkey capable stream profile for Dispatcharr",
@@ -297,7 +320,7 @@
         "author": "jstevenscl",
         "license": "MIT",
         "last_updated": "2026-12-03T17:19:31Z",
-        "download_count": 13,
+        "download_count": 14,
         "download_stats": {
           "7d": null,
           "30d": null,
@@ -411,7 +434,7 @@
         "author": "PiratesIRC",
         "license": "MIT",
         "last_updated": "2026-12-06T12:33:43Z",
-        "download_count": 8,
+        "download_count": 9,
         "download_stats": {
           "7d": null,
           "30d": null,
@@ -614,20 +637,20 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/reservoarr/manifest.json",
         "author": "brko7",
         "license": "MIT",
-        "last_updated": "2026-12-08T11:06:37-05:00",
-        "download_count": 3,
+        "last_updated": "2026-12-09T16:43:31Z",
+        "download_count": 5,
         "download_stats": {
           "7d": null,
           "30d": null,
           "90d": null,
           "1y": null
         },
-        "latest_version": "6.11.0",
-        "latest_changelog": "678",
-        "latest_md5": "5d709db0fcbcca90de4110ea69b6159f",
-        "latest_sha256": "18f8d5d9ad091f21e0b03079eabe48b88f755d197bd94aa6d365bb49d2f77eb0",
-        "latest_url": "reservoarr-6.11.0/reservoarr-6.11.0.zip",
-        "latest_size": 62,
+        "latest_version": "6.12.1",
+        "latest_changelog": "687",
+        "latest_md5": "7f99f48e6cad556591f781d021586250",
+        "latest_sha256": "543f5abf0c64461ad5f75a5cacc2ed2eec9f3c66beaa422a1e045f79e83c6a0f",
+        "latest_url": "reservoarr-6.12.1/reservoarr-6.12.1.zip",
+        "latest_size": 66,
         "min_dispatcharr_version": "v0.25.0"
       },
       {
@@ -842,20 +865,20 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/twitcharr/manifest.json",
         "author": "eliasbruno124-dev",
         "license": "MIT",
-        "last_updated": "2026-12-09T13:09:56Z",
-        "download_count": 6,
+        "last_updated": "2026-12-09T13:31:37-05:00",
+        "download_count": 7,
         "download_stats": {
           "7d": null,
           "30d": null,
           "90d": null,
           "1y": null
         },
-        "latest_version": "1.4.3",
-        "latest_changelog": "683",
-        "latest_md5": "9bcc9e6bb861601f2ec9348787b28df9",
-        "latest_sha256": "f49b9ac121567a28e57e85209a7468e28a054093f2e76d839dc1b75f5aae1132",
-        "latest_url": "twitcharr-1.4.3/twitcharr-1.4.3.zip",
-        "latest_size": 616
+        "latest_version": "1.4.4",
+        "latest_changelog": "688",
+        "latest_md5": "a511a90602b756a0f345f5442fa3d348",
+        "latest_sha256": "0eee26d9755a64db5c46355730d9d1c6586356af1e7a45c83476e31c8c9152b4",
+        "latest_url": "twitcharr-1.4.4/twitcharr-1.4.4.zip",
+        "latest_size": 628
       },
       {
         "slug": "uk-sport-on-tv",
