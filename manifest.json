@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:53:38Z",
+  "generated_at": "2026-12-09T13:20:22Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -614,7 +614,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/reservoarr/manifest.json",
         "author": "brko7",
         "license": "MIT",
-        "last_updated": "2026-12-08T08:13:40Z",
+        "last_updated": "2026-12-08T11:06:37-05:00",
         "download_count": 3,
         "download_stats": {
           "7d": null,
@@ -622,12 +622,12 @@
           "90d": null,
           "1y": null
         },
-        "latest_version": "6.10.1",
-        "latest_changelog": "675",
-        "latest_md5": "66d47b1d400aec29f75cb436dd951a02",
-        "latest_sha256": "e2d379bc8ff7cd2e23dc408c72100f7df15b9fc132fbf203a77de81a472cc980",
-        "latest_url": "reservoarr-6.10.1/reservoarr-6.10.1.zip",
-        "latest_size": 59,
+        "latest_version": "6.11.0",
+        "latest_changelog": "678",
+        "latest_md5": "5d709db0fcbcca90de4110ea69b6159f",
+        "latest_sha256": "18f8d5d9ad091f21e0b03079eabe48b88f755d197bd94aa6d365bb49d2f77eb0",
+        "latest_url": "reservoarr-6.11.0/reservoarr-6.11.0.zip",
+        "latest_size": 62,
         "min_dispatcharr_version": "v0.25.0"
       },
       {
@@ -842,7 +842,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/twitcharr/manifest.json",
         "author": "eliasbruno124-dev",
         "license": "MIT",
-        "last_updated": "2026-12-01T21:38:14Z",
+        "last_updated": "2026-12-09T13:09:56Z",
         "download_count": 6,
         "download_stats": {
           "7d": null,
@@ -850,12 +850,12 @@
           "90d": null,
           "1y": null
         },
-        "latest_version": "1.3.9",
-        "latest_changelog": "665",
-        "latest_md5": "9995fd10c7a18dfa481145e99a15f87c",
-        "latest_sha256": "ed33970232ab729ba6f9e3dcc7ce208346fc80ed1da866cf235bd2a9a6dd6083",
-        "latest_url": "twitcharr-1.3.9/twitcharr-1.3.9.zip",
-        "latest_size": 604
+        "latest_version": "1.4.3",
+        "latest_changelog": "683",
+        "latest_md5": "9bcc9e6bb861601f2ec9348787b28df9",
+        "latest_sha256": "f49b9ac121567a28e57e85209a7468e28a054093f2e76d839dc1b75f5aae1132",
+        "latest_url": "twitcharr-1.4.3/twitcharr-1.4.3.zip",
+        "latest_size": 616
       },
       {
         "slug": "uk-sport-on-tv",

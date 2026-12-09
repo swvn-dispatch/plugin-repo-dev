@@ -2,7 +2,7 @@
 
 # Twitcharr
 
-**Version:** `1.3.9` | **Author:** eliasbruno124-dev | **Last Updated:** Dec 01 2026, 21:38 UTC
+**Version:** `1.4.3` | **Author:** eliasbruno124-dev | **Last Updated:** Dec 09 2026, 13:09 UTC
 
 Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback.
 
@@ -12,20 +12,21 @@ Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV gu
 
 ### Latest Release
 
-- **Download:** [`twitcharr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.3.9/twitcharr-1.3.9.zip)
-- **Built:** Dec 02 2026, 19:08 UTC
-- **Source Commit:** [`19061d2`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/19061d23b53498ccd5e278cd4e120b757e6a3239)
+- **Download:** [`twitcharr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.4.3/twitcharr-1.4.3.zip)
+- **Built:** Dec 09 2026, 13:19 UTC
+- **Source Commit:** [`86f26d8`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/86f26d85760dfd64dd3c161ecfb86e2b0383d851)
 
 **Checksums:**
 ```
-MD5:    9995fd10c7a18dfa481145e99a15f87c
-SHA256: ed33970232ab729ba6f9e3dcc7ce208346fc80ed1da866cf235bd2a9a6dd6083
+MD5:    9bcc9e6bb861601f2ec9348787b28df9
+SHA256: f49b9ac121567a28e57e85209a7468e28a054093f2e76d839dc1b75f5aae1132
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.4.3` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.4.3/twitcharr-1.4.3.zip) | Dec 09 2026, 13:19 UTC | [`86f26d8`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/86f26d85760dfd64dd3c161ecfb86e2b0383d851) | 9bcc9e6bb861601f2ec9348787b28df9 | f49b9ac121567a28e57e85209a7468e28a054093f2e76d839dc1b75f5aae1132 |
 | `1.3.9` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.3.9/twitcharr-1.3.9.zip) | Dec 02 2026, 19:08 UTC | [`19061d2`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/19061d23b53498ccd5e278cd4e120b757e6a3239) | 9995fd10c7a18dfa481145e99a15f87c | ed33970232ab729ba6f9e3dcc7ce208346fc80ed1da866cf235bd2a9a6dd6083 |
 | `1.3.6` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.3.6/twitcharr-1.3.6.zip) | Nov 26 2026, 14:05 UTC | [`ed1acee`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/ed1acee5669ce54d8bfea734a307ee0af393d81d) | 04cabc4c67f33b518f31b572c5aa98fa | 5da26f8baa49c502701907060ebb1de1c245950f8a1e8c1393d767db07960891 |
 | `1.3.3` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.3.3/twitcharr-1.3.3.zip) | Nov 12 2026, 17:17 UTC | [`dd6e1fa`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/dd6e1fa8b36604c630c2b6afdd6cd349283002ec) | 8c3d32792c0e03a60bb89f1af79f0367 | f3e1074dc88bd077abc088fb588fa8523c9064fdc6651512baea91683f52753a |
