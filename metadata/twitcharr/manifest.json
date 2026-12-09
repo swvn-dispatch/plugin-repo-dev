@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:44:07Z",
+  "generated_at": "2026-12-09T18:50:39Z",
   "manifest": {
     "slug": "twitcharr",
     "name": "Twitcharr",
@@ -17,10 +17,10 @@
     "last_updated": "2026-12-09T13:31:37-05:00",
     "download_count": 7,
     "download_stats": {
-      "7d": null,
-      "30d": null,
-      "90d": null,
-      "1y": null
+      "7d": 1,
+      "30d": 1,
+      "90d": 1,
+      "1y": 1
     },
     "latest": {
       "version": "1.4.4",

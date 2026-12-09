@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:16:02Z",
+  "generated_at": "2026-12-09T18:50:39Z",
   "manifest": {
     "slug": "could-not-dispatch",
     "name": "Could Not Dispatch",
@@ -14,10 +14,10 @@
     "last_updated": "2026-11-17T19:41:30Z",
     "download_count": 4,
     "download_stats": {
-      "7d": null,
-      "30d": null,
-      "90d": null,
-      "1y": null
+      "7d": 0,
+      "30d": 0,
+      "90d": 0,
+      "1y": 0
     },
     "latest": {
       "version": "0.8.0",
