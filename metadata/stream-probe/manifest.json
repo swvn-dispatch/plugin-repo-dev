@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:50:39Z",
+  "generated_at": "2026-12-14T18:43:11Z",
   "manifest": {
     "slug": "stream-probe",
     "name": "Stream Probe",
@@ -11,7 +11,7 @@
     "repo_url": "https://github.com/funkasaur/dispatcharr-stream-probe",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-11-21T12:40:21-05:00",
+    "last_updated": "2026-12-14T13:17:18Z",
     "download_count": 2,
     "download_stats": {
       "7d": 0,
@@ -20,23 +20,38 @@
       "1y": 0
     },
     "latest": {
-      "version": "1.2.2",
-      "commit_sha": "24ddc0e14ab2f36b26a7577252a4488a7ff92adf",
-      "commit_sha_short": "24ddc0e",
-      "changelog": "589",
-      "build_timestamp": "2026-11-26T14:05:16Z",
-      "last_updated": "2026-11-21T12:40:21-05:00",
-      "checksum_md5": "1e38f2d647bb704f509e55bd05b78ead",
-      "checksum_sha256": "d5ce4995078e960e6b9573be6836d9d8937fab65b67736e85edebcb4fd4fd7c1",
+      "version": "1.2.3",
+      "commit_sha": "352287fd4569f437541349debc0eadd6205e6510",
+      "commit_sha_short": "352287f",
+      "changelog": "701",
+      "build_timestamp": "2026-12-14T18:42:47Z",
+      "last_updated": "2026-12-14T13:17:18Z",
+      "checksum_md5": "cb94c9c74840f8069283739c570f012f",
+      "checksum_sha256": "1f297b04695f43296c775dcbe4f5b47db7268b180c1e97eccac835bc47092054",
       "min_dispatcharr_version": "v0.34.0",
       "max_dispatcharr_version": "",
-      "source_url": "https://github.com/funkasaur/dispatcharr-stream-probe/releases/download/v1.2.2/stream_probe-1.2.2.zip",
-      "latest_url": "stream-probe-1.2.2/stream-probe-1.2.2.zip",
-      "url": "stream-probe-1.2.2/stream-probe-1.2.2.zip",
+      "source_url": "https://github.com/funkasaur/dispatcharr-stream-probe/releases/download/v1.2.3/stream_probe-1.2.3.zip",
+      "latest_url": "stream-probe-1.2.3/stream-probe-1.2.3.zip",
+      "url": "stream-probe-1.2.3/stream-probe-1.2.3.zip",
       "size": 198,
-      "download_count": 2
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "1.2.3",
+        "commit_sha": "352287fd4569f437541349debc0eadd6205e6510",
+        "commit_sha_short": "352287f",
+        "changelog": "701",
+        "build_timestamp": "2026-12-14T18:42:47Z",
+        "last_updated": "2026-12-14T13:17:18Z",
+        "checksum_md5": "cb94c9c74840f8069283739c570f012f",
+        "checksum_sha256": "1f297b04695f43296c775dcbe4f5b47db7268b180c1e97eccac835bc47092054",
+        "min_dispatcharr_version": "v0.34.0",
+        "source_url": "https://github.com/funkasaur/dispatcharr-stream-probe/releases/download/v1.2.3/stream_probe-1.2.3.zip",
+        "url": "stream-probe-1.2.3/stream-probe-1.2.3.zip",
+        "size": 198,
+        "download_count": 0
+      },
       {
         "version": "1.2.2",
         "commit_sha": "24ddc0e14ab2f36b26a7577252a4488a7ff92adf",

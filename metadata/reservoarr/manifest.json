@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:07:51Z",
+  "generated_at": "2026-12-14T18:43:11Z",
   "manifest": {
     "slug": "reservoarr",
     "name": "reservoarr",
@@ -14,7 +14,7 @@
     "repo_url": "https://github.com/brko7/reservoarr",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-12-09T16:43:31Z",
+    "last_updated": "2026-12-09T20:35:36Z",
     "download_count": 6,
     "download_stats": {
       "7d": 4,
@@ -23,23 +23,38 @@
       "1y": 4
     },
     "latest": {
-      "version": "6.12.1",
-      "commit_sha": "26aedcf6a142d3cbed14f946d2245bcf7b29c1cc",
-      "commit_sha_short": "26aedcf",
-      "changelog": "687",
-      "build_timestamp": "2026-12-09T18:43:47Z",
-      "last_updated": "2026-12-09T16:43:31Z",
-      "checksum_md5": "7f99f48e6cad556591f781d021586250",
-      "checksum_sha256": "543f5abf0c64461ad5f75a5cacc2ed2eec9f3c66beaa422a1e045f79e83c6a0f",
+      "version": "6.12.2",
+      "commit_sha": "307b4ae8e9cca940540fce33198259fbbd3db2d2",
+      "commit_sha_short": "307b4ae",
+      "changelog": "690",
+      "build_timestamp": "2026-12-14T18:42:40Z",
+      "last_updated": "2026-12-09T20:35:36Z",
+      "checksum_md5": "8d4039a1104736b87a20aafefe031007",
+      "checksum_sha256": "8ec8e5d0a4b7a084c53a98e0bd95785f2a7c705a7c02e27f8c9de56b85125031",
       "min_dispatcharr_version": "v0.25.0",
       "max_dispatcharr_version": "",
-      "source_url": "https://github.com/brko7/reservoarr/releases/download/v6.12.1/reservoarr-6.12.1.zip",
-      "latest_url": "reservoarr-6.12.1/reservoarr-6.12.1.zip",
-      "url": "reservoarr-6.12.1/reservoarr-6.12.1.zip",
-      "size": 66,
-      "download_count": 1
+      "source_url": "https://github.com/brko7/reservoarr/releases/download/v6.12.2/reservoarr-6.12.2.zip",
+      "latest_url": "reservoarr-6.12.2/reservoarr-6.12.2.zip",
+      "url": "reservoarr-6.12.2/reservoarr-6.12.2.zip",
+      "size": 68,
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "6.12.2",
+        "commit_sha": "307b4ae8e9cca940540fce33198259fbbd3db2d2",
+        "commit_sha_short": "307b4ae",
+        "changelog": "690",
+        "build_timestamp": "2026-12-14T18:42:40Z",
+        "last_updated": "2026-12-09T20:35:36Z",
+        "checksum_md5": "8d4039a1104736b87a20aafefe031007",
+        "checksum_sha256": "8ec8e5d0a4b7a084c53a98e0bd95785f2a7c705a7c02e27f8c9de56b85125031",
+        "min_dispatcharr_version": "v0.25.0",
+        "source_url": "https://github.com/brko7/reservoarr/releases/download/v6.12.2/reservoarr-6.12.2.zip",
+        "url": "reservoarr-6.12.2/reservoarr-6.12.2.zip",
+        "size": 68,
+        "download_count": 0
+      },
       {
         "version": "6.12.1",
         "commit_sha": "26aedcf6a142d3cbed14f946d2245bcf7b29c1cc",

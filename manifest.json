@@ -1,18 +1,10 @@
 {
-  "generated_at": "2026-12-14T03:00:36Z",
+  "generated_at": "2026-12-14T18:43:11Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "root_url": "https://github.com/swvn-dispatch/plugin-repo-dev/releases/download",
-    "messages": [
-      {
-        "id": "5fba1255-b2d7-4d7a-bf4c-1338dfd8c94e",
-        "severity": "info",
-        "body": "Plugins published to the official repo/marketplace with a manifest version >0 will not be installable on Dispatcharr instances at or below v0.33.0. Please keep this in mind when deciding to migrate to new versions.",
-        "title": "Manifest Compatibility Notice",
-        "target": "<0.35.0"
-      }
-    ],
+    "messages": [],
     "plugins": [
       {
         "slug": "aeriotv-presets",
@@ -387,7 +379,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/gluetun-rotate/manifest.json",
         "author": "PilaScat",
         "license": "MIT",
-        "last_updated": "2026-11-17T20:01:54Z",
+        "last_updated": "2026-12-10T19:06:28Z",
         "download_count": 4,
         "download_stats": {
           "7d": 0,
@@ -395,22 +387,22 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "0.6.0",
-        "latest_changelog": "572",
-        "latest_md5": "b62a686d41b3ae3f0d397274901f1cd8",
-        "latest_sha256": "8f2521bf4f1a82765f33e84e210fdf454ff606dbfad73cd0e399e2509a7c1472",
-        "latest_url": "gluetun-rotate-0.6.0/gluetun-rotate-0.6.0.zip",
-        "latest_size": 59,
+        "latest_version": "0.7.0",
+        "latest_changelog": "694",
+        "latest_md5": "8706cc16d6c3b7be55c5f904a31a7e37",
+        "latest_sha256": "f6f5f7365f10a3094824661f57384ecd9b516d658a20d31876a12aa80dd8ee4f",
+        "latest_url": "gluetun-rotate-0.7.0/gluetun-rotate-0.7.0.zip",
+        "latest_size": 60,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
         "slug": "guide-watchdog",
         "name": "Guide Watchdog",
-        "description": "Alerts by Telegram/email when an EPG source errors, stops refreshing or is about to run out of listings, or guide coverage drops; one alert when it starts, one when it clears.",
+        "description": "Alerts when an EPG source or M3U account fails to refresh or goes stale, a source is about to run out of listings, or guide coverage drops; one alert when it starts, one when it clears.",
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/guide-watchdog/manifest.json",
         "author": "funkasaur",
         "license": "MIT",
-        "last_updated": "2026-11-21T12:40:03-05:00",
+        "last_updated": "2026-12-13T12:57:08Z",
         "download_count": 2,
         "download_stats": {
           "7d": 0,
@@ -418,12 +410,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.2.2",
-        "latest_changelog": "587",
-        "latest_md5": "3513e0e2513f952ebe3567f455642c2c",
-        "latest_sha256": "7cc104077fc6bcaf6f95e819a8261edba612ab96b8d0d72c3a2f95d67d24006b",
-        "latest_url": "guide-watchdog-1.2.2/guide-watchdog-1.2.2.zip",
-        "latest_size": 231,
+        "latest_version": "1.3.0",
+        "latest_changelog": "699",
+        "latest_md5": "86bfef381aacd3dccb8115e7eea2f757",
+        "latest_sha256": "f5f5149c31ea7bac4451b3a6796f3522795ad2dccd61f3deda57c12fb8b3317b",
+        "latest_url": "guide-watchdog-1.3.0/guide-watchdog-1.3.0.zip",
+        "latest_size": 236,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -433,7 +425,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/iptv-checker/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-12-06T12:33:43Z",
+        "last_updated": "2026-12-14T01:39:56Z",
         "download_count": 9,
         "download_stats": {
           "7d": 3,
@@ -441,12 +433,12 @@
           "90d": 3,
           "1y": 3
         },
-        "latest_version": "1.26.3401200",
-        "latest_changelog": "671",
-        "latest_md5": "dfb01cfe12d96d9e25dd013fe289d4e0",
-        "latest_sha256": "f1cec7e72b4ea782e1fe4bcd39f66504961eab17fa31d3db4dbea524dfdf6620",
-        "latest_url": "iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip",
-        "latest_size": 440,
+        "latest_version": "1.26.3480123",
+        "latest_changelog": "702",
+        "latest_md5": "6b45952163efa14b6c7dcdf1b71b3fb8",
+        "latest_sha256": "5faf0761ec2a6097588a891530428cffaa209f8c3e1cb2b7d914e4158e883f7a",
+        "latest_url": "iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip",
+        "latest_size": 444,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -479,7 +471,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/logo-library/manifest.json",
         "author": "sethwv",
         "license": "MIT",
-        "last_updated": "2026-11-17T01:31:49Z",
+        "last_updated": "2026-12-11T15:40:10Z",
         "download_count": 4,
         "download_stats": {
           "7d": 0,
@@ -487,11 +479,11 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "0.2.0",
-        "latest_changelog": "565",
-        "latest_md5": "9d647d1f0480219375c133d8935a3b9f",
-        "latest_sha256": "a38db8ae192b4bac35145a65889602ca559625b9428a447a83409fc892e61788",
-        "latest_url": "logo-library-0.2.0/logo-library-0.2.0.zip",
+        "latest_version": "0.2.1",
+        "latest_changelog": "695",
+        "latest_md5": "4c5be085d5408250d7cf00d86f5ed34f",
+        "latest_sha256": "56f27076400b051f209b501b3dc8d2ce0f55cc9b54cc41486b5aa304eaa091e5",
+        "latest_url": "logo-library-0.2.1/logo-library-0.2.1.zip",
         "latest_size": 70,
         "min_dispatcharr_version": "v0.34.0"
       },
@@ -564,13 +556,36 @@
         "min_dispatcharr_version": "v0.20.0"
       },
       {
+        "slug": "nhl-tonight",
+        "name": "NHL Tonight",
+        "description": "Companion for the NHL Tonight info channel: creates the channel, guide and stream, and keeps the container's settings and channel numbers in sync.",
+        "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/nhl-tonight/manifest.json",
+        "author": "mstanka11",
+        "license": "MIT",
+        "last_updated": "2026-12-10T08:22:30-05:00",
+        "download_count": 0,
+        "download_stats": {
+          "7d": 0,
+          "30d": 0,
+          "90d": 0,
+          "1y": 0
+        },
+        "latest_version": "1.0.3",
+        "latest_changelog": "691",
+        "latest_md5": "6aed6c15d5dcae60ae85f3f7b5c4daa2",
+        "latest_sha256": "2ce6d0fff86650fec765fa8398cdff19d13f3f3d00415f53ab11c47ecba668dc",
+        "latest_url": "nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip",
+        "latest_size": 57,
+        "min_dispatcharr_version": "0.34.0"
+      },
+      {
         "slug": "packet-slapper",
         "name": "Packet Slapper",
         "description": "Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics.",
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/packet-slapper/manifest.json",
         "author": "write-erase",
         "license": "MIT",
-        "last_updated": "2026-12-01T21:03:02Z",
+        "last_updated": "2026-12-11T20:46:45Z",
         "download_count": 11,
         "download_stats": {
           "7d": 0,
@@ -578,12 +593,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "2.4.0",
-        "latest_changelog": "664",
-        "latest_md5": "a060da45e81d2c8b6d219bcc7c23dfe6",
-        "latest_sha256": "cac7305e832a73dcb5bacf31021a6311a5a9a98e6f72fd1d0375ff0f234d47ae",
-        "latest_url": "packet-slapper-2.4.0/packet-slapper-2.4.0.zip",
-        "latest_size": 78,
+        "latest_version": "2.5.0",
+        "latest_changelog": "697",
+        "latest_md5": "e2c0afcd4a04f0fa988c93c02a23a1e7",
+        "latest_sha256": "4bab1b5fdceaa2b34a35c268c62c0d4144116bf20ca09405f45c0fa4e95ddd90",
+        "latest_url": "packet-slapper-2.5.0/packet-slapper-2.5.0.zip",
+        "latest_size": 87,
         "min_dispatcharr_version": "0.34.0"
       },
       {
@@ -637,7 +652,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/reservoarr/manifest.json",
         "author": "brko7",
         "license": "MIT",
-        "last_updated": "2026-12-09T16:43:31Z",
+        "last_updated": "2026-12-09T20:35:36Z",
         "download_count": 6,
         "download_stats": {
           "7d": 4,
@@ -645,12 +660,12 @@
           "90d": 4,
           "1y": 4
         },
-        "latest_version": "6.12.1",
-        "latest_changelog": "687",
-        "latest_md5": "7f99f48e6cad556591f781d021586250",
-        "latest_sha256": "543f5abf0c64461ad5f75a5cacc2ed2eec9f3c66beaa422a1e045f79e83c6a0f",
-        "latest_url": "reservoarr-6.12.1/reservoarr-6.12.1.zip",
-        "latest_size": 66,
+        "latest_version": "6.12.2",
+        "latest_changelog": "690",
+        "latest_md5": "8d4039a1104736b87a20aafefe031007",
+        "latest_sha256": "8ec8e5d0a4b7a084c53a98e0bd95785f2a7c705a7c02e27f8c9de56b85125031",
+        "latest_url": "reservoarr-6.12.2/reservoarr-6.12.2.zip",
+        "latest_size": 68,
         "min_dispatcharr_version": "v0.25.0"
       },
       {
@@ -705,7 +720,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/stream-guard/manifest.json",
         "author": "funkasaur",
         "license": "MIT",
-        "last_updated": "2026-11-21T12:40:07-05:00",
+        "last_updated": "2026-12-13T12:57:28Z",
         "download_count": 2,
         "download_stats": {
           "7d": 0,
@@ -713,11 +728,11 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.2.3",
-        "latest_changelog": "586",
-        "latest_md5": "d0d46ef4b8763452f5b15ea1e713642d",
-        "latest_sha256": "5343c5da02c28422c10fd30a4189e04c31ae2afcd9a23018d0ccf8c41831ea3a",
-        "latest_url": "stream-guard-1.2.3/stream-guard-1.2.3.zip",
+        "latest_version": "1.2.4",
+        "latest_changelog": "700",
+        "latest_md5": "440197e54ef19a1b5c5baf63c045763d",
+        "latest_sha256": "ef39187ce18e0adc623c60ef2cf1fec92f45212133a07d1aca110106b2df1f45",
+        "latest_url": "stream-guard-1.2.4/stream-guard-1.2.4.zip",
         "latest_size": 185,
         "min_dispatcharr_version": "v0.34.0"
       },
@@ -751,7 +766,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/stream-probe/manifest.json",
         "author": "funkasaur",
         "license": "MIT",
-        "last_updated": "2026-11-21T12:40:21-05:00",
+        "last_updated": "2026-12-14T13:17:18Z",
         "download_count": 2,
         "download_stats": {
           "7d": 0,
@@ -759,22 +774,22 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.2.2",
-        "latest_changelog": "589",
-        "latest_md5": "1e38f2d647bb704f509e55bd05b78ead",
-        "latest_sha256": "d5ce4995078e960e6b9573be6836d9d8937fab65b67736e85edebcb4fd4fd7c1",
-        "latest_url": "stream-probe-1.2.2/stream-probe-1.2.2.zip",
+        "latest_version": "1.2.3",
+        "latest_changelog": "701",
+        "latest_md5": "cb94c9c74840f8069283739c570f012f",
+        "latest_sha256": "1f297b04695f43296c775dcbe4f5b47db7268b180c1e97eccac835bc47092054",
+        "latest_url": "stream-probe-1.2.3/stream-probe-1.2.3.zip",
         "latest_size": 198,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
         "slug": "stream-usage",
         "name": "Stream Usage",
-        "description": "Track sampled streaming traffic by user and channel.",
+        "description": "Track sampled streaming traffic and watch time by user and channel.",
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/stream-usage/manifest.json",
         "author": "funkasaur",
         "license": "MIT",
-        "last_updated": "2026-11-18T18:20:28-05:00",
+        "last_updated": "2026-12-14T13:16:54Z",
         "download_count": 2,
         "download_stats": {
           "7d": 0,
@@ -782,12 +797,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "0.2.2",
-        "latest_changelog": "580",
-        "latest_md5": "8afc2bae6c24696c558dd75d5174030e",
-        "latest_sha256": "522dd9474dca6713bcb7c34d77e5a7dedc2e9b478f9d726e4ab66af3dc0b41df",
-        "latest_url": "stream-usage-0.2.2/stream-usage-0.2.2.zip",
-        "latest_size": 167,
+        "latest_version": "0.3.1",
+        "latest_changelog": "698",
+        "latest_md5": "7a4f71561fceaf91de04adb81ffc1eef",
+        "latest_sha256": "adcadf3c0164363b6013e8a539537332dcc62429caf80e00c86edb3922ff319b",
+        "latest_url": "stream-usage-0.3.1/stream-usage-0.3.1.zip",
+        "latest_size": 173,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -932,7 +947,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/viewarr/manifest.json",
         "author": "petebutty",
         "license": "MIT",
-        "last_updated": "2026-11-29T18:28:12-05:00",
+        "last_updated": "2026-12-11T16:45:44Z",
         "download_count": 2,
         "download_stats": {
           "7d": 0,
@@ -940,12 +955,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "0.6.14",
-        "latest_changelog": "634",
-        "latest_md5": "3116b7632e06c791956b9c8878e2d410",
-        "latest_sha256": "02f5cc63826389f41ec12fe6cf8d72510fd151d1f2c3b0df06d33de7b7cd1e58",
-        "latest_url": "viewarr-0.6.14/viewarr-0.6.14.zip",
-        "latest_size": 98,
+        "latest_version": "0.6.17",
+        "latest_changelog": "696",
+        "latest_md5": "1ff594f26221f776373a4c86b7442a9e",
+        "latest_sha256": "9c8659e57d4d79aa0674c23b2c638344993b16a118343d20292e480222d3e435",
+        "latest_url": "viewarr-0.6.17/viewarr-0.6.17.zip",
+        "latest_size": 105,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
