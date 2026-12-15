@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:43:11Z",
+  "generated_at": "2026-12-15T01:26:58Z",
   "manifest": {
     "slug": "iptv-checker",
     "name": "IPTV Checker",
@@ -12,12 +12,12 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-14T01:39:56Z",
-    "download_count": 9,
+    "download_count": 10,
     "download_stats": {
-      "7d": 3,
-      "30d": 3,
-      "90d": 3,
-      "1y": 3
+      "7d": 2,
+      "30d": 4,
+      "90d": 4,
+      "1y": 4
     },
     "latest": {
       "version": "1.26.3480123",
@@ -34,7 +34,7 @@
       "latest_url": "iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip",
       "url": "iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip",
       "size": 444,
-      "download_count": 0
+      "download_count": 1
     },
     "versions": [
       {
@@ -50,7 +50,7 @@
         "source_url": "https://github.com/PiratesIRC/Dispatcharr-IPTV-Checker-Plugin/releases/download/v1.26.3480123/iptv_checker-v1.26.3480123.zip",
         "url": "iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip",
         "size": 444,
-        "download_count": 0
+        "download_count": 1
       },
       {
         "version": "1.26.3401200",

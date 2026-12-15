@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:50:39Z",
+  "generated_at": "2026-12-15T01:26:58Z",
   "manifest": {
     "slug": "epg-and-sports-editor",
     "name": "EPG & Sports Editor",
@@ -14,7 +14,7 @@
     "last_updated": "2026-12-03T17:19:31Z",
     "download_count": 14,
     "download_stats": {
-      "7d": 2,
+      "7d": 1,
       "30d": 2,
       "90d": 2,
       "1y": 2
