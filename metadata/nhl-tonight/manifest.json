@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:26:58Z",
+  "generated_at": "2026-12-15T09:16:20Z",
   "manifest": {
     "slug": "nhl-tonight",
     "name": "NHL Tonight",
@@ -12,12 +12,12 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-10T08:22:30-05:00",
-    "download_count": 1,
+    "download_count": 2,
     "download_stats": {
-      "7d": 1,
-      "30d": 1,
-      "90d": 1,
-      "1y": 1
+      "7d": 2,
+      "30d": 2,
+      "90d": 2,
+      "1y": 2
     },
     "latest": {
       "version": "1.0.3",
@@ -34,7 +34,7 @@
       "latest_url": "nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip",
       "url": "nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip",
       "size": 57,
-      "download_count": 1
+      "download_count": 2
     },
     "versions": [
       {
@@ -50,7 +50,7 @@
         "source_url": "https://github.com/mstanka11/nhl-tonight/releases/download/plugin-v1.0.3/nhl-tonight-plugin.zip",
         "url": "nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip",
         "size": 57,
-        "download_count": 1
+        "download_count": 2
       }
     ]
   }
