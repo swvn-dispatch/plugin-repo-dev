@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:07:51Z",
+  "generated_at": "2026-12-16T05:28:02Z",
   "manifest": {
     "slug": "dispatcharr2otel",
     "name": "Dispatcharr2OTel",
@@ -14,7 +14,7 @@
     "last_updated": "2026-12-09T13:31:54-05:00",
     "download_count": 1,
     "download_stats": {
-      "7d": 1,
+      "7d": 0,
       "30d": 1,
       "90d": 1,
       "1y": 1

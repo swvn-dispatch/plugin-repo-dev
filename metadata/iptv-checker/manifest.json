@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:16:20Z",
+  "generated_at": "2026-12-16T05:28:02Z",
   "manifest": {
     "slug": "iptv-checker",
     "name": "IPTV Checker",
@@ -14,7 +14,7 @@
     "last_updated": "2026-12-14T01:39:56Z",
     "download_count": 11,
     "download_stats": {
-      "7d": 3,
+      "7d": 2,
       "30d": 5,
       "90d": 5,
       "1y": 5

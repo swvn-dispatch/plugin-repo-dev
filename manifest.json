@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:16:20Z",
+  "generated_at": "2026-12-16T05:28:02Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -245,7 +245,7 @@
         "last_updated": "2026-12-09T13:31:54-05:00",
         "download_count": 1,
         "download_stats": {
-          "7d": 1,
+          "7d": 0,
           "30d": 1,
           "90d": 1,
           "1y": 1
@@ -314,7 +314,7 @@
         "last_updated": "2026-12-03T17:19:31Z",
         "download_count": 14,
         "download_stats": {
-          "7d": 1,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -428,7 +428,7 @@
         "last_updated": "2026-12-14T01:39:56Z",
         "download_count": 11,
         "download_stats": {
-          "7d": 3,
+          "7d": 2,
           "30d": 5,
           "90d": 5,
           "1y": 5
@@ -655,7 +655,7 @@
         "last_updated": "2026-12-09T20:35:36Z",
         "download_count": 8,
         "download_stats": {
-          "7d": 5,
+          "7d": 2,
           "30d": 6,
           "90d": 6,
           "1y": 6
@@ -883,7 +883,7 @@
         "last_updated": "2026-12-09T13:31:37-05:00",
         "download_count": 8,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
