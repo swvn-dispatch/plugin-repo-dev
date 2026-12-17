@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:16:20Z",
+  "generated_at": "2026-12-17T04:06:50Z",
   "manifest": {
     "slug": "viewarr",
     "name": "Viewarr",
@@ -12,12 +12,12 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-11T16:45:44Z",
-    "download_count": 4,
+    "download_count": 5,
     "download_stats": {
-      "7d": 2,
-      "30d": 2,
-      "90d": 2,
-      "1y": 2
+      "7d": 3,
+      "30d": 3,
+      "90d": 3,
+      "1y": 3
     },
     "latest": {
       "version": "0.6.17",
@@ -34,7 +34,7 @@
       "latest_url": "viewarr-0.6.17/viewarr-0.6.17.zip",
       "url": "viewarr-0.6.17/viewarr-0.6.17.zip",
       "size": 105,
-      "download_count": 2
+      "download_count": 3
     },
     "versions": [
       {
@@ -50,7 +50,7 @@
         "source_url": "https://github.com/petebutty/viewarr-plugin/releases/download/v0.6.17/viewarr-plugin-0.6.17.zip",
         "url": "viewarr-0.6.17/viewarr-0.6.17.zip",
         "size": 105,
-        "download_count": 2
+        "download_count": 3
       },
       {
         "version": "0.6.14",
