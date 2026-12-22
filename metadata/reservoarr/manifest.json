@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:28:02Z",
+  "generated_at": "2026-12-22T05:00:51Z",
   "manifest": {
     "slug": "reservoarr",
     "name": "reservoarr",
@@ -17,7 +17,7 @@
     "last_updated": "2026-12-09T20:35:36Z",
     "download_count": 8,
     "download_stats": {
-      "7d": 2,
+      "7d": 0,
       "30d": 6,
       "90d": 6,
       "1y": 6

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:39:32Z",
+  "generated_at": "2026-12-22T05:00:51Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -199,7 +199,7 @@
         "last_updated": "2026-11-18T20:00:19Z",
         "download_count": 8,
         "download_stats": {
-          "7d": 1,
+          "7d": 0,
           "30d": 1,
           "90d": 1,
           "1y": 1
@@ -382,7 +382,7 @@
         "last_updated": "2026-12-10T19:06:28Z",
         "download_count": 6,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -405,7 +405,7 @@
         "last_updated": "2026-12-13T12:57:08Z",
         "download_count": 4,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -428,7 +428,7 @@
         "last_updated": "2026-12-14T01:39:56Z",
         "download_count": 11,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 5,
           "90d": 5,
           "1y": 5
@@ -474,7 +474,7 @@
         "last_updated": "2026-12-11T15:40:10Z",
         "download_count": 6,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -565,7 +565,7 @@
         "last_updated": "2026-12-10T08:22:30-05:00",
         "download_count": 2,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -588,7 +588,7 @@
         "last_updated": "2026-12-11T20:46:45Z",
         "download_count": 13,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -655,7 +655,7 @@
         "last_updated": "2026-12-09T20:35:36Z",
         "download_count": 8,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 6,
           "90d": 6,
           "1y": 6
@@ -723,7 +723,7 @@
         "last_updated": "2026-12-13T12:57:28Z",
         "download_count": 4,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -769,7 +769,7 @@
         "last_updated": "2026-12-14T13:17:18Z",
         "download_count": 4,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -792,7 +792,7 @@
         "last_updated": "2026-12-14T13:16:54Z",
         "download_count": 4,
         "download_stats": {
-          "7d": 2,
+          "7d": 0,
           "30d": 2,
           "90d": 2,
           "1y": 2
@@ -950,7 +950,7 @@
         "last_updated": "2026-12-11T16:45:44Z",
         "download_count": 5,
         "download_stats": {
-          "7d": 3,
+          "7d": 1,
           "30d": 3,
           "90d": 3,
           "1y": 3

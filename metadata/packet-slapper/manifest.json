@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:16:20Z",
+  "generated_at": "2026-12-22T05:00:51Z",
   "manifest": {
     "slug": "packet-slapper",
     "name": "Packet Slapper",
@@ -14,7 +14,7 @@
     "last_updated": "2026-12-11T20:46:45Z",
     "download_count": 13,
     "download_stats": {
-      "7d": 2,
+      "7d": 0,
       "30d": 2,
       "90d": 2,
       "1y": 2
