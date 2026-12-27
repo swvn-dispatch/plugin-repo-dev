@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:12:27Z",
+  "generated_at": "2026-12-27T03:43:46Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -653,12 +653,12 @@
         "author": "brko7",
         "license": "MIT",
         "last_updated": "2026-12-09T20:35:36Z",
-        "download_count": 8,
+        "download_count": 9,
         "download_stats": {
-          "7d": 0,
-          "30d": 6,
-          "90d": 6,
-          "1y": 6
+          "7d": 1,
+          "30d": 7,
+          "90d": 7,
+          "1y": 7
         },
         "latest_version": "6.12.2",
         "latest_changelog": "690",
@@ -881,12 +881,12 @@
         "author": "eliasbruno124-dev",
         "license": "MIT",
         "last_updated": "2026-12-09T13:31:37-05:00",
-        "download_count": 8,
+        "download_count": 9,
         "download_stats": {
-          "7d": 0,
-          "30d": 2,
-          "90d": 2,
-          "1y": 2
+          "7d": 1,
+          "30d": 3,
+          "90d": 3,
+          "1y": 3
         },
         "latest_version": "1.4.4",
         "latest_changelog": "688",
