@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:30:41Z",
+  "generated_at": "2026-12-28T21:52:23Z",
   "manifest": {
     "slug": "twitcharr",
     "name": "Twitcharr",
@@ -15,12 +15,12 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-22T12:24:29Z",
-    "download_count": 9,
+    "download_count": 10,
     "download_stats": {
-      "7d": 1,
-      "30d": 3,
-      "90d": 3,
-      "1y": 3
+      "7d": 2,
+      "30d": 4,
+      "90d": 4,
+      "1y": 4
     },
     "latest": {
       "version": "1.4.5",
@@ -37,7 +37,7 @@
       "latest_url": "twitcharr-1.4.5/twitcharr-1.4.5.zip",
       "url": "twitcharr-1.4.5/twitcharr-1.4.5.zip",
       "size": 646,
-      "download_count": 0
+      "download_count": 1
     },
     "versions": [
       {
@@ -52,7 +52,7 @@
         "source_url": "https://github.com/eliasbruno124-dev/Twitcharr/releases/download/v1.4.5/twitcharr.zip",
         "url": "twitcharr-1.4.5/twitcharr-1.4.5.zip",
         "size": 646,
-        "download_count": 0
+        "download_count": 1
       },
       {
         "version": "1.4.4",

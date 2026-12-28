@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:30:41Z",
+  "generated_at": "2026-12-28T21:52:23Z",
   "manifest": {
     "slug": "youtube-channels",
     "name": "YouTube Channels",
@@ -12,12 +12,12 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-24T23:54:20Z",
-    "download_count": 0,
+    "download_count": 1,
     "download_stats": {
-      "7d": 0,
-      "30d": 0,
-      "90d": 0,
-      "1y": 0
+      "7d": 1,
+      "30d": 1,
+      "90d": 1,
+      "1y": 1
     },
     "latest": {
       "version": "0.3.2",
@@ -34,7 +34,7 @@
       "latest_url": "youtube-channels-0.3.2/youtube-channels-0.3.2.zip",
       "url": "youtube-channels-0.3.2/youtube-channels-0.3.2.zip",
       "size": 4238,
-      "download_count": 0
+      "download_count": 1
     },
     "versions": [
       {
@@ -50,7 +50,7 @@
         "source_url": "https://github.com/mdisturbed/dispatcharr-youtube-channels/releases/download/v0.3.2/youtube_channels-0.3.2.zip",
         "url": "youtube-channels-0.3.2/youtube-channels-0.3.2.zip",
         "size": 4238,
-        "download_count": 0
+        "download_count": 1
       }
     ]
   }

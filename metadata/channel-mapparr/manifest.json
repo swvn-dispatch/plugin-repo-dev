@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:30:41Z",
+  "generated_at": "2026-12-28T21:52:23Z",
   "manifest": {
     "slug": "channel-mapparr",
     "name": "Channel Mapparr",
@@ -16,12 +16,12 @@
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
     "last_updated": "2026-12-27T18:27:13Z",
-    "download_count": 5,
+    "download_count": 6,
     "download_stats": {
-      "7d": 0,
-      "30d": 0,
-      "90d": 0,
-      "1y": 0
+      "7d": 1,
+      "30d": 1,
+      "90d": 1,
+      "1y": 1
     },
     "latest": {
       "version": "1.26.3611706",
@@ -38,7 +38,7 @@
       "latest_url": "channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip",
       "url": "channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip",
       "size": 786,
-      "download_count": 0
+      "download_count": 1
     },
     "versions": [
       {
@@ -54,7 +54,7 @@
         "source_url": "https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin/releases/download/1.26.3611706/Channel-Maparr.zip",
         "url": "channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip",
         "size": 786,
-        "download_count": 0
+        "download_count": 1
       },
       {
         "version": "1.26.3302105",
