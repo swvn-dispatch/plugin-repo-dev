@@ -2,7 +2,7 @@
 
 # EPG Janitor
 
-**Version:** `1.26.3322055` | **Author:** PiratesIRC | **Last Updated:** Nov 28 2026, 21:25 UTC
+**Version:** `1.26.3611438` | **Author:** PiratesIRC | **Last Updated:** Dec 27 2026, 15:50 UTC
 
 Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments.
 
@@ -14,20 +14,21 @@ Scans for channels with EPG assignments but no program data. Auto-matches EPG to
 
 ### Latest Release
 
-- **Download:** [`epg-janitor-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip)
-- **Built:** Dec 02 2026, 19:08 UTC
-- **Source Commit:** [`31dc56e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/31dc56e4b7ca5ac14c65b068571ea23f6a466811)
+- **Download:** [`epg-janitor-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.3611438/epg-janitor-1.26.3611438.zip)
+- **Built:** Dec 28 2026, 15:29 UTC
+- **Source Commit:** [`07fa1d2`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/07fa1d26040b26fd7e0b9ed7fe621e1ad974d19a)
 
 **Checksums:**
 ```
-MD5:    742857fee0b11acabd04c9ed43cb9872
-SHA256: 43ef5af89380af278c2d4057d908d8ace4e4b949f864d2949b02f7106430bdb4
+MD5:    3418458980f1f175feaf3968cb93a519
+SHA256: dc1df68e316e794379ca304c6763f9eaad05b592fd46ef5600e5c9a1d46e8b3f
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.26.3611438` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.3611438/epg-janitor-1.26.3611438.zip) | Dec 28 2026, 15:29 UTC | [`07fa1d2`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/07fa1d26040b26fd7e0b9ed7fe621e1ad974d19a) | 3418458980f1f175feaf3968cb93a519 | dc1df68e316e794379ca304c6763f9eaad05b592fd46ef5600e5c9a1d46e8b3f |
 | `1.26.3322055` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip) | Dec 02 2026, 19:08 UTC | [`31dc56e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/31dc56e4b7ca5ac14c65b068571ea23f6a466811) | 742857fee0b11acabd04c9ed43cb9872 | 43ef5af89380af278c2d4057d908d8ace4e4b949f864d2949b02f7106430bdb4 |
 | `1.26.3262133` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.3262133/epg-janitor-1.26.3262133.zip) | Nov 26 2026, 14:04 UTC | [`fe7dec5`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/fe7dec59bfd61ea9ff175532444dfb589024012f) | 6d635427a9543adf3c6546f69aaf90a9 | e54b121da1a4aaf916ab6a363c139f7082f39b6b5ac1bd7f0578d9287738ed48 |
 | `1.26.2971931` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.2971931/epg-janitor-1.26.2971931.zip) | Oct 28 2026, 13:34 UTC | [`a936019`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/a936019d4a6d242aa44ea677a0f9591c776b738f) | 93c6b8b0918a24bf2608d44e16ba18c6 | f145ee0739b626b3b618eb4c639728cadad3872836b3a0f51b6894a1b8ad94fa |
@@ -47,8 +48,6 @@ SHA256: 43ef5af89380af278c2d4057d908d8ace4e4b949f864d2949b02f7106430bdb4
 > [!TIP]
 > **New to Dispatcharr plugins?** Start with the **[Dispatcharr Plugin Workflow guide](https://piratesirc.github.io/Dispatcharr-Plugin-Workflow/)**.
 > It explains what each plugin and tool does, where they overlap, and what order to use them in.
-
-<sup>The badges add up figures sent by every install that keeps Share anonymous usage counts ticked; see [Anonymous usage counts](#anonymous-usage-counts). The author's own installation includes a reconstructed opening record of 2,212 guide assignments, an estimate made from its CSV exports when its local tally was added on 5 September 2026; it counts toward that installation's total only. Every install sends only the work its own ledger records.</sup>
 
 ## Warning: back up your database
 
@@ -129,48 +128,9 @@ before your first bulk apply on cable or premium channels.** A channel whose
 name carries no regional marker can be moved from an East feed to a Pacific one,
 shifting its whole guide by two to three hours.
 
-## Anonymous usage counts
+## No usage reporting
 
-The EPGs Matched and Active Installs badges count every install that leaves
-the "Share anonymous usage counts" setting (on by default) ticked and runs at
-least one action, or the scheduled EPG Freshness Watchdog check when that is
-enabled (after the next Celery worker restart following an update). EPGs Matched
-counts the guide assignments this plugin wrote to channels when Apply
-Auto-Match or Scan & Heal (Apply Changes) writes them. A preview writes nothing
-and counts nothing. A channel re-assigned later counts again, so the figure
-measures work done, not distinct channels.
-
-When an action or a scheduled run finishes, the plugin sends this plugin's
-EPGs Matched total and a random id for this plugin on this install to the
-plugin author's counter at plugin-stats.dpas.workers.dev. It sends at most once
-an hour, or ten minutes after the last successful send when a run has just assigned guides. There is no timer: a run that finishes inside the gap sends nothing, and the next action or scheduled run that finds the gap passed sends the total.
-
-The server stores that id with the total and the date of the last report, and
-keeps them until this install unticks the setting and the delete succeeds, or
-until the plugin author removes them by hand. An install that stops reporting
-still counts toward EPGs Matched. The connection shows the server your public
-IP address; the server uses it only to limit abuse and does not store it in its
-database, though when an install first registers it keeps a salted one-way hash
-of it (of its /64 block for IPv6) for up to three days. Cloudflare, which hosts
-the server, keeps its own request logs. No names, channels, guide sources, URLs
-or settings are sent. The figures are self-reported by installs and capped by
-the server, not verified.
-
-What counts as an active install: an install that sent at least one report in
-the last 30 UTC days. A badge changes after the server's hourly recount, which
-runs at the start of each UTC hour, and Shields may cache the badge for up to an
-hour more, so a new report can take up to about two hours to show.
-
-The setting is the last one in the settings form, in its own section. Unticking
-it takes effect when the next action or scheduled run finishes; the plugin then
-asks the server to delete this install's figures. Once the server confirms the
-delete, the plugin forgets its id, and ticking the setting again later starts a
-new one; if the delete could not reach the server, the plugin keeps the id and
-retries. The plugin keeps that id and the timing of its reports in the
-`usage/epg-janitor/` folder of its data directory (install_id, sent, backoff, disabled,
-delete_backoff, lock; on Dispatcharr 0.33, /data/plugin_stats/epg-janitor/). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete,
-leaves the old figures on the server, and the new id then sends the full total
-again, so the badge counts it twice.
+This plugin does not send usage counts or any other telemetry. Earlier versions reported a work total and a random install id by default; that code and its setting were removed.
 
 ## Requirements
 
@@ -195,29 +155,30 @@ again, so the badge counts it twice.
 ## Where EPG Janitor keeps its files
 
 Dispatcharr 0.34 gives each plugin a private data directory. On that version EPG Janitor keeps
-its state there, in `/data/plugins/_data/<plugin id>/`. It holds the last scan's results, the
-match tally behind the EPGs Matched badge, and the usage counts folder. The scan progress
-file sits beside it (see below). On Dispatcharr 0.33 nothing moves.
+its state there, in `/data/plugins/_data/<plugin id>/`. It holds the last scan's results and the
+match tally, a local record of the guide assignments written that never leaves the machine.
+The scan progress file sits beside it (see below). On Dispatcharr 0.33 nothing moves.
 
 Other places hold files:
 
 - `/data/exports/` holds the CSV exports, as before. It is shared with other plugins, and this
   plugin deletes only its own `epg_janitor_*.csv` files.
 - `/data/epg_automatch_preview.csv` holds the Auto-Match preview, as before.
-- `/data/epg_janitor_*` and `/data/plugin_stats/` hold the files from earlier versions. The
+- `/data/epg_janitor_*` holds the files from earlier versions. The
   first run on this version copies them across and leaves them where they are, and records
   what it copied in `migrated.json` inside the data directory. Delete them by hand only when
   both of these are true: the `failed` list in `migrated.json` is empty, and none of the old
   files has changed since the time `migrated.json` records. A Dispatcharr process that still
   runs the earlier version keeps writing the old files until it reloads the plugin, and a
   restart of Dispatcharr ends that.
+- `/data/plugin_stats/` is left over from earlier versions that sent usage counts. This version
+  does not read or write it, and nothing copies it. Delete it by hand if you want it gone.
 - `/data/plugins/_data/` holds three small files beside the data directory:
   `<plugin id>.progress.json` (the scan's progress, read by every worker so one scan runs at a
   time), `<plugin id>.active` and `<plugin id>.migrated`.
 
 Uninstalling the plugin and choosing "delete data" removes the data directory. That takes the
-match tally behind the EPGs Matched badge and this install's anonymous usage id, so a reinstall
-starts a new id. The three small files beside it are not removed by that choice.
+match tally. The three small files beside it are not removed by that choice.
 
 ## Official Plugin Hub
 

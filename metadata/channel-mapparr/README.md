@@ -2,9 +2,9 @@
 
 # Channel Mapparr
 
-**Version:** `1.26.3302105` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:26 UTC
+**Version:** `1.26.3611706` | **Author:** PiratesIRC | **Last Updated:** Dec 27 2026, 18:27 UTC
 
-Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries.
+Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 43,100 channels in 13 countries.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1422963882548265110) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin)
 
@@ -14,20 +14,21 @@ Standardizes broadcast (OTA) and premium/cable channel names using network data 
 
 ### Latest Release
 
-- **Download:** [`channel-mapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip)
-- **Built:** Dec 02 2026, 19:08 UTC
-- **Source Commit:** [`9a6f5c1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef)
+- **Download:** [`channel-mapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip)
+- **Built:** Dec 28 2026, 15:29 UTC
+- **Source Commit:** [`db4935b`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/db4935ba17f63fa0c273b2ef733e032f5005ecb3)
 
 **Checksums:**
 ```
-MD5:    64bce7402a48155c9584d31a0ce1e4e4
-SHA256: af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679
+MD5:    c1b8841d241029640c13422ed05394f3
+SHA256: 713fdd078ac20fa1c946f87991c28ad5791d3062f139271180baa4be648492a2
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.26.3611706` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip) | Dec 28 2026, 15:29 UTC | [`db4935b`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/db4935ba17f63fa0c273b2ef733e032f5005ecb3) | c1b8841d241029640c13422ed05394f3 | 713fdd078ac20fa1c946f87991c28ad5791d3062f139271180baa4be648492a2 |
 | `1.26.3302105` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip) | Dec 02 2026, 19:08 UTC | [`9a6f5c1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef) | 64bce7402a48155c9584d31a0ce1e4e4 | af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679 |
 | `1.26.3262133` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3262133/channel-mapparr-1.26.3262133.zip) | Nov 26 2026, 14:04 UTC | [`584250c`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/584250c13b59410fb2cb3a4069d3245dd2e6067d) | 4c123784ace78270bd56437311487aa2 | 1d992968526936ca6ba44698f6b3ab53182c52395e928a0c84adc5bece164ddf |
 | `1.26.2971911` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.2971911/channel-mapparr-1.26.2971911.zip) | Oct 28 2026, 13:34 UTC | [`b786c14`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/b786c1415f1c629c25bb5c2356ad9d7c2e7e8377) | 77211ee6ccd7ab69867fdea305bf4636 | 7e8c41a78efe6b87adb9243d6cda864c53adbdd2b934580ea0139b58c73456bc |
@@ -95,7 +96,7 @@ this page.*
 
 ## Requirements
 * Dispatcharr v0.34.0+
-* Internet access, only for **Apply Per-Channel Logos (tv-logos)**, which fetches the logo file list from GitHub. The anonymous usage counts report (see below) also needs it, and it never blocks a run. Every other action works without it. The plugin no longer checks for its own updates.
+* Internet access, only for **Apply Per-Channel Logos (tv-logos)**, which fetches the logo file list from GitHub. Every other action works without it. The plugin no longer checks for its own updates.
 * The [Newsflasharr](https://github.com/PiratesIRC/Dispatcharr-Newsflasharr-Plugin) plugin, only if you want **emailed reports**. It is what actually sends the mail. Channel Mapparr does not require it: with Newsflasharr absent or disabled, nothing is sent and nothing fails.
 
 ## Installation
@@ -107,17 +108,9 @@ this page.*
 Upgrading from an earlier version has its own short procedure: see
 [Updating the plugin](https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin/blob/main/docs/USER-GUIDE.md#updating-the-plugin).
 
-## Anonymous usage counts
+## No usage reporting
 
-The Channels Renamed and Active Installs badges count every install that leaves the "Share anonymous usage counts" setting (on by default) ticked and runs at least one action. Channels Renamed counts one for each channel whose name this plugin changes, by either Rename Channels or Tag Unknown Channels. A channel renamed again later, by either action, counts again. A run that changes no name counts nothing, and a preview or a Dry Run counts nothing. Organize by Category, the logo actions, Import M3U Streams and Create Channels From Streams are not counted. A rename you later undo by hand still counts, because the count is of renames made, not of channels that carry a changed name today. The count starts at zero on every install. There is no earlier record, so renames made before this version are not counted.
-
-When an action finishes, the plugin sends this plugin's Channels Renamed total and a random id for this plugin on this install to the plugin author's counter at plugin-stats.dpas.workers.dev. It sends at most once an hour after a successful send, or ten minutes after the last successful send when a run has just renamed channels. There is no timer: a run that finishes inside the gap sends nothing, and the next action that finds the gap passed sends the total.
-
-The server stores that id with the total and the date of the last report, and keeps them until this install unticks the setting and the delete succeeds, or until the plugin author removes them by hand. An install that stops reporting still counts toward Channels Renamed. The connection shows the server your public IP address; the server uses it only to limit abuse and does not store it in its database, though when an install first registers it keeps a salted one-way hash of it (of its /64 block for IPv6) for up to three days. Cloudflare, which hosts the server, keeps its own request logs. No channel names, group names, URLs, providers or settings are sent. The figures are self-reported by installs and capped by the server, not verified.
-
-What counts as an active install: an install that sent at least one report in the last 30 UTC days. A badge changes after the server's hourly recount, which runs at the start of each UTC hour, and Shields may cache the badge for up to an hour more, so a new report can take up to about two hours to show.
-
-The setting is the last one in the settings form, in its own section. Unticking it takes effect when the next action finishes; the plugin then asks the server to delete this install's figures. Once the server confirms the delete, the plugin forgets its id, and ticking the setting again later starts a new one; if the delete could not reach the server, the plugin keeps the id and retries. The plugin keeps that id and the timing of its reports in the usage folder of its data folder (usage/channel-mapparr/ under /data/plugins/_data/, see Where Channel Mapparr keeps its files) (install_id, sent, backoff, disabled, delete_backoff, lock). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete, leaves the old figures on the server, and the new id then sends the full total again, so the badge counts it twice.
+This plugin does not send usage counts or any other telemetry. Earlier versions reported a work total and a random install id by default; that code and its setting were removed.
 
 ## Where Channel Mapparr keeps its files
 
@@ -130,7 +123,6 @@ Inside the data folder:
 - channel_mapparr_m3u_import_results.json: the results of the last M3U import.
 - channel_maparr_rename_counts.jsonl: the Channels Renamed tally, one line per run that renamed a channel. It is append only.
 - logo_backups/: the logos that Replace Logos (tv-logos) replaced, saved before each real run changes anything.
-- usage/channel-mapparr/: the usage reporter's install id and send record.
 
 Outside the data folder:
 
@@ -138,7 +130,7 @@ Outside the data folder:
 - /data/exports/: the CSV exports. Seven plugins share this folder, and the plugin deletes only its own exports from it.
 - /data/channel-mapparr/report_count.json: the count of reports built, which Newsflasharr's Show Status reads at that path, so it stays there.
 
-Delete data on uninstall removes the data folder, with the tally and the install id in it. It does not remove the shared reports folder or /data/exports. Once migrated.json shows no failed copy, the old /data files can be removed by hand, provided no old file has changed since the time recorded in migrated.json, because a process still running the previous version keeps writing them.
+Delete data on uninstall removes the data folder, with the tally in it. It does not remove the shared reports folder or /data/exports. Once migrated.json shows no failed copy, the old /data files can be removed by hand, provided no old file has changed since the time recorded in migrated.json, because a process still running the previous version keeps writing them.
 
 ## Documentation
 
@@ -160,7 +152,7 @@ published by the Federal Communications Commission.
 
 The plugin never contacts a media provider. It never opens, fetches, decodes, records, restreams
 or redistributes any stream. It reads stream *names* to match them, and never the streams
-themselves. The outbound connections it makes are to GitHub, only when you run **Apply Per-Channel Logos**, which fetches a public list of logo filenames, and a small usage report at most once an hour (ten minutes after the last successful send when a run has just renamed channels), which you can turn off (see [Anonymous usage counts](#anonymous-usage-counts)). Emailed reports, if you enable
+themselves. The outbound connections it makes are to GitHub, only when you run **Apply Per-Channel Logos**, which fetches a public list of logo filenames. Emailed reports, if you enable
 them, are handed to the Newsflasharr plugin, which sends them to destinations **you** configured.
 
 **You are responsible for what you connect Dispatcharr to.** Whether a particular provider,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:07:41Z",
+  "generated_at": "2026-12-28T15:30:41Z",
   "manifest": {
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
@@ -50,7 +50,8 @@
         "latest_sha256": "25f0b323dcfad4427eecb258a4156fdce06ba25c888883953b83d2f57894e8e6",
         "latest_url": "audio-buffer-tuner-0.4.2/audio-buffer-tuner-0.4.2.zip",
         "latest_size": 98,
-        "min_dispatcharr_version": "v0.34.0"
+        "min_dispatcharr_version": "v0.34.0",
+        "max_dispatcharr_version": "v0.34.1"
       },
       {
         "slug": "automap-channelarr",
@@ -78,11 +79,11 @@
       {
         "slug": "channel-mapparr",
         "name": "Channel Mapparr",
-        "description": "Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels...",
+        "description": "Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 43,100 channels...",
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/channel-mapparr/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-11-26T18:26:09-05:00",
+        "last_updated": "2026-12-27T18:27:13Z",
         "download_count": 5,
         "download_stats": {
           "7d": 0,
@@ -90,12 +91,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.26.3302105",
-        "latest_changelog": "651",
-        "latest_md5": "64bce7402a48155c9584d31a0ce1e4e4",
-        "latest_sha256": "af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679",
-        "latest_url": "channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip",
-        "latest_size": 788,
+        "latest_version": "1.26.3611706",
+        "latest_changelog": "756",
+        "latest_md5": "c1b8841d241029640c13422ed05394f3",
+        "latest_sha256": "713fdd078ac20fa1c946f87991c28ad5791d3062f139271180baa4be648492a2",
+        "latest_url": "channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip",
+        "latest_size": 786,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -265,7 +266,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/dispatchwrapparr/manifest.json",
         "author": "jordandalley",
         "license": "MIT",
-        "last_updated": "2026-09-16T09:25:12Z",
+        "last_updated": "2026-12-22T11:14:12Z",
         "download_count": 1,
         "download_stats": {
           "7d": 0,
@@ -273,12 +274,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.7.8",
-        "latest_changelog": "306",
-        "latest_md5": "2c8d648296facfb2574bcc59d11f57c0",
-        "latest_sha256": "e48cc81f6a47f3ca6b97e07e9dfcdb4c03eabf13daa1d177da08e1500473a9f3",
-        "latest_url": "dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip",
-        "latest_size": 47,
+        "latest_version": "1.7.9",
+        "latest_changelog": "730",
+        "latest_md5": "4ba7a824bf6ea3d5c5074e9677023f32",
+        "latest_sha256": "f0b57ed1c792156855e439d76da3721a66f90aafb9c5b98ba57396946e9aacde",
+        "latest_url": "dispatchwrapparr-1.7.9/dispatchwrapparr-1.7.9.zip",
+        "latest_size": 48,
         "min_dispatcharr_version": "v0.31.0"
       },
       {
@@ -311,7 +312,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/epg-and-sports-editor/manifest.json",
         "author": "jstevenscl",
         "license": "MIT",
-        "last_updated": "2026-12-03T17:19:31Z",
+        "last_updated": "2026-12-28T05:33:14Z",
         "download_count": 14,
         "download_stats": {
           "7d": 0,
@@ -319,12 +320,12 @@
           "90d": 2,
           "1y": 2
         },
-        "latest_version": "0.6.07",
-        "latest_changelog": "667",
-        "latest_md5": "c44025ad18eb4c45b025aa8037595fcb",
-        "latest_sha256": "4f83226de008a762e9c2c457c4838f85e3eb4ce57df39c70a086908ababf56ac",
-        "latest_url": "epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip",
-        "latest_size": 192,
+        "latest_version": "0.6.09",
+        "latest_changelog": "759",
+        "latest_md5": "ad9ee2f7d88b4fd5db6f42d7cf325bc0",
+        "latest_sha256": "c155bb4823405fff59e7f6ee6ef29e0dcda6a24a742eb428343e68c19a86673f",
+        "latest_url": "epg-and-sports-editor-0.6.09/epg-and-sports-editor-0.6.09.zip",
+        "latest_size": 194,
         "min_dispatcharr_version": "0.34.0"
       },
       {
@@ -334,7 +335,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/epg-janitor/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-11-28T21:25:38Z",
+        "last_updated": "2026-12-27T15:50:20Z",
         "download_count": 5,
         "download_stats": {
           "7d": 0,
@@ -342,11 +343,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.26.3322055",
-        "latest_md5": "742857fee0b11acabd04c9ed43cb9872",
-        "latest_sha256": "43ef5af89380af278c2d4057d908d8ace4e4b949f864d2949b02f7106430bdb4",
-        "latest_url": "epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip",
-        "latest_size": 514,
+        "latest_version": "1.26.3611438",
+        "latest_changelog": "749",
+        "latest_md5": "3418458980f1f175feaf3968cb93a519",
+        "latest_sha256": "dc1df68e316e794379ca304c6763f9eaad05b592fd46ef5600e5c9a1d46e8b3f",
+        "latest_url": "epg-janitor-1.26.3611438/epg-janitor-1.26.3611438.zip",
+        "latest_size": 511,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -356,7 +358,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/event-channel-managarr/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-11-28T20:18:38Z",
+        "last_updated": "2026-12-27T21:18:35Z",
         "download_count": 6,
         "download_stats": {
           "7d": 0,
@@ -364,12 +366,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.26.3321948",
-        "latest_changelog": "657",
-        "latest_md5": "6936fcffadbe3171c2327cd789888501",
-        "latest_sha256": "2a9b96a36284c79190be635bd3dec4053b9764a34186f8669d2dbdc90f175fb6",
-        "latest_url": "event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip",
-        "latest_size": 292,
+        "latest_version": "1.26.3611911",
+        "latest_changelog": "758",
+        "latest_md5": "4f6d8e0d4ea4fc942d263af204c134a9",
+        "latest_sha256": "17650efa0854730dacf7863daa0a4d51fe29e57743bbbcf10787e1858e0ff9d0",
+        "latest_url": "event-channel-managarr-1.26.3611911/event-channel-managarr-1.26.3611911.zip",
+        "latest_size": 287,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -425,7 +427,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/iptv-checker/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-12-14T01:39:56Z",
+        "last_updated": "2026-12-28T14:37:16Z",
         "download_count": 11,
         "download_stats": {
           "7d": 0,
@@ -433,12 +435,12 @@
           "90d": 5,
           "1y": 5
         },
-        "latest_version": "1.26.3480123",
-        "latest_changelog": "702",
-        "latest_md5": "6b45952163efa14b6c7dcdf1b71b3fb8",
-        "latest_sha256": "5faf0761ec2a6097588a891530428cffaa209f8c3e1cb2b7d914e4158e883f7a",
-        "latest_url": "iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip",
-        "latest_size": 444,
+        "latest_version": "1.26.3611656",
+        "latest_changelog": "761",
+        "latest_md5": "b4a05e98ace671c10e389baf85d337e4",
+        "latest_sha256": "9fb6abfaaedba0798e0182d3e22881d26c1a85ba965aad9ea3fcbf78b7735a38",
+        "latest_url": "iptv-checker-1.26.3611656/iptv-checker-1.26.3611656.zip",
+        "latest_size": 442,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -448,7 +450,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/lineuparr/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-11-26T18:25:16-05:00",
+        "last_updated": "2026-12-24T12:10:57Z",
         "download_count": 7,
         "download_stats": {
           "7d": 0,
@@ -456,12 +458,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.26.3302148",
-        "latest_changelog": "654",
-        "latest_md5": "bc0d384c75abbff3c8014f70b405a6f1",
-        "latest_sha256": "81b3c5fc55426caeb1f9f531f00e74bdcb3dbee0677886d3b1b1a13624edb625",
-        "latest_url": "lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip",
-        "latest_size": 480,
+        "latest_version": "1.26.3581154",
+        "latest_changelog": "740",
+        "latest_md5": "6f86e03d5b2250a5a97a5b2ae046bb9d",
+        "latest_sha256": "16c81baed9dce81adaebfa33bd2ba0bbd968802332562bfc3a359ef37249a405",
+        "latest_url": "lineuparr-1.26.3581154/lineuparr-1.26.3581154.zip",
+        "latest_size": 498,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -516,7 +518,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/multiview/manifest.json",
         "author": "sethwv",
         "license": "MIT",
-        "last_updated": "2026-11-18T18:51:56Z",
+        "last_updated": "2026-12-15T17:13:02Z",
         "download_count": 4,
         "download_stats": {
           "7d": 0,
@@ -524,12 +526,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "0.7.0",
-        "latest_changelog": "578",
-        "latest_md5": "ebf847101b980be8bc5f0a6260ebc01c",
-        "latest_sha256": "8051c153f64140717629a00148a02705d4b8a843dd1ed8b57f68537c8374fe01",
-        "latest_url": "multiview-0.7.0/multiview-0.7.0.zip",
-        "latest_size": 395,
+        "latest_version": "0.7.1",
+        "latest_changelog": "709",
+        "latest_md5": "bfb5a62ccccf6cdd6506aeaab1f5ca76",
+        "latest_sha256": "cf6c9365197f6484dac4814b49194c4e76b9221ea016fe32ed993139e94b00d3",
+        "latest_url": "multiview-0.7.1/multiview-0.7.1.zip",
+        "latest_size": 400,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -562,7 +564,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/nhl-tonight/manifest.json",
         "author": "mstanka11",
         "license": "MIT",
-        "last_updated": "2026-12-10T08:22:30-05:00",
+        "last_updated": "2026-12-27T17:38:34Z",
         "download_count": 2,
         "download_stats": {
           "7d": 0,
@@ -570,12 +572,12 @@
           "90d": 2,
           "1y": 2
         },
-        "latest_version": "1.0.3",
-        "latest_changelog": "691",
-        "latest_md5": "6aed6c15d5dcae60ae85f3f7b5c4daa2",
-        "latest_sha256": "2ce6d0fff86650fec765fa8398cdff19d13f3f3d00415f53ab11c47ecba668dc",
-        "latest_url": "nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip",
-        "latest_size": 57,
+        "latest_version": "1.3.0",
+        "latest_changelog": "755",
+        "latest_md5": "a890f5ead6c125fec04d2f9444ea011d",
+        "latest_sha256": "d645bbf562790e5615726ec6b2a71cf5a7bf3d21805d89ab1824bb71606d07ce",
+        "latest_url": "nhl-tonight-1.3.0/nhl-tonight-1.3.0.zip",
+        "latest_size": 59,
         "min_dispatcharr_version": "0.34.0"
       },
       {
@@ -585,7 +587,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/packet-slapper/manifest.json",
         "author": "write-erase",
         "license": "MIT",
-        "last_updated": "2026-12-11T20:46:45Z",
+        "last_updated": "2026-12-27T17:36:04Z",
         "download_count": 13,
         "download_stats": {
           "7d": 0,
@@ -593,12 +595,12 @@
           "90d": 2,
           "1y": 2
         },
-        "latest_version": "2.5.0",
-        "latest_changelog": "697",
-        "latest_md5": "e2c0afcd4a04f0fa988c93c02a23a1e7",
-        "latest_sha256": "4bab1b5fdceaa2b34a35c268c62c0d4144116bf20ca09405f45c0fa4e95ddd90",
-        "latest_url": "packet-slapper-2.5.0/packet-slapper-2.5.0.zip",
-        "latest_size": 87,
+        "latest_version": "2.7.0",
+        "latest_changelog": "754",
+        "latest_md5": "e927732ef6a88c8354a7591bd1ea542d",
+        "latest_sha256": "7bcfa9136cb5361808cdace270b8b47a56102abe018f865ab34bb9b63a66ccc3",
+        "latest_url": "packet-slapper-2.7.0/packet-slapper-2.7.0.zip",
+        "latest_size": 103,
         "min_dispatcharr_version": "0.34.0"
       },
       {
@@ -652,7 +654,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/reservoarr/manifest.json",
         "author": "brko7",
         "license": "MIT",
-        "last_updated": "2026-12-09T20:35:36Z",
+        "last_updated": "2026-12-23T20:17:40Z",
         "download_count": 9,
         "download_stats": {
           "7d": 1,
@@ -660,12 +662,12 @@
           "90d": 7,
           "1y": 7
         },
-        "latest_version": "6.12.2",
-        "latest_changelog": "690",
-        "latest_md5": "8d4039a1104736b87a20aafefe031007",
-        "latest_sha256": "8ec8e5d0a4b7a084c53a98e0bd95785f2a7c705a7c02e27f8c9de56b85125031",
-        "latest_url": "reservoarr-6.12.2/reservoarr-6.12.2.zip",
-        "latest_size": 68,
+        "latest_version": "6.13.0",
+        "latest_changelog": "736",
+        "latest_md5": "da67ec92e4d670c0b26720a3dbe4db32",
+        "latest_sha256": "ab0bbe5db2742676eb2948e2b74dcacaceda317551a786790fc9a4f6ce859214",
+        "latest_url": "reservoarr-6.13.0/reservoarr-6.13.0.zip",
+        "latest_size": 70,
         "min_dispatcharr_version": "v0.25.0"
       },
       {
@@ -743,7 +745,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/stream-mapparr/manifest.json",
         "author": "PiratesIRC",
         "license": "MIT",
-        "last_updated": "2026-11-29T14:45:26Z",
+        "last_updated": "2026-12-27T17:16:00Z",
         "download_count": 6,
         "download_stats": {
           "7d": 0,
@@ -751,12 +753,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.26.3331356",
-        "latest_changelog": "660",
-        "latest_md5": "1a7fdbb49161592082ee7a598c36dd3e",
-        "latest_sha256": "94111d6ad5d558f2f5035df128a6621080215c57e6635b8447b558beafad55a1",
-        "latest_url": "stream-mapparr-1.26.3331356/stream-mapparr-1.26.3331356.zip",
-        "latest_size": 645,
+        "latest_version": "1.26.3611656",
+        "latest_changelog": "752",
+        "latest_md5": "b65d819c07cc571b33c6ebb09580e850",
+        "latest_sha256": "f668cb28d63fbf0f368da868db620912336a963137663b79d6bf72c015186dce",
+        "latest_url": "stream-mapparr-1.26.3611656/stream-mapparr-1.26.3611656.zip",
+        "latest_size": 641,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -828,6 +830,29 @@
         "latest_size": 8
       },
       {
+        "slug": "telecastarr",
+        "name": "Telecastarr",
+        "description": "Turns your own movies and shows into TV-style channels with guide data: loop a folder, pick by decade, genre or actor, or follow a weekly schedule. Also plays public domain films.",
+        "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/telecastarr/manifest.json",
+        "author": "mdisturbed",
+        "license": "MIT",
+        "last_updated": "2026-12-26T09:36:59-05:00",
+        "download_count": 0,
+        "download_stats": {
+          "7d": 0,
+          "30d": 0,
+          "90d": 0,
+          "1y": 0
+        },
+        "latest_version": "0.4.1",
+        "latest_changelog": "745",
+        "latest_md5": "8d42180be20ff832a78da555f74b501e",
+        "latest_sha256": "80b2ea9ac9871fb08a99a43b8db3802ac768942b7a70c3a6e02a01791a91784c",
+        "latest_url": "telecastarr-0.4.1/telecastarr-0.4.1.zip",
+        "latest_size": 244,
+        "min_dispatcharr_version": "v0.34.0"
+      },
+      {
         "slug": "telegram-alerts",
         "name": "Telegram Alerts",
         "description": "Push Dispatcharr channel/stream/VOD events to a Telegram chat via a bot. Includes a manual test action, per-event toggles, and an optional cron-driven daily report (public IP + geo + speedtest + ac...",
@@ -857,7 +882,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/ticker/manifest.json",
         "author": "jstevenscl",
         "license": "MIT",
-        "last_updated": "2026-11-22T07:26:47Z",
+        "last_updated": "2026-12-28T07:50:12Z",
         "download_count": 5,
         "download_stats": {
           "7d": 0,
@@ -865,12 +890,12 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "0.6.01",
-        "latest_changelog": "608",
-        "latest_md5": "60f579a448e55f0c8e5a7d7d4b252177",
-        "latest_sha256": "7d9d73f8d1b3a33f6b0eae22965a4defac7fead808ad08d44db33841825c72be",
-        "latest_url": "ticker-0.6.01/ticker-0.6.01.zip",
-        "latest_size": 2149,
+        "latest_version": "0.7.00",
+        "latest_changelog": "760",
+        "latest_md5": "1635e3bc28c6bd7c2f8db8365536f389",
+        "latest_sha256": "4d11c5c51af65b9dc829718a0f229fca75e2e93c5ede522473aeff4510c79472",
+        "latest_url": "ticker-0.7.00/ticker-0.7.00.zip",
+        "latest_size": 2155,
         "min_dispatcharr_version": "0.34.0"
       },
       {
@@ -880,7 +905,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/twitcharr/manifest.json",
         "author": "eliasbruno124-dev",
         "license": "MIT",
-        "last_updated": "2026-12-09T13:31:37-05:00",
+        "last_updated": "2026-12-22T12:24:29Z",
         "download_count": 9,
         "download_stats": {
           "7d": 1,
@@ -888,12 +913,12 @@
           "90d": 3,
           "1y": 3
         },
-        "latest_version": "1.4.4",
-        "latest_changelog": "688",
-        "latest_md5": "a511a90602b756a0f345f5442fa3d348",
-        "latest_sha256": "0eee26d9755a64db5c46355730d9d1c6586356af1e7a45c83476e31c8c9152b4",
-        "latest_url": "twitcharr-1.4.4/twitcharr-1.4.4.zip",
-        "latest_size": 628
+        "latest_version": "1.4.5",
+        "latest_changelog": "731",
+        "latest_md5": "9af105035543e1cc0d17ff9cdc239752",
+        "latest_sha256": "567534fb054f5cd15b2fc598d1aa43a4375306facf52ba9122c2e2c1bc9ac7c7",
+        "latest_url": "twitcharr-1.4.5/twitcharr-1.4.5.zip",
+        "latest_size": 646
       },
       {
         "slug": "uk-sport-on-tv",
@@ -924,7 +949,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/underfed/manifest.json",
         "author": "PilaScat",
         "license": "MIT",
-        "last_updated": "2026-11-17T19:51:52Z",
+        "last_updated": "2026-12-24T13:40:16Z",
         "download_count": 4,
         "download_stats": {
           "7d": 0,
@@ -932,11 +957,11 @@
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "0.10.0",
-        "latest_changelog": "571",
-        "latest_md5": "13fff0c0884e1915aec9a76fe5a584af",
-        "latest_sha256": "773cb299d8e87290063b54eb45c4d48f515085288f4be05d353cf1e2dd52e3b3",
-        "latest_url": "underfed-0.10.0/underfed-0.10.0.zip",
+        "latest_version": "0.12.0",
+        "latest_changelog": "741",
+        "latest_md5": "c8ff141c4833321781d7185e8ec0a5a3",
+        "latest_sha256": "467b2cfa4272d7b92edf3ff3293b25ff143db8669648cb5e9175529bd5b2dacc",
+        "latest_url": "underfed-0.12.0/underfed-0.12.0.zip",
         "latest_size": 57,
         "min_dispatcharr_version": "v0.34.0"
       },
@@ -947,7 +972,7 @@
         "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/viewarr/manifest.json",
         "author": "petebutty",
         "license": "MIT",
-        "last_updated": "2026-12-11T16:45:44Z",
+        "last_updated": "2026-12-24T03:56:40Z",
         "download_count": 5,
         "download_stats": {
           "7d": 0,
@@ -955,12 +980,12 @@
           "90d": 3,
           "1y": 3
         },
-        "latest_version": "0.6.17",
-        "latest_changelog": "696",
-        "latest_md5": "1ff594f26221f776373a4c86b7442a9e",
-        "latest_sha256": "9c8659e57d4d79aa0674c23b2c638344993b16a118343d20292e480222d3e435",
-        "latest_url": "viewarr-0.6.17/viewarr-0.6.17.zip",
-        "latest_size": 105,
+        "latest_version": "0.6.18",
+        "latest_changelog": "739",
+        "latest_md5": "744ec542f641592dfd2b1ea06bf77f7f",
+        "latest_sha256": "4f644e2d547b3f07d97503c98ff4c55132856f7faa2228840243a7e3ede4e610",
+        "latest_url": "viewarr-0.6.18/viewarr-0.6.18.zip",
+        "latest_size": 126,
         "min_dispatcharr_version": "v0.34.0"
       },
       {
@@ -1008,27 +1033,50 @@
         "latest_size": 590
       },
       {
-        "slug": "vod2mlib",
-        "name": "VOD to Media Library",
-        "description": "Generate .strm files (with optional NFO metadata) from your Dispatcharr VOD catalogue so Jellyfin / Emby / Kodi / ChannelsDVR can index your movies and series. Adds a cron-driven auto-rescan that p...",
-        "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/vod2mlib/manifest.json",
-        "author": "R3XCHRIS",
+        "slug": "vod-prunarr",
+        "name": "VOD Prunarr",
+        "description": "Remove unwanted VOD movies and series by rule, along with their .strm files, so media servers like Jellyfin stay fast.",
+        "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/vod-prunarr/manifest.json",
+        "author": "kristopherkick",
         "license": "MIT",
-        "last_updated": "2026-10-05T21:29:03Z",
-        "download_count": 1,
+        "last_updated": "2026-12-23T10:38:13-05:00",
+        "download_count": 0,
         "download_stats": {
           "7d": 0,
           "30d": 0,
           "90d": 0,
           "1y": 0
         },
-        "latest_version": "1.18.1",
-        "latest_changelog": "386",
-        "latest_md5": "d8cbd43789c5bf36e450516c4f30ec6f",
-        "latest_sha256": "8a978d4363a10f4e3df872ce733379e52d6e17e25552e9a6fef609375192a592",
-        "latest_url": "vod2mlib-1.18.1/vod2mlib-1.18.1.zip",
-        "latest_size": 168,
-        "min_dispatcharr_version": "v0.24.0"
+        "latest_version": "1.8.3",
+        "latest_changelog": "733",
+        "latest_md5": "50e8d4ff74d2f62e5c31a54a5b290994",
+        "latest_sha256": "451e6ce5f0d0c6d36603480ae414f5c29e8a98fa21af57be93f52bf9e4e957d9",
+        "latest_url": "vod-prunarr-1.8.3/vod-prunarr-1.8.3.zip",
+        "latest_size": 56,
+        "min_dispatcharr_version": "v0.34.0"
+      },
+      {
+        "slug": "youtube-channels",
+        "name": "YouTube Channels",
+        "description": "Turns each listed YouTube channel into a TV-style channel that loops its newest videos from files stored on this server, with guide data.",
+        "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/youtube-channels/manifest.json",
+        "author": "mdisturbed",
+        "license": "MIT",
+        "last_updated": "2026-12-24T23:54:20Z",
+        "download_count": 0,
+        "download_stats": {
+          "7d": 0,
+          "30d": 0,
+          "90d": 0,
+          "1y": 0
+        },
+        "latest_version": "0.3.2",
+        "latest_changelog": "744",
+        "latest_md5": "76e987745e01a8a93faca5d1a3dac315",
+        "latest_sha256": "f486116eab709e7d501094073d85126e9e4a10dc4cc6ea826e6dc8aa61446a97",
+        "latest_url": "youtube-channels-0.3.2/youtube-channels-0.3.2.zip",
+        "latest_size": 4238,
+        "min_dispatcharr_version": "v0.34.0"
       },
       {
         "slug": "youtubearr",
@@ -1052,6 +1100,29 @@
         "latest_url": "youtubearr-1.40.1/youtubearr-1.40.1.zip",
         "latest_size": 5017,
         "min_dispatcharr_version": "v0.20.0"
+      },
+      {
+        "slug": "yulelog",
+        "name": "YuleLog",
+        "description": "A Dispatcharr plugin for homemade Yule Log channels: a crackling fireplace (or any video or channel) with your own music on top, and a now-playing card with album art.",
+        "manifest_url": "https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/metadata/yulelog/manifest.json",
+        "author": "CtznSniiips",
+        "license": "MIT",
+        "last_updated": "2026-12-24T16:39:28Z",
+        "download_count": 0,
+        "download_stats": {
+          "7d": 0,
+          "30d": 0,
+          "90d": 0,
+          "1y": 0
+        },
+        "latest_version": "0.2.20",
+        "latest_changelog": "742",
+        "latest_md5": "f2900edff0da6c73dab1a3295557df5c",
+        "latest_sha256": "37d8ca91fe4446fb84c2ecaa97b822a75dbdea2fc7a880c967c04835c31babf0",
+        "latest_url": "yulelog-0.2.20/yulelog-0.2.20.zip",
+        "latest_size": 17091,
+        "min_dispatcharr_version": "v0.34.0"
       }
     ]
   }

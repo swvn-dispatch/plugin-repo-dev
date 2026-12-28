@@ -14,7 +14,7 @@ This branch contains all published plugin releases.
 | [`AerioTV Presets`](#aeriotv-presets) | `0.0.8` | jonzey231 | AGPL-3.0-or-later | Preconfigure a user's AerioTV favorites, group order, hidden groups, and settings. Their AerioTV devices offer Dispatcharr Sync on first launch and start from this setup. Requires AerioTV 1.8.45 or newer on Apple devices and AerioTV for Android 0.5.14 or newer. |
 | [`Audio Buffer Tuner`](#audio-buffer-tuner) | `0.4.2` | CtznSniiips | MIT | Speeds up channel startup for low-bitrate (usually audio only) streams by lowering the TS-proxy prebuffer for chosen Channel Groups. |
 | [`Automap Channelarr`](#automap-channelarr) | `0.4.2` | Megamannen | Artistic-2.0 | Deterministic rule-based channel mapper: pools each M3U group's streams by normalized name and lays them out as channels from a configured start number. Event groups become schedule-ordered, self-cleaning channel blocks. Replaces the built-in automapper. |
-| [`Channel Mapparr`](#channel-mapparr) | `1.26.3302105` | PiratesIRC | MIT | Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries. |
+| [`Channel Mapparr`](#channel-mapparr) | `1.26.3611706` | PiratesIRC | MIT | Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 43,100 channels in 13 countries. |
 | [`Channel Name Cleaner`](#channel-name-cleaner) | `0.2.0` | noodlemctwoodle | MIT | Clean up messy IPTV channel names — strip pipe/bracket quality tags (| HD |, (1080p), [VIP]) and junk separators, with a dry-run preview, per-group scope, a protect-list, a collision strategy, stats, bulk apply, undo and an optional scheduler. |
 | [`Clapparr`](#clapparr) | `1.3.0` | v8eta | MIT | The metadata slate for your DVR: writes Kodi/Plex NFO sidecars, posters and episode thumbnails so recordings present with real titles, summaries and artwork instead of 'Episode 08-18'. |
 | [`Could Not Dispatch`](#could-not-dispatch) | `0.8.0` | PilaScat | MIT | Plays a looping image or video when every stream on a channel has failed, so viewers see a message instead of an error. It can show a second card when the provider is full, list the channels in use, and send channels back to their stream. |
@@ -22,41 +22,44 @@ This branch contains all published plugin releases.
 | [`Dispatcharr Exporter`](#dispatcharr-exporter) | `3.4.0` | sethwv | MIT | Expose Dispatcharr metrics in Prometheus exporter-compatible format for monitoring |
 | [`Ranked Matchups (Top Games)`](#ranked-matchups-top-games-) | `2.0.2` | Jacob-Lasky | MIT | Never miss a good game. Scores every upcoming game across 39 leagues, tours and competitions (22 of them soccer, plus NFL, NBA, MLB, NHL, NCAA D1 football and basketball, UFC, boxing, tennis, golf and motorsport), then builds a Top Matchups group holding only the ones worth watching and shows why each game ranked where it did in its EPG description. Finished games can clear themselves out and be replaced from a bench of the next-best fixtures. |
 | [`Dispatcharr2OTel`](#dispatcharr2otel) | `0.1.0` | rknightion | MIT | Exports Dispatcharr metrics, logs and traces over OTLP/HTTP to any OpenTelemetry backend, with no extra dependencies. |
-| [`Dispatchwrapparr`](#dispatchwrapparr) | `1.7.8` | jordandalley | MIT | An intelligent DRM/Clearkey capable stream profile for Dispatcharr |
+| [`Dispatchwrapparr`](#dispatchwrapparr) | `1.7.9` | jordandalley | MIT | An intelligent DRM/Clearkey capable stream profile for Dispatcharr |
 | [`Dustarr`](#dustarr) | `1.26.3302105` | PiratesIRC | MIT | Records which channels are actually watched and reports the ones that are not, so you can turn off the dead weight in your lineup. Read only: it never changes a channel and never contacts your provider. |
-| [`EPG & Sports Editor`](#epg-sports-editor) | `0.6.07` | jstevenscl | MIT | Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically. |
-| [`EPG Janitor`](#epg-janitor) | `1.26.3322055` | PiratesIRC | MIT | Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments. |
-| [`Event Channel Managarr`](#event-channel-managarr) | `1.26.3321948` | PiratesIRC | MIT | Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG. |
+| [`EPG & Sports Editor`](#epg-sports-editor) | `0.6.09` | jstevenscl | MIT | Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically. |
+| [`EPG Janitor`](#epg-janitor) | `1.26.3611438` | PiratesIRC | MIT | Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments. |
+| [`Event Channel Managarr`](#event-channel-managarr) | `1.26.3611911` | PiratesIRC | MIT | Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG. |
 | [`Gluetun Rotate`](#gluetun-rotate) | `0.7.0` | PilaScat | MIT | Moves Gluetun to another VPN server when the IPTV provider refuses the current exit address. |
 | [`Guide Watchdog`](#guide-watchdog) | `1.3.0` | funkasaur | MIT | Alerts when an EPG source or M3U account fails to refresh or goes stale, a source is about to run out of listings, or guide coverage drops; one alert when it starts, one when it clears. |
-| [`IPTV Checker`](#iptv-checker) | `1.26.3480123` | PiratesIRC | MIT | A Dispatcharr Plugin that goes through a playlist to check IPTV channels |
-| [`Lineuparr`](#lineuparr) | `1.26.3302148` | PiratesIRC | MIT | Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them. |
+| [`IPTV Checker`](#iptv-checker) | `1.26.3611656` | PiratesIRC | MIT | A Dispatcharr Plugin that goes through a playlist to check IPTV channels |
+| [`Lineuparr`](#lineuparr) | `1.26.3581154` | PiratesIRC | MIT | Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them. |
 | [`Logo Library`](#logo-library) | `0.2.1` | sethwv | MIT | Assign channel logos from a catalog (like the tv-logo/tv-logos repo) using manual mappings or group-based automatic matching. |
 | [`M3U Expiration Notifier`](#m3u-expiration-notifier) | `1.0.0` | barryanderson | MIT | Checks your M3U account expiration dates on a schedule and emails you before (and when) they expire. |
-| [`Multiview`](#multiview) | `0.7.0` | sethwv | MIT | Tile multiple Dispatcharr channel streams into multi-view outputs using FFmpeg |
+| [`Multiview`](#multiview) | `0.7.1` | sethwv | MIT | Tile multiple Dispatcharr channel streams into multi-view outputs using FFmpeg |
 | [`Newsflasharr`](#newsflasharr) | `1.26.2832058` | PiratesIRC | MIT | Central notification service: other plugins drop events, Newsflasharr routes them to Discord, a webhook, ntfy, Apprise, email, a Dispatcharr Connect Integration, or an on-screen banner over live TV, with deduplication, storm throttling, quiet hours and per-channel retry. |
-| [`NHL Tonight`](#nhl-tonight) | `1.0.3` | mstanka11 | MIT | Companion for the NHL Tonight info channel: creates the channel, guide and stream, and keeps the container's settings and channel numbers in sync. |
-| [`Packet Slapper`](#packet-slapper) | `2.5.0` | write-erase | MIT | Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics. |
+| [`NHL Tonight`](#nhl-tonight) | `1.3.0` | mstanka11 | MIT | Companion for the NHL Tonight info channel: creates the channel, guide and stream, and keeps the container's settings and channel numbers in sync. |
+| [`Packet Slapper`](#packet-slapper) | `2.7.0` | write-erase | MIT | Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics. |
 | [`PWS - Pirate Weatharr Station`](#pws-pirate-weatharr-station) | `1.6.0` | dexdeadly | MIT | TV-style weather channels powered by the Pirate Weather API & NOAA. Runs up to three stations, each with its own location and Dispatcharr channel. |
 | [`Profilarr`](#profilarr) | `2.1.6` | Tw1zT3d2four7 | MIT | Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directly with a custom user-agent and reconnect handling, and regenerates timestamps (+genpts+igndts+discardcorrupt); cvlc then buffers and delivers the already-clean stream, so downstream players don't freeze on a CDN-hiccup discontinuity. |
-| [`reservoarr`](#reservoarr) | `6.12.2` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
+| [`reservoarr`](#reservoarr) | `6.13.0` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
 | [`Segmentarr`](#segmentarr) | `1.5.7` | Tw1zT3d2four7 | MIT | HLS-segmenting stream profile for Dispatcharr: splits XC/URL provider streams into segments, repairs timestamp breaks, and delivers clean MPEG-TS through cvlc to a matching Output Profile. |
 | [`Stream Dripper`](#stream-dripper) | `2.0.0` | Megamannen | Artistic-2.0 | Automatically drops all active streams once per day at a configured time, with a manual drop-now button. |
 | [`Stream Guard`](#stream-guard) | `1.2.4` | funkasaur | MIT | Alerts when channels silently start playing a different stream (hash-key changes, provider renumbering) and can put the old streams back. |
-| [`Stream-Mapparr`](#stream-mapparr) | `1.26.3331356` | PiratesIRC | MIT | Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup. |
+| [`Stream-Mapparr`](#stream-mapparr) | `1.26.3611656` | PiratesIRC | MIT | Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup. |
 | [`Stream Probe`](#stream-probe) | `1.2.3` | funkasaur | MIT | Plays each channel for a few seconds through Dispatcharr's own proxy, one at a time, and records resolution, codec, frame rate and bitrate on the stream that served it. Connection limits are respected, so a busy account is skipped, never kicked. Report-only. |
 | [`Stream Usage`](#stream-usage) | `0.3.1` | funkasaur | MIT | Track sampled streaming traffic and watch time by user and channel. |
 | [`Tablo Tuner`](#tablo-tuner) | `0.1.2` | jkoehler11 | MIT | Connects a legacy Tablo through tablo-bridge: creates the M3U account, XMLTV source, channels and EPG mapping, and keeps them in sync. |
+| [`Telecastarr`](#telecastarr) | `0.4.1` | mdisturbed | MIT | Turns your own movies and shows into TV-style channels with guide data: loop a folder, pick by decade, genre or actor, or follow a weekly schedule. Also plays public domain films. |
 | [`Telegram Alerts`](#telegram-alerts) | `0.4.5` | R3XCHRIS | MIT | Push Dispatcharr channel/stream/VOD events to a Telegram chat via a bot. Includes a manual test action, per-event toggles, and an optional cron-driven daily report (public IP + geo + speedtest + activity + source health). |
-| [`Ticker`](#ticker) | `0.6.01` | jstevenscl | MIT | Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS/JAS Weather Alerts |
-| [`Twitcharr`](#twitcharr) | `1.4.4` | eliasbruno124-dev | MIT | Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback. |
+| [`Ticker`](#ticker) | `0.7.00` | jstevenscl | MIT | Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS/JAS Weather Alerts |
+| [`Twitcharr`](#twitcharr) | `1.4.5` | eliasbruno124-dev | MIT | Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback. |
 | [`UK Sport on TV`](#uk-sport-on-tv) | `0.3.0` | petebutty | MIT | Which channel shows each UK football match, weeks ahead: UK TV (Sky Sports, TNT Sports, Premier Sports, BBC, ITV…, from live-footballontv.com), and club channels (Celtic TV, Hearts TV…) for the home club's games UK TV doesn't show. Added to those channels' guides at each match's time (gaps only) and kept for players such as Viewarr. Polite, cached fetching. |
-| [`Underfed`](#underfed) | `0.10.0` | PilaScat | MIT | Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte. |
-| [`Viewarr`](#viewarr) | `0.6.17` | petebutty | MIT | The server half of Viewarr: does the sports and guide work once for the whole house, puts each channel's best stream first, acts on reports from the TVs, so every TV is quicker and keeps working with the TVs off. |
+| [`Underfed`](#underfed) | `0.12.0` | PilaScat | MIT | Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte. |
+| [`Viewarr`](#viewarr) | `0.6.18` | petebutty | MIT | The server half of Viewarr: does the sports and guide work once for the whole house, puts each channel's best stream first, acts on reports from the TVs, so every TV is quicker and keeps working with the TVs off. |
 | [`VOD Manager`](#vod-manager) | `2.6.5` | oxios0x00 | MIT | Curates Dispatcharr's VOD catalogue from vod-probe's measurements: keeps the versions matching your quality/language settings and prunes the rest. Optional .strm generation for Emby/Jellyfin. Needs vod-probe. Dry-run by default. |
 | [`VOD Probe`](#vod-probe) | `1.3.4` | oxios0x00 | MIT | Probes the real quality of each VOD relation (movies and every episode of every series version) with ffprobe in a background task and writes it into the relation's custom_properties, so every tool reading Dispatcharr's API can use it. Can also backfill missing tmdb_id/imdb_id from the provider's per-title detail endpoint, merging safely into an existing catalogue entry when one already has the id. Dry run by default. |
-| [`VOD to Media Library`](#vod-to-media-library) | `1.18.1` | R3XCHRIS | MIT | Generate .strm files (with optional NFO metadata) from your Dispatcharr VOD catalogue so Jellyfin / Emby / Kodi / ChannelsDVR can index your movies and series. Adds a cron-driven auto-rescan that picks up newly-added episodes nightly. Optional category-nested folder layout for genre-organised libraries. |
+| [`VOD Prunarr`](#vod-prunarr) | `1.8.3` | kristopherkick | MIT | Remove unwanted VOD movies and series by rule, along with their .strm files, so media servers like Jellyfin stay fast. |
+| [`YouTube Channels`](#youtube-channels) | `0.3.2` | mdisturbed | MIT | Turns each listed YouTube channel into a TV-style channel that loops its newest videos from files stored on this server, with guide data. |
 | [`YouTubearr`](#youtubearr) | `1.40.1` | jeff-gooch | Unlicense | Zero-dependency YouTube livestream plugin with automatic monitoring and configurable numbering |
+| [`YuleLog`](#yulelog) | `0.2.20` | CtznSniiips | MIT | A Dispatcharr plugin for homemade Yule Log channels: a crackling fireplace (or any video or channel) with your own music on top, and a now-playing card with album art. |
 
 ---
 
@@ -87,13 +90,13 @@ Speeds up channel startup for low-bitrate (usually audio only) streams by loweri
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1549510259775635536) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CtznSniiips/audio-buffer-tuner)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.31.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.31.0-brightgreen?style=flat-square) ![Dispatcharr max](https://img.shields.io/badge/Dispatcharr_max-v0.34.1-orange?style=flat-square)
 
 **Downloads:**
 - [Latest Release (`0.4.2`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/audio-buffer-tuner-0.4.2/audio-buffer-tuner-0.4.2.zip)
 - [All Versions (2 available)](./metadata/audio-buffer-tuner)
 
-**Maintainers:** CtznSniiips | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/audio-buffer-tuner) | **Last Change:** [`ad0311f`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/ad0311fab4809bffbecf73e442fe4ab800442691)
+**Maintainers:** CtznSniiips | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/audio-buffer-tuner) | **Last Change:** [`81602d0`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/81602d0812854e7c5a0160d11cbadc485750f45c)
 
 ---
 
@@ -119,19 +122,19 @@ Deterministic rule-based channel mapper: pools each M3U group's streams by norma
 
 ### [Channel Mapparr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/channel-mapparr/README.md)
 
-**Version:** `1.26.3302105` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:26 UTC
+**Version:** `1.26.3611706` | **Author:** PiratesIRC | **Last Updated:** Dec 27 2026, 18:27 UTC
 
-Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries.
+Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 43,100 channels in 13 countries.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1422963882548265110) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin)
 
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3302105`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip)
-- [All Versions (3 available)](./metadata/channel-mapparr)
+- [Latest Release (`1.26.3611706`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip)
+- [All Versions (4 available)](./metadata/channel-mapparr)
 
-**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/channel-mapparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/channel-mapparr/README.md) | **Last Change:** [`9a6f5c1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef)
+**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/channel-mapparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/channel-mapparr/README.md) | **Last Change:** [`db4935b`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/db4935ba17f63fa0c273b2ef733e032f5005ecb3)
 
 ---
 
@@ -267,7 +270,7 @@ Exports Dispatcharr metrics, logs and traces over OTLP/HTTP to any OpenTelemetry
 
 ### [Dispatchwrapparr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/dispatchwrapparr/README.md)
 
-**Version:** `1.7.8` | **Author:** jordandalley | **Last Updated:** Sep 16 2026, 09:25 UTC
+**Version:** `1.7.9` | **Author:** jordandalley | **Last Updated:** Dec 22 2026, 11:14 UTC
 
 An intelligent DRM/Clearkey capable stream profile for Dispatcharr
 
@@ -276,10 +279,10 @@ An intelligent DRM/Clearkey capable stream profile for Dispatcharr
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.31.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.7.8`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip)
-- [All Versions (1 available)](./metadata/dispatchwrapparr)
+- [Latest Release (`1.7.9`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/dispatchwrapparr-1.7.9/dispatchwrapparr-1.7.9.zip)
+- [All Versions (2 available)](./metadata/dispatchwrapparr)
 
-**Maintainers:** michaelmurfy | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/dispatchwrapparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/dispatchwrapparr/README.md) | **Last Change:** [`0543ea1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/0543ea1f4086b0da4e80e400422b2d0b72c70da9)
+**Maintainers:** michaelmurfy | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/dispatchwrapparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/dispatchwrapparr/README.md) | **Last Change:** [`77b3393`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/77b33931018f84ddbb10bd472760052e00d1bc16)
 
 ---
 
@@ -305,7 +308,7 @@ Records which channels are actually watched and reports the ones that are not, s
 
 ### [EPG & Sports Editor](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/epg-and-sports-editor/README.md)
 
-**Version:** `0.6.07` | **Author:** jstevenscl | **Last Updated:** Dec 03 2026, 17:19 UTC
+**Version:** `0.6.09` | **Author:** jstevenscl | **Last Updated:** Dec 28 2026, 05:33 UTC
 
 Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically.
 
@@ -314,17 +317,17 @@ Transform and clean your EPG data using regex and find/replace rules. Creates vi
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.6.07`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip)
-- [All Versions (8 available)](./metadata/epg-and-sports-editor)
+- [Latest Release (`0.6.09`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-and-sports-editor-0.6.09/epg-and-sports-editor-0.6.09.zip)
+- [All Versions (9 available)](./metadata/epg-and-sports-editor)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/epg-and-sports-editor) | **Last Change:** [`bf97a4d`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/bf97a4da31bfed0dee469ce8c77b64a9d02da7a9)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/epg-and-sports-editor) | **Last Change:** [`cb96271`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/cb9627182b765d99616d15aadd29d397961c805d)
 
 ---
 
 
 ### [EPG Janitor](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/epg-janitor/README.md)
 
-**Version:** `1.26.3322055` | **Author:** PiratesIRC | **Last Updated:** Nov 28 2026, 21:25 UTC
+**Version:** `1.26.3611438` | **Author:** PiratesIRC | **Last Updated:** Dec 27 2026, 15:50 UTC
 
 Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments.
 
@@ -333,17 +336,17 @@ Scans for channels with EPG assignments but no program data. Auto-matches EPG to
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3322055`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip)
-- [All Versions (3 available)](./metadata/epg-janitor)
+- [Latest Release (`1.26.3611438`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/epg-janitor-1.26.3611438/epg-janitor-1.26.3611438.zip)
+- [All Versions (4 available)](./metadata/epg-janitor)
 
-**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/epg-janitor) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/epg-janitor/README.md) | **Last Change:** [`31dc56e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/31dc56e4b7ca5ac14c65b068571ea23f6a466811)
+**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/epg-janitor) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/epg-janitor/README.md) | **Last Change:** [`07fa1d2`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/07fa1d26040b26fd7e0b9ed7fe621e1ad974d19a)
 
 ---
 
 
 ### [Event Channel Managarr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/event-channel-managarr/README.md)
 
-**Version:** `1.26.3321948` | **Author:** PiratesIRC | **Last Updated:** Nov 28 2026, 20:18 UTC
+**Version:** `1.26.3611911` | **Author:** PiratesIRC | **Last Updated:** Dec 27 2026, 21:18 UTC
 
 Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG.
 
@@ -352,10 +355,10 @@ Automates channel visibility by hiding channels without events and showing those
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3321948`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip)
-- [All Versions (4 available)](./metadata/event-channel-managarr)
+- [Latest Release (`1.26.3611911`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/event-channel-managarr-1.26.3611911/event-channel-managarr-1.26.3611911.zip)
+- [All Versions (5 available)](./metadata/event-channel-managarr)
 
-**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/event-channel-managarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/event-channel-managarr/README.md) | **Last Change:** [`d7a97e0`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d7a97e044a7fd11d7203c69e2888358244282c32)
+**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/event-channel-managarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/event-channel-managarr/README.md) | **Last Change:** [`f0c6499`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/f0c6499661d3a98d5670995cfda91027b7a96c4b)
 
 ---
 
@@ -398,7 +401,7 @@ Alerts when an EPG source or M3U account fails to refresh or goes stale, a sourc
 
 ### [IPTV Checker](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/iptv-checker/README.md)
 
-**Version:** `1.26.3480123` | **Author:** PiratesIRC | **Last Updated:** Dec 14 2026, 01:39 UTC
+**Version:** `1.26.3611656` | **Author:** PiratesIRC | **Last Updated:** Dec 28 2026, 14:37 UTC
 
 A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
@@ -407,17 +410,17 @@ A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3480123`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip)
-- [All Versions (6 available)](./metadata/iptv-checker)
+- [Latest Release (`1.26.3611656`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3611656/iptv-checker-1.26.3611656.zip)
+- [All Versions (7 available)](./metadata/iptv-checker)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/iptv-checker) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/iptv-checker/README.md) | **Last Change:** [`8df4120`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/8df4120c096526a89ca5cbc0b6a0d3289e5e3a89)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/iptv-checker) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/iptv-checker/README.md) | **Last Change:** [`4e28f1e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/4e28f1e203f5bae8bb57b49af1ede18c47511980)
 
 ---
 
 
 ### [Lineuparr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/lineuparr/README.md)
 
-**Version:** `1.26.3302148` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:25 UTC
+**Version:** `1.26.3581154` | **Author:** PiratesIRC | **Last Updated:** Dec 24 2026, 12:10 UTC
 
 Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them.
 
@@ -426,10 +429,10 @@ Mirror real-world provider channel lineups by creating channel groups, channels,
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3302148`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip)
-- [All Versions (4 available)](./metadata/lineuparr)
+- [Latest Release (`1.26.3581154`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/lineuparr-1.26.3581154/lineuparr-1.26.3581154.zip)
+- [All Versions (5 available)](./metadata/lineuparr)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/lineuparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/lineuparr/README.md) | **Last Change:** [`462c5c7`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/462c5c71fffe53b36b5f6260586eaea46d2d3ce6)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/lineuparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/lineuparr/README.md) | **Last Change:** [`2514e5b`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/2514e5b5408aebd1bf29fc8fbd0087e0e790ec8f)
 
 ---
 
@@ -472,7 +475,7 @@ Checks your M3U account expiration dates on a schedule and emails you before (an
 
 ### [Multiview](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/multiview/README.md)
 
-**Version:** `0.7.0` | **Author:** sethwv | **Last Updated:** Nov 18 2026, 18:51 UTC
+**Version:** `0.7.1` | **Author:** sethwv | **Last Updated:** Dec 15 2026, 17:13 UTC
 
 Tile multiple Dispatcharr channel streams into multi-view outputs using FFmpeg
 
@@ -481,10 +484,10 @@ Tile multiple Dispatcharr channel streams into multi-view outputs using FFmpeg
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.7.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/multiview-0.7.0/multiview-0.7.0.zip)
-- [All Versions (3 available)](./metadata/multiview)
+- [Latest Release (`0.7.1`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/multiview-0.7.1/multiview-0.7.1.zip)
+- [All Versions (4 available)](./metadata/multiview)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/multiview) | **Last Change:** [`eab5162`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/eab5162c0f4ef513dcc73b1cd6d5932504274722)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/multiview) | **Last Change:** [`aa8b899`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/aa8b89995766ff303507f1fb8ab72f74aaf02ae6)
 
 ---
 
@@ -510,7 +513,7 @@ Central notification service: other plugins drop events, Newsflasharr routes the
 
 ### [NHL Tonight](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/nhl-tonight/README.md)
 
-**Version:** `1.0.3` | **Author:** mstanka11 | **Last Updated:** Dec 10 2026, 13:22 UTC
+**Version:** `1.3.0` | **Author:** mstanka11 | **Last Updated:** Dec 27 2026, 17:38 UTC
 
 Companion for the NHL Tonight info channel: creates the channel, guide and stream, and keeps the container's settings and channel numbers in sync.
 
@@ -519,29 +522,29 @@ Companion for the NHL Tonight info channel: creates the channel, guide and strea
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.0.3`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip)
-- [All Versions (1 available)](./metadata/nhl-tonight)
+- [Latest Release (`1.3.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/nhl-tonight-1.3.0/nhl-tonight-1.3.0.zip)
+- [All Versions (2 available)](./metadata/nhl-tonight)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/nhl-tonight) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/nhl-tonight/README.md) | **Last Change:** [`70bcaa4`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/70bcaa4eb3ad1e668db3f6cf288519dc36db84f9)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/nhl-tonight) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/nhl-tonight/README.md) | **Last Change:** [`b31da4e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/b31da4e3474564b1ff6cc153ebc89e7d9ce3f6bd)
 
 ---
 
 
 ### [Packet Slapper](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/packet-slapper/README.md)
 
-**Version:** `2.5.0` | **Author:** write-erase | **Last Updated:** Dec 11 2026, 20:46 UTC
+**Version:** `2.7.0` | **Author:** write-erase | **Last Updated:** Dec 27 2026, 17:36 UTC
 
 Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/write-erase/packet-slapper)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1553848252644859974) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/write-erase/packet-slapper)
 
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`2.5.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-2.5.0/packet-slapper-2.5.0.zip)
-- [All Versions (7 available)](./metadata/packet-slapper)
+- [Latest Release (`2.7.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/packet-slapper-2.7.0/packet-slapper-2.7.0.zip)
+- [All Versions (8 available)](./metadata/packet-slapper)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/packet-slapper) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/packet-slapper/README.md) | **Last Change:** [`761530e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/761530ee77912b9eeefe3b0357b0ba42b87fed7b)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/packet-slapper) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/packet-slapper/README.md) | **Last Change:** [`cb1af91`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/cb1af91fec07b0c51de0fa7741ade971ebd6015a)
 
 ---
 
@@ -582,7 +585,7 @@ Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directl
 
 ### [reservoarr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/reservoarr/README.md)
 
-**Version:** `6.12.2` | **Author:** brko7 | **Last Updated:** Dec 09 2026, 20:35 UTC
+**Version:** `6.13.0` | **Author:** brko7 | **Last Updated:** Dec 23 2026, 20:17 UTC
 
 Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying
 
@@ -591,10 +594,10 @@ Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dyi
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.25.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`6.12.2`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.12.2/reservoarr-6.12.2.zip)
-- [All Versions (6 available)](./metadata/reservoarr)
+- [Latest Release (`6.13.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/reservoarr-6.13.0/reservoarr-6.13.0.zip)
+- [All Versions (7 available)](./metadata/reservoarr)
 
-**Maintainers:** brko7 | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/reservoarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`307b4ae`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/307b4ae8e9cca940540fce33198259fbbd3db2d2)
+**Maintainers:** brko7 | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/reservoarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`513c278`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/513c278dab82d11603e6d758ee1a1212c727534b)
 
 ---
 
@@ -656,7 +659,7 @@ Alerts when channels silently start playing a different stream (hash-key changes
 
 ### [Stream-Mapparr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/stream-mapparr/README.md)
 
-**Version:** `1.26.3331356` | **Author:** PiratesIRC | **Last Updated:** Nov 29 2026, 14:45 UTC
+**Version:** `1.26.3611656` | **Author:** PiratesIRC | **Last Updated:** Dec 27 2026, 17:16 UTC
 
 Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup.
 
@@ -665,10 +668,10 @@ Automatically add matching streams to channels based on name similarity and qual
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3331356`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.3331356/stream-mapparr-1.26.3331356.zip)
-- [All Versions (4 available)](./metadata/stream-mapparr)
+- [Latest Release (`1.26.3611656`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/stream-mapparr-1.26.3611656/stream-mapparr-1.26.3611656.zip)
+- [All Versions (5 available)](./metadata/stream-mapparr)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/stream-mapparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/stream-mapparr/README.md) | **Last Change:** [`d545b86`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d545b8618cf5cfe5d7ff48425de6663f87b9f4d7)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/stream-mapparr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/stream-mapparr/README.md) | **Last Change:** [`373f4fe`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/373f4fe09c93e3f4104ac80f86b01a3e0fb772be)
 
 ---
 
@@ -728,6 +731,25 @@ Connects a legacy Tablo through tablo-bridge: creates the M3U account, XMLTV sou
 ---
 
 
+### [Telecastarr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/telecastarr/README.md)
+
+**Version:** `0.4.1` | **Author:** mdisturbed | **Last Updated:** Dec 26 2026, 14:36 UTC
+
+Turns your own movies and shows into TV-style channels with guide data: loop a folder, pick by decade, genre or actor, or follow a weekly schedule. Also plays public domain films.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mdisturbed/telecastarr)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`0.4.1`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/telecastarr-0.4.1/telecastarr-0.4.1.zip)
+- [All Versions (1 available)](./metadata/telecastarr)
+
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/telecastarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/telecastarr/README.md) | **Last Change:** [`d258452`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d2584529d1375e6f83465d4c1e128504b11bb676)
+
+---
+
+
 ### [Telegram Alerts](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/telegram-alerts/README.md)
 
 **Version:** `0.4.5` | **Author:** R3XCHRIS | **Last Updated:** Jun 01 2026, 20:07 UTC
@@ -749,7 +771,7 @@ Push Dispatcharr channel/stream/VOD events to a Telegram chat via a bot. Include
 
 ### [Ticker](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/ticker/README.md)
 
-**Version:** `0.6.01` | **Author:** jstevenscl | **Last Updated:** Nov 22 2026, 07:26 UTC
+**Version:** `0.7.00` | **Author:** jstevenscl | **Last Updated:** Dec 28 2026, 07:50 UTC
 
 Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS/JAS Weather Alerts
 
@@ -758,27 +780,27 @@ Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports 
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.6.01`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/ticker-0.6.01/ticker-0.6.01.zip)
-- [All Versions (3 available)](./metadata/ticker)
+- [Latest Release (`0.7.00`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/ticker-0.7.00/ticker-0.7.00.zip)
+- [All Versions (4 available)](./metadata/ticker)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/ticker) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/ticker/README.md) | **Last Change:** [`a34a834`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/a34a834d297e319d33109032c5966013b5347601)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/ticker) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/ticker/README.md) | **Last Change:** [`9ff0572`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/9ff0572996013db47559f3af5d09aca5f805ce59)
 
 ---
 
 
 ### [Twitcharr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/twitcharr/README.md)
 
-**Version:** `1.4.4` | **Author:** eliasbruno124-dev | **Last Updated:** Dec 09 2026, 18:31 UTC
+**Version:** `1.4.5` | **Author:** eliasbruno124-dev | **Last Updated:** Dec 22 2026, 12:24 UTC
 
 Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/eliasbruno124-dev/Twitcharr)
 
 **Downloads:**
-- [Latest Release (`1.4.4`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.4.4/twitcharr-1.4.4.zip)
-- [All Versions (6 available)](./metadata/twitcharr)
+- [Latest Release (`1.4.5`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/twitcharr-1.4.5/twitcharr-1.4.5.zip)
+- [All Versions (7 available)](./metadata/twitcharr)
 
-**Maintainers:** eliasbruno124-dev | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/twitcharr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/twitcharr/README.md) | **Last Change:** [`beeda22`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/beeda220d17773ed305efd686faba2356b612be4)
+**Maintainers:** eliasbruno124-dev | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/twitcharr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/twitcharr/README.md) | **Last Change:** [`3932874`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/39328748a507cba7cc4c1e4f6ef9cd1e68077265)
 
 ---
 
@@ -802,34 +824,34 @@ Which channel shows each UK football match, weeks ahead: UK TV (Sky Sports, TNT 
 
 ### [Underfed](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/underfed/README.md)
 
-**Version:** `0.10.0` | **Author:** PilaScat | **Last Updated:** Nov 17 2026, 19:51 UTC
+**Version:** `0.12.0` | **Author:** PilaScat | **Last Updated:** Dec 24 2026, 13:40 UTC
 
 Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PilaScat/underfed)
 
 **Downloads:**
-- [Latest Release (`0.10.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.10.0/underfed-0.10.0.zip)
-- [All Versions (3 available)](./metadata/underfed)
+- [Latest Release (`0.12.0`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.12.0/underfed-0.12.0.zip)
+- [All Versions (4 available)](./metadata/underfed)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/underfed) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/underfed/README.md) | **Last Change:** [`79d5fe6`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/79d5fe6ebf7513d439210eba40de51767d9ed52d)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/underfed) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/underfed/README.md) | **Last Change:** [`f6fca3f`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/f6fca3f7b705ae475e5fbfb958526d24c509b051)
 
 ---
 
 
 ### [Viewarr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/viewarr/README.md)
 
-**Version:** `0.6.17` | **Author:** petebutty | **Last Updated:** Dec 11 2026, 16:45 UTC
+**Version:** `0.6.18` | **Author:** petebutty | **Last Updated:** Dec 24 2026, 03:56 UTC
 
 The server half of Viewarr: does the sports and guide work once for the whole house, puts each channel's best stream first, acts on reports from the TVs, so every TV is quicker and keeps working with the TVs off.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/petebutty/viewarr-plugin)
 
 **Downloads:**
-- [Latest Release (`0.6.17`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/viewarr-0.6.17/viewarr-0.6.17.zip)
-- [All Versions (2 available)](./metadata/viewarr)
+- [Latest Release (`0.6.18`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/viewarr-0.6.18/viewarr-0.6.18.zip)
+- [All Versions (3 available)](./metadata/viewarr)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/viewarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/viewarr/README.md) | **Last Change:** [`d2bed99`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d2bed99a7cd6caf9e83131a1cb5a48a27a84321d)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/viewarr) | [README](https://github.com/swvn-dispatch/plugin-repo-dev/blob/main/plugins/viewarr/README.md) | **Last Change:** [`a59e376`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/a59e3762953305c24e14e2da0cce57367a9bdc99)
 
 ---
 
@@ -868,21 +890,40 @@ Probes the real quality of each VOD relation (movies and every episode of every 
 ---
 
 
-### [VOD to Media Library](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/vod2mlib/README.md)
+### [VOD Prunarr](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/vod-prunarr/README.md)
 
-**Version:** `1.18.1` | **Author:** R3XCHRIS | **Last Updated:** Oct 05 2026, 21:29 UTC
+**Version:** `1.8.3` | **Author:** kristopherkick | **Last Updated:** Dec 23 2026, 15:38 UTC
 
-Generate .strm files (with optional NFO metadata) from your Dispatcharr VOD catalogue so Jellyfin / Emby / Kodi / ChannelsDVR can index your movies and series. Adds a cron-driven auto-rescan that picks up newly-added episodes nightly. Optional category-nested folder layout for genre-organised libraries.
+Remove unwanted VOD movies and series by rule, along with their .strm files, so media servers like Jellyfin stay fast.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1503076618078261374) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/R3XCHRIS/VOD2MLIB)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kristopherkick/vod-prunarr)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.24.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.18.1`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/vod2mlib-1.18.1/vod2mlib-1.18.1.zip)
-- [All Versions (1 available)](./metadata/vod2mlib)
+- [Latest Release (`1.8.3`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/vod-prunarr-1.8.3/vod-prunarr-1.8.3.zip)
+- [All Versions (1 available)](./metadata/vod-prunarr)
 
-**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/vod2mlib) | **Last Change:** [`5a85167`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/5a85167a421f22ad9e0ec161b31662374deadc07)
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/vod-prunarr) | **Last Change:** [`94c1522`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/94c1522074e0755e12515a7b2b074039300dc084)
+
+---
+
+
+### [YouTube Channels](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/youtube-channels/README.md)
+
+**Version:** `0.3.2` | **Author:** mdisturbed | **Last Updated:** Dec 24 2026, 23:54 UTC
+
+Turns each listed YouTube channel into a TV-style channel that loops its newest videos from files stored on this server, with guide data.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mdisturbed/dispatcharr-youtube-channels)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`0.3.2`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/youtube-channels-0.3.2/youtube-channels-0.3.2.zip)
+- [All Versions (1 available)](./metadata/youtube-channels)
+
+**Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/youtube-channels) | **Last Change:** [`3053a93`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/3053a93cea6ca06b7e570c9eacb460689110ea2b)
 
 ---
 
@@ -906,6 +947,25 @@ Zero-dependency YouTube livestream plugin with automatic monitoring and configur
 ---
 
 
+### [YuleLog](https://github.com/swvn-dispatch/plugin-repo-dev/blob/releases/metadata/yulelog/README.md)
+
+**Version:** `0.2.20` | **Author:** CtznSniiips | **Last Updated:** Dec 24 2026, 16:39 UTC
+
+A Dispatcharr plugin for homemade Yule Log channels: a crackling fireplace (or any video or channel) with your own music on top, and a now-playing card with album art.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1583498556940091422) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CtznSniiips/YuleLog)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`0.2.20`)](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/yulelog-0.2.20/yulelog-0.2.20.zip)
+- [All Versions (1 available)](./metadata/yulelog)
+
+**Maintainers:** CtznSniiips | **Source:** [Browse](https://github.com/swvn-dispatch/plugin-repo-dev/tree/main/plugins/yulelog) | **Last Change:** [`3fccc4d`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/3fccc4dbb819e17125114a7874279462b4a5f754)
+
+---
+
+
 
 ## Deprecated Plugins
 
@@ -921,4 +981,4 @@ curl https://raw.githubusercontent.com/swvn-dispatch/plugin-repo-dev/releases/ma
 
 ---
 
-*Last updated: Dec 28 2026, 04:07 UTC*
+*Last updated: Dec 28 2026, 15:30 UTC*

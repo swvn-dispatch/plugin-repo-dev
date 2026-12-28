@@ -2,7 +2,7 @@
 
 # IPTV Checker
 
-**Version:** `1.26.3480123` | **Author:** PiratesIRC | **Last Updated:** Dec 14 2026, 01:39 UTC
+**Version:** `1.26.3611656` | **Author:** PiratesIRC | **Last Updated:** Dec 28 2026, 14:37 UTC
 
 A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
@@ -14,20 +14,21 @@ A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
 ### Latest Release
 
-- **Download:** [`iptv-checker-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip)
-- **Built:** Dec 14 2026, 18:42 UTC
-- **Source Commit:** [`8df4120`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/8df4120c096526a89ca5cbc0b6a0d3289e5e3a89)
+- **Download:** [`iptv-checker-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3611656/iptv-checker-1.26.3611656.zip)
+- **Built:** Dec 28 2026, 15:29 UTC
+- **Source Commit:** [`4e28f1e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/4e28f1e203f5bae8bb57b49af1ede18c47511980)
 
 **Checksums:**
 ```
-MD5:    6b45952163efa14b6c7dcdf1b71b3fb8
-SHA256: 5faf0761ec2a6097588a891530428cffaa209f8c3e1cb2b7d914e4158e883f7a
+MD5:    b4a05e98ace671c10e389baf85d337e4
+SHA256: 9fb6abfaaedba0798e0182d3e22881d26c1a85ba965aad9ea3fcbf78b7735a38
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.26.3611656` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3611656/iptv-checker-1.26.3611656.zip) | Dec 28 2026, 15:29 UTC | [`4e28f1e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/4e28f1e203f5bae8bb57b49af1ede18c47511980) | b4a05e98ace671c10e389baf85d337e4 | 9fb6abfaaedba0798e0182d3e22881d26c1a85ba965aad9ea3fcbf78b7735a38 |
 | `1.26.3480123` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3480123/iptv-checker-1.26.3480123.zip) | Dec 14 2026, 18:42 UTC | [`8df4120`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/8df4120c096526a89ca5cbc0b6a0d3289e5e3a89) | 6b45952163efa14b6c7dcdf1b71b3fb8 | 5faf0761ec2a6097588a891530428cffaa209f8c3e1cb2b7d914e4158e883f7a |
 | `1.26.3401200` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip) | Dec 08 2026, 13:55 UTC | [`dc92307`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/dc9230749c6a699aaf1b78608aa81adfcac8fd08) | dfb01cfe12d96d9e25dd013fe289d4e0 | f1cec7e72b4ea782e1fe4bcd39f66504961eab17fa31d3db4dbea524dfdf6620 |
 | `1.26.3302104` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/iptv-checker-1.26.3302104/iptv-checker-1.26.3302104.zip) | Dec 02 2026, 19:08 UTC | [`8754fb3`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/8754fb34044158b4eb98e9f87739ab178b282e03) | b7b100c80ee88a7f650f8e0dfe64cad6 | 11bb87c067c66837b5383760b21df5005d66d4f06ecec608fc79fd2aabd1025f |
@@ -162,7 +163,6 @@ The plugin's private state is kept in a data folder that Dispatcharr creates for
 | Last results, loaded channels, windowed resume state, original groups for Restore | `<data folder>` (`results.json`, `loaded_channels.json`, `pending_resume.json`, `channel_state.json`) |
 | Streams checked so far in a check that has not finished | `<data folder>` (`results_partial.jsonl`) |
 | Streams-checked tally and the record of how far it was copied | `<data folder>` (`stream_counts.jsonl`, `stream_counts.offsets.json`) |
-| Anonymous usage install id and timing | `<data folder>/usage/iptv_checker/` |
 | Scheduler owner record, reload flag, fired-minute claims | Beside the data folder: `/data/plugins/_data/iptv_checker.scheduler.pid`, `iptv_checker.scheduler_reload.flag` and the folder `iptv_checker.fire_claims/` |
 | Progress file | Beside the data folder: `/data/plugins/_data/iptv_checker.progress.json` |
 | Report fallback, used only when `/config` cannot be written | `/data/plugins/_shared/newsflasharr/iptv-checker/` (the folder Newsflasharr reads) |
@@ -189,24 +189,10 @@ the release after this one.
 file has changed since the `time` recorded in it. An old file that keeps changing means a worker still runs
 the previous release.
 
-## Anonymous usage counts
+## No usage reporting
 
-The Streams Checked and Active Installs badges count every install that leaves
-the "Share anonymous usage counts" setting (on by default) ticked and runs at
-least one action or check. When an action or check finishes, at most once an
-hour, or ten minutes after the last report when a check has just checked
-streams, the plugin sends this plugin's Streams Checked total and a random id
-for this plugin on this install to the plugin author's counter at
-plugin-stats.dpas.workers.dev. The server stores that id with the total and the
-date of the last report. The connection shows the server your public IP
-address; the server uses it only to limit abuse and does not store it in its
-database, though when an install first registers it keeps a salted one-way hash
-of it (of its /64 block for IPv6) for up to three days. Cloudflare, which hosts
-the server, keeps its own request logs. No names, channels, streams, URLs,
-providers or settings are sent. The figures are self-reported by installs and
-capped by the server, not verified. Untick the setting to stop sending; this
-install's figures are deleted from the server the next time an action or check
-finishes after you untick. Details: [User Guide](https://github.com/PiratesIRC/Dispatcharr-IPTV-Checker-Plugin/blob/main/docs/USER-GUIDE.md#anonymous-usage-counts).
+This plugin does not send usage counts or any other telemetry. Earlier versions reported a work total and a random
+install id by default; that code and its setting were removed.
 
 ## License
 

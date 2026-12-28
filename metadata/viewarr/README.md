@@ -2,7 +2,7 @@
 
 # Viewarr
 
-**Version:** `0.6.17` | **Author:** petebutty | **Last Updated:** Dec 11 2026, 16:45 UTC
+**Version:** `0.6.18` | **Author:** petebutty | **Last Updated:** Dec 24 2026, 03:56 UTC
 
 The server half of Viewarr: does the sports and guide work once for the whole house, puts each channel's best stream first, acts on reports from the TVs, so every TV is quicker and keeps working with the TVs off.
 
@@ -12,20 +12,21 @@ The server half of Viewarr: does the sports and guide work once for the whole ho
 
 ### Latest Release
 
-- **Download:** [`viewarr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/viewarr-0.6.17/viewarr-0.6.17.zip)
-- **Built:** Dec 14 2026, 18:42 UTC
-- **Source Commit:** [`d2bed99`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d2bed99a7cd6caf9e83131a1cb5a48a27a84321d)
+- **Download:** [`viewarr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/viewarr-0.6.18/viewarr-0.6.18.zip)
+- **Built:** Dec 28 2026, 15:30 UTC
+- **Source Commit:** [`a59e376`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/a59e3762953305c24e14e2da0cce57367a9bdc99)
 
 **Checksums:**
 ```
-MD5:    1ff594f26221f776373a4c86b7442a9e
-SHA256: 9c8659e57d4d79aa0674c23b2c638344993b16a118343d20292e480222d3e435
+MD5:    744ec542f641592dfd2b1ea06bf77f7f
+SHA256: 4f644e2d547b3f07d97503c98ff4c55132856f7faa2228840243a7e3ede4e610
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `0.6.18` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/viewarr-0.6.18/viewarr-0.6.18.zip) | Dec 28 2026, 15:30 UTC | [`a59e376`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/a59e3762953305c24e14e2da0cce57367a9bdc99) | 744ec542f641592dfd2b1ea06bf77f7f | 4f644e2d547b3f07d97503c98ff4c55132856f7faa2228840243a7e3ede4e610 |
 | `0.6.17` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/viewarr-0.6.17/viewarr-0.6.17.zip) | Dec 14 2026, 18:42 UTC | [`d2bed99`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/d2bed99a7cd6caf9e83131a1cb5a48a27a84321d) | 1ff594f26221f776373a4c86b7442a9e | 9c8659e57d4d79aa0674c23b2c638344993b16a118343d20292e480222d3e435 |
 | `0.6.14` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/viewarr-0.6.14/viewarr-0.6.14.zip) | Dec 02 2026, 19:08 UTC | [`ee3d28a`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/ee3d28a439a323e9afc6feaf2697351cf2d5a9ed) | 3116b7632e06c791956b9c8878e2d410 | 02f5cc63826389f41ec12fe6cf8d72510fd151d1f2c3b0df06d33de7b7cd1e58 |
 

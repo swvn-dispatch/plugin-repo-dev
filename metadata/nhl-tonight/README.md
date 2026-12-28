@@ -2,7 +2,7 @@
 
 # NHL Tonight
 
-**Version:** `1.0.3` | **Author:** mstanka11 | **Last Updated:** Dec 10 2026, 13:22 UTC
+**Version:** `1.3.0` | **Author:** mstanka11 | **Last Updated:** Dec 27 2026, 17:38 UTC
 
 Companion for the NHL Tonight info channel: creates the channel, guide and stream, and keeps the container's settings and channel numbers in sync.
 
@@ -14,20 +14,21 @@ Companion for the NHL Tonight info channel: creates the channel, guide and strea
 
 ### Latest Release
 
-- **Download:** [`nhl-tonight-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip)
-- **Built:** Dec 14 2026, 18:42 UTC
-- **Source Commit:** [`70bcaa4`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/70bcaa4eb3ad1e668db3f6cf288519dc36db84f9)
+- **Download:** [`nhl-tonight-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/nhl-tonight-1.3.0/nhl-tonight-1.3.0.zip)
+- **Built:** Dec 28 2026, 15:29 UTC
+- **Source Commit:** [`b31da4e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/b31da4e3474564b1ff6cc153ebc89e7d9ce3f6bd)
 
 **Checksums:**
 ```
-MD5:    6aed6c15d5dcae60ae85f3f7b5c4daa2
-SHA256: 2ce6d0fff86650fec765fa8398cdff19d13f3f3d00415f53ab11c47ecba668dc
+MD5:    a890f5ead6c125fec04d2f9444ea011d
+SHA256: d645bbf562790e5615726ec6b2a71cf5a7bf3d21805d89ab1824bb71606d07ce
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.3.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/nhl-tonight-1.3.0/nhl-tonight-1.3.0.zip) | Dec 28 2026, 15:29 UTC | [`b31da4e`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/b31da4e3474564b1ff6cc153ebc89e7d9ce3f6bd) | a890f5ead6c125fec04d2f9444ea011d | d645bbf562790e5615726ec6b2a71cf5a7bf3d21805d89ab1824bb71606d07ce |
 | `1.0.3` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip) | Dec 14 2026, 18:42 UTC | [`70bcaa4`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/70bcaa4eb3ad1e668db3f6cf288519dc36db84f9) | 6aed6c15d5dcae60ae85f3f7b5c4daa2 | 2ce6d0fff86650fec765fa8398cdff19d13f3f3d00415f53ab11c47ecba668dc |
 
 ---

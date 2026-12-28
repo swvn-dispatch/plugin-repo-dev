@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-28T15:30:41Z",
+  "manifest": {
+    "slug": "yulelog",
+    "name": "YuleLog",
+    "description": "A Dispatcharr plugin for homemade Yule Log channels: a crackling fireplace (or any video or channel) with your own music on top, and a now-playing card with album art.",
+    "author": "CtznSniiips",
+    "maintainers": [
+      "CtznSniiips"
+    ],
+    "license": "MIT",
+    "source_type": "external",
+    "source_url": "https://github.com/CtznSniiips/YuleLog/releases/download/v{version}/yulelog-{version}.zip",
+    "repo_url": "https://github.com/CtznSniiips/YuleLog",
+    "discord_thread": "https://discord.com/channels/1340492560220684331/1583498556940091422",
+    "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
+    "registry_name": "swvn-dispatch/plugin-repo-dev",
+    "last_updated": "2026-12-24T16:39:28Z",
+    "download_count": 0,
+    "download_stats": {
+      "7d": 0,
+      "30d": 0,
+      "90d": 0,
+      "1y": 0
+    },
+    "latest": {
+      "version": "0.2.20",
+      "commit_sha": "3fccc4dbb819e17125114a7874279462b4a5f754",
+      "commit_sha_short": "3fccc4d",
+      "changelog": "742",
+      "build_timestamp": "2026-12-28T15:30:25Z",
+      "last_updated": "2026-12-24T16:39:28Z",
+      "checksum_md5": "f2900edff0da6c73dab1a3295557df5c",
+      "checksum_sha256": "37d8ca91fe4446fb84c2ecaa97b822a75dbdea2fc7a880c967c04835c31babf0",
+      "min_dispatcharr_version": "v0.34.0",
+      "max_dispatcharr_version": "",
+      "source_url": "https://github.com/CtznSniiips/YuleLog/releases/download/v0.2.20/yulelog-0.2.20.zip",
+      "latest_url": "yulelog-0.2.20/yulelog-0.2.20.zip",
+      "url": "yulelog-0.2.20/yulelog-0.2.20.zip",
+      "size": 17091,
+      "download_count": 0
+    },
+    "versions": [
+      {
+        "version": "0.2.20",
+        "commit_sha": "3fccc4dbb819e17125114a7874279462b4a5f754",
+        "commit_sha_short": "3fccc4d",
+        "changelog": "742",
+        "build_timestamp": "2026-12-28T15:30:25Z",
+        "last_updated": "2026-12-24T16:39:28Z",
+        "checksum_md5": "f2900edff0da6c73dab1a3295557df5c",
+        "checksum_sha256": "37d8ca91fe4446fb84c2ecaa97b822a75dbdea2fc7a880c967c04835c31babf0",
+        "min_dispatcharr_version": "v0.34.0",
+        "source_url": "https://github.com/CtznSniiips/YuleLog/releases/download/v0.2.20/yulelog-0.2.20.zip",
+        "url": "yulelog-0.2.20/yulelog-0.2.20.zip",
+        "size": 17091,
+        "download_count": 0
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:50:39Z",
+  "generated_at": "2026-12-28T15:30:41Z",
   "manifest": {
     "slug": "multiview",
     "name": "Multiview",
@@ -12,7 +12,7 @@
     "discord_thread": "https://discord.com/channels/1340492560220684331/1509200002407465001",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-11-18T18:51:56Z",
+    "last_updated": "2026-12-15T17:13:02Z",
     "download_count": 4,
     "download_stats": {
       "7d": 0,
@@ -21,23 +21,38 @@
       "1y": 0
     },
     "latest": {
-      "version": "0.7.0",
-      "commit_sha": "eab5162c0f4ef513dcc73b1cd6d5932504274722",
-      "commit_sha_short": "eab5162",
-      "changelog": "578",
-      "build_timestamp": "2026-11-18T23:15:05Z",
-      "last_updated": "2026-11-18T18:51:56Z",
-      "checksum_md5": "ebf847101b980be8bc5f0a6260ebc01c",
-      "checksum_sha256": "8051c153f64140717629a00148a02705d4b8a843dd1ed8b57f68537c8374fe01",
+      "version": "0.7.1",
+      "commit_sha": "aa8b89995766ff303507f1fb8ab72f74aaf02ae6",
+      "commit_sha_short": "aa8b899",
+      "changelog": "709",
+      "build_timestamp": "2026-12-28T15:29:40Z",
+      "last_updated": "2026-12-15T17:13:02Z",
+      "checksum_md5": "bfb5a62ccccf6cdd6506aeaab1f5ca76",
+      "checksum_sha256": "cf6c9365197f6484dac4814b49194c4e76b9221ea016fe32ed993139e94b00d3",
       "min_dispatcharr_version": "v0.34.0",
       "max_dispatcharr_version": "",
-      "source_url": "https://github.com/swvn-dispatch/dispatcharr-multiview/releases/download/v0.7.0/multiview-0.7.0.zip",
-      "latest_url": "multiview-0.7.0/multiview-0.7.0.zip",
-      "url": "multiview-0.7.0/multiview-0.7.0.zip",
-      "size": 395,
-      "download_count": 2
+      "source_url": "https://github.com/swvn-dispatch/dispatcharr-multiview/releases/download/v0.7.1/multiview-0.7.1.zip",
+      "latest_url": "multiview-0.7.1/multiview-0.7.1.zip",
+      "url": "multiview-0.7.1/multiview-0.7.1.zip",
+      "size": 400,
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "0.7.1",
+        "commit_sha": "aa8b89995766ff303507f1fb8ab72f74aaf02ae6",
+        "commit_sha_short": "aa8b899",
+        "changelog": "709",
+        "build_timestamp": "2026-12-28T15:29:40Z",
+        "last_updated": "2026-12-15T17:13:02Z",
+        "checksum_md5": "bfb5a62ccccf6cdd6506aeaab1f5ca76",
+        "checksum_sha256": "cf6c9365197f6484dac4814b49194c4e76b9221ea016fe32ed993139e94b00d3",
+        "min_dispatcharr_version": "v0.34.0",
+        "source_url": "https://github.com/swvn-dispatch/dispatcharr-multiview/releases/download/v0.7.1/multiview-0.7.1.zip",
+        "url": "multiview-0.7.1/multiview-0.7.1.zip",
+        "size": 400,
+        "download_count": 0
+      },
       {
         "version": "0.7.0",
         "commit_sha": "eab5162c0f4ef513dcc73b1cd6d5932504274722",

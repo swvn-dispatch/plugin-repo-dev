@@ -2,7 +2,7 @@
 
 # Dispatchwrapparr
 
-**Version:** `1.7.8` | **Author:** jordandalley | **Last Updated:** Sep 16 2026, 09:25 UTC
+**Version:** `1.7.9` | **Author:** jordandalley | **Last Updated:** Dec 22 2026, 11:14 UTC
 
 An intelligent DRM/Clearkey capable stream profile for Dispatcharr
 
@@ -14,20 +14,21 @@ An intelligent DRM/Clearkey capable stream profile for Dispatcharr
 
 ### Latest Release
 
-- **Download:** [`dispatchwrapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip)
-- **Built:** Oct 28 2026, 13:34 UTC
-- **Source Commit:** [`0543ea1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/0543ea1f4086b0da4e80e400422b2d0b72c70da9)
+- **Download:** [`dispatchwrapparr-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/dispatchwrapparr-1.7.9/dispatchwrapparr-1.7.9.zip)
+- **Built:** Dec 28 2026, 15:29 UTC
+- **Source Commit:** [`77b3393`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/77b33931018f84ddbb10bd472760052e00d1bc16)
 
 **Checksums:**
 ```
-MD5:    2c8d648296facfb2574bcc59d11f57c0
-SHA256: e48cc81f6a47f3ca6b97e07e9dfcdb4c03eabf13daa1d177da08e1500473a9f3
+MD5:    4ba7a824bf6ea3d5c5074e9677023f32
+SHA256: f0b57ed1c792156855e439d76da3721a66f90aafb9c5b98ba57396946e9aacde
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `1.7.9` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/dispatchwrapparr-1.7.9/dispatchwrapparr-1.7.9.zip) | Dec 28 2026, 15:29 UTC | [`77b3393`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/77b33931018f84ddbb10bd472760052e00d1bc16) | 4ba7a824bf6ea3d5c5074e9677023f32 | f0b57ed1c792156855e439d76da3721a66f90aafb9c5b98ba57396946e9aacde |
 | `1.7.8` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip) | Oct 28 2026, 13:34 UTC | [`0543ea1`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/0543ea1f4086b0da4e80e400422b2d0b72c70da9) | 2c8d648296facfb2574bcc59d11f57c0 | e48cc81f6a47f3ca6b97e07e9dfcdb4c03eabf13daa1d177da08e1500473a9f3 |
 
 ---

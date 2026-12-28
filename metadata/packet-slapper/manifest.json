@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:00:51Z",
+  "generated_at": "2026-12-28T15:30:41Z",
   "manifest": {
     "slug": "packet-slapper",
     "name": "Packet Slapper",
@@ -9,9 +9,10 @@
     "source_type": "external",
     "source_url": "https://github.com/write-erase/packet-slapper/releases/download/v{version}/packet-slapper.zip",
     "repo_url": "https://github.com/write-erase/packet-slapper",
+    "discord_thread": "https://discord.com/channels/1340492560220684331/1553848252644859974",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-12-11T20:46:45Z",
+    "last_updated": "2026-12-27T17:36:04Z",
     "download_count": 13,
     "download_stats": {
       "7d": 0,
@@ -20,23 +21,38 @@
       "1y": 2
     },
     "latest": {
-      "version": "2.5.0",
-      "commit_sha": "761530ee77912b9eeefe3b0357b0ba42b87fed7b",
-      "commit_sha_short": "761530e",
-      "changelog": "697",
-      "build_timestamp": "2026-12-14T18:42:35Z",
-      "last_updated": "2026-12-11T20:46:45Z",
-      "checksum_md5": "e2c0afcd4a04f0fa988c93c02a23a1e7",
-      "checksum_sha256": "4bab1b5fdceaa2b34a35c268c62c0d4144116bf20ca09405f45c0fa4e95ddd90",
+      "version": "2.7.0",
+      "commit_sha": "cb1af91fec07b0c51de0fa7741ade971ebd6015a",
+      "commit_sha_short": "cb1af91",
+      "changelog": "754",
+      "build_timestamp": "2026-12-28T15:29:48Z",
+      "last_updated": "2026-12-27T17:36:04Z",
+      "checksum_md5": "e927732ef6a88c8354a7591bd1ea542d",
+      "checksum_sha256": "7bcfa9136cb5361808cdace270b8b47a56102abe018f865ab34bb9b63a66ccc3",
       "min_dispatcharr_version": "0.34.0",
       "max_dispatcharr_version": "",
-      "source_url": "https://github.com/write-erase/packet-slapper/releases/download/v2.5.0/packet-slapper.zip",
-      "latest_url": "packet-slapper-2.5.0/packet-slapper-2.5.0.zip",
-      "url": "packet-slapper-2.5.0/packet-slapper-2.5.0.zip",
-      "size": 87,
-      "download_count": 2
+      "source_url": "https://github.com/write-erase/packet-slapper/releases/download/v2.7.0/packet-slapper.zip",
+      "latest_url": "packet-slapper-2.7.0/packet-slapper-2.7.0.zip",
+      "url": "packet-slapper-2.7.0/packet-slapper-2.7.0.zip",
+      "size": 103,
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "2.7.0",
+        "commit_sha": "cb1af91fec07b0c51de0fa7741ade971ebd6015a",
+        "commit_sha_short": "cb1af91",
+        "changelog": "754",
+        "build_timestamp": "2026-12-28T15:29:48Z",
+        "last_updated": "2026-12-27T17:36:04Z",
+        "checksum_md5": "e927732ef6a88c8354a7591bd1ea542d",
+        "checksum_sha256": "7bcfa9136cb5361808cdace270b8b47a56102abe018f865ab34bb9b63a66ccc3",
+        "min_dispatcharr_version": "0.34.0",
+        "source_url": "https://github.com/write-erase/packet-slapper/releases/download/v2.7.0/packet-slapper.zip",
+        "url": "packet-slapper-2.7.0/packet-slapper-2.7.0.zip",
+        "size": 103,
+        "download_count": 0
+      },
       {
         "version": "2.5.0",
         "commit_sha": "761530ee77912b9eeefe3b0357b0ba42b87fed7b",

@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-28T15:30:41Z",
+  "manifest": {
+    "slug": "youtube-channels",
+    "name": "YouTube Channels",
+    "description": "Turns each listed YouTube channel into a TV-style channel that loops its newest videos from files stored on this server, with guide data.",
+    "author": "mdisturbed",
+    "license": "MIT",
+    "source_type": "external",
+    "source_url": "https://github.com/mdisturbed/dispatcharr-youtube-channels/releases/download/v{version}/youtube_channels-{version}.zip",
+    "repo_url": "https://github.com/mdisturbed/dispatcharr-youtube-channels",
+    "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
+    "registry_name": "swvn-dispatch/plugin-repo-dev",
+    "last_updated": "2026-12-24T23:54:20Z",
+    "download_count": 0,
+    "download_stats": {
+      "7d": 0,
+      "30d": 0,
+      "90d": 0,
+      "1y": 0
+    },
+    "latest": {
+      "version": "0.3.2",
+      "commit_sha": "3053a93cea6ca06b7e570c9eacb460689110ea2b",
+      "commit_sha_short": "3053a93",
+      "changelog": "744",
+      "build_timestamp": "2026-12-28T15:30:21Z",
+      "last_updated": "2026-12-24T23:54:20Z",
+      "checksum_md5": "76e987745e01a8a93faca5d1a3dac315",
+      "checksum_sha256": "f486116eab709e7d501094073d85126e9e4a10dc4cc6ea826e6dc8aa61446a97",
+      "min_dispatcharr_version": "v0.34.0",
+      "max_dispatcharr_version": "",
+      "source_url": "https://github.com/mdisturbed/dispatcharr-youtube-channels/releases/download/v0.3.2/youtube_channels-0.3.2.zip",
+      "latest_url": "youtube-channels-0.3.2/youtube-channels-0.3.2.zip",
+      "url": "youtube-channels-0.3.2/youtube-channels-0.3.2.zip",
+      "size": 4238,
+      "download_count": 0
+    },
+    "versions": [
+      {
+        "version": "0.3.2",
+        "commit_sha": "3053a93cea6ca06b7e570c9eacb460689110ea2b",
+        "commit_sha_short": "3053a93",
+        "changelog": "744",
+        "build_timestamp": "2026-12-28T15:30:21Z",
+        "last_updated": "2026-12-24T23:54:20Z",
+        "checksum_md5": "76e987745e01a8a93faca5d1a3dac315",
+        "checksum_sha256": "f486116eab709e7d501094073d85126e9e4a10dc4cc6ea826e6dc8aa61446a97",
+        "min_dispatcharr_version": "v0.34.0",
+        "source_url": "https://github.com/mdisturbed/dispatcharr-youtube-channels/releases/download/v0.3.2/youtube_channels-0.3.2.zip",
+        "url": "youtube-channels-0.3.2/youtube-channels-0.3.2.zip",
+        "size": 4238,
+        "download_count": 0
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 # Underfed
 
-**Version:** `0.10.0` | **Author:** PilaScat | **Last Updated:** Nov 17 2026, 19:51 UTC
+**Version:** `0.12.0` | **Author:** PilaScat | **Last Updated:** Dec 24 2026, 13:40 UTC
 
 Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte.
 
@@ -12,20 +12,21 @@ Moves a channel off a source that is starving it, drifting its sound, missing wh
 
 ### Latest Release
 
-- **Download:** [`underfed-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.10.0/underfed-0.10.0.zip)
-- **Built:** Nov 18 2026, 23:15 UTC
-- **Source Commit:** [`79d5fe6`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/79d5fe6ebf7513d439210eba40de51767d9ed52d)
+- **Download:** [`underfed-latest.zip`](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.12.0/underfed-0.12.0.zip)
+- **Built:** Dec 28 2026, 15:30 UTC
+- **Source Commit:** [`f6fca3f`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/f6fca3f7b705ae475e5fbfb958526d24c509b051)
 
 **Checksums:**
 ```
-MD5:    13fff0c0884e1915aec9a76fe5a584af
-SHA256: 773cb299d8e87290063b54eb45c4d48f515085288f4be05d353cf1e2dd52e3b3
+MD5:    c8ff141c4833321781d7185e8ec0a5a3
+SHA256: 467b2cfa4272d7b92edf3ff3293b25ff143db8669648cb5e9175529bd5b2dacc
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
+| `0.12.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.12.0/underfed-0.12.0.zip) | Dec 28 2026, 15:30 UTC | [`f6fca3f`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/f6fca3f7b705ae475e5fbfb958526d24c509b051) | c8ff141c4833321781d7185e8ec0a5a3 | 467b2cfa4272d7b92edf3ff3293b25ff143db8669648cb5e9175529bd5b2dacc |
 | `0.10.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.10.0/underfed-0.10.0.zip) | Nov 18 2026, 23:15 UTC | [`79d5fe6`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/79d5fe6ebf7513d439210eba40de51767d9ed52d) | 13fff0c0884e1915aec9a76fe5a584af | 773cb299d8e87290063b54eb45c4d48f515085288f4be05d353cf1e2dd52e3b3 |
 | `0.9.2` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.9.2/underfed-0.9.2.zip) | Nov 12 2026, 17:18 UTC | [`bc2f7ed`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/bc2f7edaa36a01fee9a2d9c6ebdb5d77db5e4ded) | f8e6e30de5a6ab1ecdca324d01ac4339 | cf267fde1849cf341930fb6f978e81d824cbd98fbf2f24ed1226562f0838ef36 |
 | `0.9.0` | [Download](https://github.com/swvn-dispatch/plugin-repo-dev/releases/download/underfed-0.9.0/underfed-0.9.0.zip) | Oct 28 2026, 13:36 UTC | [`0cdd425`](https://github.com/swvn-dispatch/plugin-repo-dev/commit/0cdd425ef77581f371a78348c0a827cdcf8ea5a6) | 198c02af1d06237f2a88a680a7e4c22d | a2083f7172109c18faabafed5c163334b46cc7209fc384a652fa1ffdc46d7ee1 |
@@ -170,6 +171,8 @@ the channel on the same way.
 It refuses to act when any of these is true:
 
 - the channel is not streaming, or nobody is watching it
+- the source is no longer the one on air: the channel status is read again right before a switch, so a channel Dispatcharr has just moved is left alone
+- the channel status cannot be read
 - the channel is in Excluded channels
 - the watcher has seen the source for less than the warm-up window, where `crate` may still be settling: it counts from the first telemetry line it reads for that source, so it starts over after a gap of more than 45 seconds in the log or a watcher restart
 - the channel has already been switched too often this hour

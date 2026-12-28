@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:50:39Z",
+  "generated_at": "2026-12-28T15:30:41Z",
   "manifest": {
     "slug": "dispatchwrapparr",
     "name": "Dispatchwrapparr",
@@ -13,7 +13,7 @@
     "discord_thread": "https://discord.com/channels/1340492560220684331/1422776847703212132",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-09-16T09:25:12Z",
+    "last_updated": "2026-12-22T11:14:12Z",
     "download_count": 1,
     "download_stats": {
       "7d": 0,
@@ -22,22 +22,36 @@
       "1y": 0
     },
     "latest": {
-      "version": "1.7.8",
-      "commit_sha": "0543ea1f4086b0da4e80e400422b2d0b72c70da9",
-      "commit_sha_short": "0543ea1",
-      "changelog": "306",
-      "build_timestamp": "2026-10-28T13:34:34Z",
-      "last_updated": "2026-09-16T09:25:12Z",
-      "checksum_md5": "2c8d648296facfb2574bcc59d11f57c0",
-      "checksum_sha256": "e48cc81f6a47f3ca6b97e07e9dfcdb4c03eabf13daa1d177da08e1500473a9f3",
+      "version": "1.7.9",
+      "commit_sha": "77b33931018f84ddbb10bd472760052e00d1bc16",
+      "commit_sha_short": "77b3393",
+      "changelog": "730",
+      "build_timestamp": "2026-12-28T15:29:18Z",
+      "last_updated": "2026-12-22T11:14:12Z",
+      "checksum_md5": "4ba7a824bf6ea3d5c5074e9677023f32",
+      "checksum_sha256": "f0b57ed1c792156855e439d76da3721a66f90aafb9c5b98ba57396946e9aacde",
       "min_dispatcharr_version": "v0.31.0",
       "max_dispatcharr_version": "",
-      "latest_url": "dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip",
-      "url": "dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip",
-      "size": 47,
-      "download_count": 1
+      "latest_url": "dispatchwrapparr-1.7.9/dispatchwrapparr-1.7.9.zip",
+      "url": "dispatchwrapparr-1.7.9/dispatchwrapparr-1.7.9.zip",
+      "size": 48,
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "1.7.9",
+        "commit_sha": "77b33931018f84ddbb10bd472760052e00d1bc16",
+        "commit_sha_short": "77b3393",
+        "changelog": "730",
+        "build_timestamp": "2026-12-28T15:29:18Z",
+        "last_updated": "2026-12-22T11:14:12Z",
+        "checksum_md5": "4ba7a824bf6ea3d5c5074e9677023f32",
+        "checksum_sha256": "f0b57ed1c792156855e439d76da3721a66f90aafb9c5b98ba57396946e9aacde",
+        "min_dispatcharr_version": "v0.31.0",
+        "url": "dispatchwrapparr-1.7.9/dispatchwrapparr-1.7.9.zip",
+        "size": 48,
+        "download_count": 0
+      },
       {
         "version": "1.7.8",
         "commit_sha": "0543ea1f4086b0da4e80e400422b2d0b72c70da9",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:50:39Z",
+  "generated_at": "2026-12-28T15:30:41Z",
   "manifest": {
     "slug": "lineuparr",
     "name": "Lineuparr",
@@ -9,7 +9,7 @@
     "repo_url": "https://github.com/PiratesIRC/Dispatcharr-Lineuparr-Plugin",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-11-26T18:25:16-05:00",
+    "last_updated": "2026-12-24T12:10:57Z",
     "download_count": 7,
     "download_stats": {
       "7d": 0,
@@ -18,22 +18,36 @@
       "1y": 0
     },
     "latest": {
-      "version": "1.26.3302148",
-      "commit_sha": "462c5c71fffe53b36b5f6260586eaea46d2d3ce6",
-      "commit_sha_short": "462c5c7",
-      "changelog": "654",
-      "build_timestamp": "2026-12-02T19:08:29Z",
-      "last_updated": "2026-11-26T18:25:16-05:00",
-      "checksum_md5": "bc0d384c75abbff3c8014f70b405a6f1",
-      "checksum_sha256": "81b3c5fc55426caeb1f9f531f00e74bdcb3dbee0677886d3b1b1a13624edb625",
+      "version": "1.26.3581154",
+      "commit_sha": "2514e5b5408aebd1bf29fc8fbd0087e0e790ec8f",
+      "commit_sha_short": "2514e5b",
+      "changelog": "740",
+      "build_timestamp": "2026-12-28T15:29:37Z",
+      "last_updated": "2026-12-24T12:10:57Z",
+      "checksum_md5": "6f86e03d5b2250a5a97a5b2ae046bb9d",
+      "checksum_sha256": "16c81baed9dce81adaebfa33bd2ba0bbd968802332562bfc3a359ef37249a405",
       "min_dispatcharr_version": "v0.34.0",
       "max_dispatcharr_version": "",
-      "latest_url": "lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip",
-      "url": "lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip",
-      "size": 480,
-      "download_count": 3
+      "latest_url": "lineuparr-1.26.3581154/lineuparr-1.26.3581154.zip",
+      "url": "lineuparr-1.26.3581154/lineuparr-1.26.3581154.zip",
+      "size": 498,
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "1.26.3581154",
+        "commit_sha": "2514e5b5408aebd1bf29fc8fbd0087e0e790ec8f",
+        "commit_sha_short": "2514e5b",
+        "changelog": "740",
+        "build_timestamp": "2026-12-28T15:29:37Z",
+        "last_updated": "2026-12-24T12:10:57Z",
+        "checksum_md5": "6f86e03d5b2250a5a97a5b2ae046bb9d",
+        "checksum_sha256": "16c81baed9dce81adaebfa33bd2ba0bbd968802332562bfc3a359ef37249a405",
+        "min_dispatcharr_version": "v0.34.0",
+        "url": "lineuparr-1.26.3581154/lineuparr-1.26.3581154.zip",
+        "size": 498,
+        "download_count": 0
+      },
       {
         "version": "1.26.3302148",
         "commit_sha": "462c5c71fffe53b36b5f6260586eaea46d2d3ce6",

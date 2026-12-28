@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T18:50:39Z",
+  "generated_at": "2026-12-28T15:30:41Z",
   "manifest": {
     "slug": "channel-mapparr",
     "name": "Channel Mapparr",
-    "description": "Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries.",
+    "description": "Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 43,100 channels in 13 countries.",
     "author": "PiratesIRC",
     "maintainers": [
       "PiratesIRC"
@@ -15,7 +15,7 @@
     "discord_thread": "https://discord.com/channels/1340492560220684331/1422963882548265110",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-11-26T18:26:09-05:00",
+    "last_updated": "2026-12-27T18:27:13Z",
     "download_count": 5,
     "download_stats": {
       "7d": 0,
@@ -24,23 +24,38 @@
       "1y": 0
     },
     "latest": {
-      "version": "1.26.3302105",
-      "commit_sha": "9a6f5c134baffd015391ecbd9efd7306c68150ef",
-      "commit_sha_short": "9a6f5c1",
-      "changelog": "651",
-      "build_timestamp": "2026-12-02T19:08:01Z",
-      "last_updated": "2026-11-26T18:26:09-05:00",
-      "checksum_md5": "64bce7402a48155c9584d31a0ce1e4e4",
-      "checksum_sha256": "af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679",
+      "version": "1.26.3611706",
+      "commit_sha": "db4935ba17f63fa0c273b2ef733e032f5005ecb3",
+      "commit_sha_short": "db4935b",
+      "changelog": "756",
+      "build_timestamp": "2026-12-28T15:29:14Z",
+      "last_updated": "2026-12-27T18:27:13Z",
+      "checksum_md5": "c1b8841d241029640c13422ed05394f3",
+      "checksum_sha256": "713fdd078ac20fa1c946f87991c28ad5791d3062f139271180baa4be648492a2",
       "min_dispatcharr_version": "v0.34.0",
       "max_dispatcharr_version": "",
-      "source_url": "https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin/releases/download/1.26.3302105/Channel-Maparr.zip",
-      "latest_url": "channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip",
-      "url": "channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip",
-      "size": 788,
-      "download_count": 2
+      "source_url": "https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin/releases/download/1.26.3611706/Channel-Maparr.zip",
+      "latest_url": "channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip",
+      "url": "channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip",
+      "size": 786,
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "1.26.3611706",
+        "commit_sha": "db4935ba17f63fa0c273b2ef733e032f5005ecb3",
+        "commit_sha_short": "db4935b",
+        "changelog": "756",
+        "build_timestamp": "2026-12-28T15:29:14Z",
+        "last_updated": "2026-12-27T18:27:13Z",
+        "checksum_md5": "c1b8841d241029640c13422ed05394f3",
+        "checksum_sha256": "713fdd078ac20fa1c946f87991c28ad5791d3062f139271180baa4be648492a2",
+        "min_dispatcharr_version": "v0.34.0",
+        "source_url": "https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin/releases/download/1.26.3611706/Channel-Maparr.zip",
+        "url": "channel-mapparr-1.26.3611706/channel-mapparr-1.26.3611706.zip",
+        "size": 786,
+        "download_count": 0
+      },
       {
         "version": "1.26.3302105",
         "commit_sha": "9a6f5c134baffd015391ecbd9efd7306c68150ef",

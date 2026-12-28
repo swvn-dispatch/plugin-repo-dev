@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:24:38Z",
+  "generated_at": "2026-12-28T15:30:41Z",
   "manifest": {
     "slug": "viewarr",
     "name": "Viewarr",
@@ -11,7 +11,7 @@
     "repo_url": "https://github.com/petebutty/viewarr-plugin",
     "registry_url": "https://github.com/swvn-dispatch/plugin-repo-dev",
     "registry_name": "swvn-dispatch/plugin-repo-dev",
-    "last_updated": "2026-12-11T16:45:44Z",
+    "last_updated": "2026-12-24T03:56:40Z",
     "download_count": 5,
     "download_stats": {
       "7d": 0,
@@ -20,23 +20,38 @@
       "1y": 3
     },
     "latest": {
-      "version": "0.6.17",
-      "commit_sha": "d2bed99a7cd6caf9e83131a1cb5a48a27a84321d",
-      "commit_sha_short": "d2bed99",
-      "changelog": "696",
-      "build_timestamp": "2026-12-14T18:42:55Z",
-      "last_updated": "2026-12-11T16:45:44Z",
-      "checksum_md5": "1ff594f26221f776373a4c86b7442a9e",
-      "checksum_sha256": "9c8659e57d4d79aa0674c23b2c638344993b16a118343d20292e480222d3e435",
+      "version": "0.6.18",
+      "commit_sha": "a59e3762953305c24e14e2da0cce57367a9bdc99",
+      "commit_sha_short": "a59e376",
+      "changelog": "739",
+      "build_timestamp": "2026-12-28T15:30:13Z",
+      "last_updated": "2026-12-24T03:56:40Z",
+      "checksum_md5": "744ec542f641592dfd2b1ea06bf77f7f",
+      "checksum_sha256": "4f644e2d547b3f07d97503c98ff4c55132856f7faa2228840243a7e3ede4e610",
       "min_dispatcharr_version": "v0.34.0",
       "max_dispatcharr_version": "",
-      "source_url": "https://github.com/petebutty/viewarr-plugin/releases/download/v0.6.17/viewarr-plugin-0.6.17.zip",
-      "latest_url": "viewarr-0.6.17/viewarr-0.6.17.zip",
-      "url": "viewarr-0.6.17/viewarr-0.6.17.zip",
-      "size": 105,
-      "download_count": 3
+      "source_url": "https://github.com/petebutty/viewarr-plugin/releases/download/v0.6.18/viewarr-plugin-0.6.18.zip",
+      "latest_url": "viewarr-0.6.18/viewarr-0.6.18.zip",
+      "url": "viewarr-0.6.18/viewarr-0.6.18.zip",
+      "size": 126,
+      "download_count": 0
     },
     "versions": [
+      {
+        "version": "0.6.18",
+        "commit_sha": "a59e3762953305c24e14e2da0cce57367a9bdc99",
+        "commit_sha_short": "a59e376",
+        "changelog": "739",
+        "build_timestamp": "2026-12-28T15:30:13Z",
+        "last_updated": "2026-12-24T03:56:40Z",
+        "checksum_md5": "744ec542f641592dfd2b1ea06bf77f7f",
+        "checksum_sha256": "4f644e2d547b3f07d97503c98ff4c55132856f7faa2228840243a7e3ede4e610",
+        "min_dispatcharr_version": "v0.34.0",
+        "source_url": "https://github.com/petebutty/viewarr-plugin/releases/download/v0.6.18/viewarr-plugin-0.6.18.zip",
+        "url": "viewarr-0.6.18/viewarr-0.6.18.zip",
+        "size": 126,
+        "download_count": 0
+      },
       {
         "version": "0.6.17",
         "commit_sha": "d2bed99a7cd6caf9e83131a1cb5a48a27a84321d",
